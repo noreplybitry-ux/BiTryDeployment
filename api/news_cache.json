@@ -1,9 +1,9 @@
 {
   "version": 3,
-  "timestamp": "2026-11-29T00:18:56.029Z",
+  "timestamp": "2026-11-29T08:29:29.110Z",
   "data": {
     "status": "ok",
-    "totalResults": 30,
+    "totalResults": 29,
     "articles": [
       {
         "source": {
@@ -381,19 +381,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7WQNA6474S1X1PQY3N7WJMX/hi-bollinger-band-explained2-960x640.webp",
         "publishedAt": "2026-11-20T15:52:06Z",
         "content": "Bitcoin dropped to $60,000 after Fridays Wall Street open as crypto markets endured contagion from a fresh rout in tech stocks.\r\nKey points:\r\n<ul><li>Bitcoin failed to recover after hitting new 20-we… [+3499 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Decrypt Agent",
-        "title": "Coinbase Targets In-House Prediction Markets by First Half of 2027: Report",
-        "description": "The exchange offers event contracts through Kalshi, but running its own would give it more control and a bigger share of trading revenue.",
-        "url": "https://decrypt.co/383682/coinbase-targets-in-house-prediction-markets-by-first-half-of-2027-report",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg",
-        "publishedAt": "2026-11-20T11:23:00Z",
-        "content": "In brief\r\n<ul><li>Coinbase is aiming to launch its own prediction market contracts in the U.S. in the first half of 2027, according to Bloomberg.</li><li>The exchange currently offers prediction mark… [+3239 chars]"
       }
     ]
   }
