@@ -1,10 +1,36 @@
 {
   "version": 3,
-  "timestamp": "2026-11-28T18:10:39.265Z",
+  "timestamp": "2026-11-29T00:18:56.029Z",
   "data": {
     "status": "ok",
     "totalResults": 30,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Jose Antonio Lanz",
+        "title": "4 Scary Bitcoin Charts That Suggest This Bear Market Is Different",
+        "description": "Bitcoin is trading below several of its most popular long-term price models, breaking historical support levels that previously helped investors anticipate the cryptocurrency's eventual recovery from prolonged, painful bear markets.",
+        "url": "https://decrypt.co/384177/bitcoin-4-scary-charts-crypto-winter-bear-market",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2024/04/bear-holding-bitcoin-btc-gID_7.jpeg",
+        "publishedAt": "2026-11-27T19:46:02Z",
+        "content": "In brief\r\n<ul><li>Bitcoin fell below $60,000 on Friday, trading more than 52% below its all-time high as its daily technical indicators remain bearish.</li><li>Bitcoin has slipped below Bitbo's Power… [+7206 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Tony The Bull Severino",
+        "title": "How PrimeXBT’s TradingView Integration Helps Traders Navigate Always-on Crypto Markets",
+        "description": "Bitcoin can move sharply overnight, during a weekend or while a trader is away from their screen. By the time they check the price again, a level they were watching may already have been broken. That is why alerts, technical indicators and tools for testing s…",
+        "url": "https://www.newsbtc.com/crypto-news/how-primexbts-tradingview-integration-helps-traders-navigate-always-on-crypto-markets/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/11/easagd.jpg",
+        "publishedAt": "2026-11-27T19:36:08Z",
+        "content": "Bitcoin can move sharply overnight, during a weekend or while a trader is away from their screen. By the time they check the price again, a level they were watching may already have been broken.\r\nTha… [+6870 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -368,32 +394,6 @@
         "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg",
         "publishedAt": "2026-11-20T11:23:00Z",
         "content": "In brief\r\n<ul><li>Coinbase is aiming to launch its own prediction market contracts in the U.S. in the first half of 2027, according to Bloomberg.</li><li>The exchange currently offers prediction mark… [+3239 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by William Suberg",
-        "title": "Bitcoin nears repeat of chart pattern that preceded 2023’s $25K retest",
-        "description": "Bitcoin’s 21-day moving average fell below its 200-day average, and analyst Keith Alan expects a second bearish crossover by Sunday.",
-        "url": "https://cointelegraph.com/markets/bitcoin-first-death-cross-repeat-2023-bottom-25k",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7W5JM0BJ0Z5FQEW9GD5YQE3/article-covers-252484-bitcoin-price-chart-death-cross-back-late-cycle-fears-960x640.webp",
-        "publishedAt": "2026-11-20T10:29:10Z",
-        "content": "Bitcoin (BTC) could repeat a pair of bearish moving-average crossovers that preceded its retest of $25,000 in September 2023, according to analyst Keith Alan.\r\nKey points:\r\n<ul><li>Bitcoins 21-day si… [+2838 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Coinjournal.net"
-        },
-        "author": "Hassan Maishera",
-        "title": "Bitcoin price forecast: BTC falls to July lows below $61,560",
-        "description": "Key takeaways Bitcoin’s price falls to $61,558 on Friday, its lowest level since July 6, extending its weekly decline beyond 10%. Bitcoin’s RSI has dropped to 20, indicating deeply oversold conditions, while its negative MACD suggests that bearish momentum re…",
-        "url": "https://coinjournal.net/news/bitcoin-price-forecast-btc-falls-to-july-lows-below-61560/",
-        "urlToImage": "https://coinjournal.net/wp-content/uploads/2026/11/Trading-Floor-in-Bitcoin-Turmoil.png",
-        "publishedAt": "2026-11-20T09:05:29Z",
-        "content": "Key takeaways\r\n<ul><li>Bitcoin’s price falls to $61,558 on Friday, its lowest level since July 6, extending its weekly decline beyond 10%.</li><li>Bitcoin’s RSI has dropped to 20, indicating deeply o… [+3983 chars]"
       }
     ]
   }
