@@ -1,10 +1,36 @@
 {
   "version": 3,
-  "timestamp": "2026-11-30T07:26:39.208Z",
+  "timestamp": "2026-11-30T21:01:31.786Z",
   "data": {
     "status": "ok",
-    "totalResults": 29,
+    "totalResults": 30,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitcoin Price: $257 Million in Short Liquidations at Risk Above $59,900",
+        "description": "A Hyperliquid snapshot at bitcoin price of $59,900 shows $257 million in potential short liquidations and $426 million in long exposure across its displayed price ranges.",
+        "url": "https://www.newsbtc.com/news/bitcoin/bitcoin-price-short-liquidation-risk/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/11/bitcoin-short-liquidation-risk.jpg",
+        "publishedAt": "2026-11-29T15:13:17Z",
+        "content": "<ul><li>Ironflows Hyperliquid snapshot puts potential short liquidations at $256.74 million across the displayed upside range.</li><li>Potential long liquidations total $426.01 million across the dis… [+3055 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Ethereum Whale Exits 11,106 ETH Stake, But $25 Million Loss Raises Questions",
+        "description": "Key takeaways An Ethereum whale reportedly withdrew 11,106 ETH from staking after originally staking 10,117 ETH, a gain of 989 ETH (about 9.8%). Valued at the reported entry price of $4,277 and exit price of $1,645, the position fell from about $43.27 million…",
+        "url": "https://www.newsbtc.com/ethereum-news/ethereum-whale-staking-loss/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/11/eth-whale-unstake-1200.jpg",
+        "publishedAt": "2026-11-29T09:27:37Z",
+        "content": "<ul><li>An Ethereum whale reportedly withdrew 11,106 ETH from staking after originally staking 10,117 ETH, a gain of 989 ETH (about 9.8%).</li><li>Valued at the reported entry price of $4,277 and exi… [+5338 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -368,19 +394,6 @@
         "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/SecuritiesExchange_logo-gID_7.png",
         "publishedAt": "2026-11-21T17:01:02Z",
         "content": "In brief\r\n<ul><li>The SEC charged eight Colorado-registered entities, likely operated from overseas, with running fake investment advisers and crypto trading platforms to steal more than $37 million … [+3240 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Jose Antonio Lanz",
-        "title": "Bitcoin Breaks Below $60K as Crypto Fear Index Hits Worst Level Since February",
-        "description": "Bitcoin broke below $60,000 Friday as crypto sentiment collapsed and AI-linked stocks sank after Anthropic’s IPO.",
-        "url": "https://decrypt.co/383702/bitcoin-breaks-below-60k-crypto-fear-greed-index-lowest",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/02/bitcoin-down-crash-decrypt-style-1-gID_7.jpg",
-        "publishedAt": "2026-11-20T16:35:59Z",
-        "content": "In brief\r\n<ul><li>Bitcoin fell to $59,300 Friday, breaking below the $60,000 psychological threshold as selling accelerated.</li><li>The Fear and Greed Index fell to 9, its weakest reading since Febr… [+4897 chars]"
       }
     ]
   }
