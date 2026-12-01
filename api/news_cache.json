@@ -1,10 +1,36 @@
 {
   "version": 3,
-  "timestamp": "2026-11-30T21:01:31.786Z",
+  "timestamp": "2026-12-01T10:30:57.935Z",
   "data": {
     "status": "ok",
-    "totalResults": 30,
+    "totalResults": 29,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "56% of Bitcoin Supply Is Underwater. What Happens Near $47,500?",
+        "description": "Key takeaways Bitcoin supply in loss reached 56% on November 28, compared with approximately 55% around the 2022 FTX bottom. The $47,500 estimate is a conditional 60% supply-in-loss threshold, not a price prediction. The November 28 reference price was about …",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-supply-in-loss-47500/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/11/bitcoin-underwater-supply-featured.jpg",
+        "publishedAt": "2026-11-30T09:50:45Z",
+        "content": "<ul><li>Bitcoin supply in loss reached 56% on November 28, compared with approximately 55% around the 2022 FTX bottom.</li><li>The $47,500 estimate is a conditional 60% supply-in-loss threshold, not … [+8219 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Helen Partz",
+        "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
+        "description": "Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion.",
+        "url": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8NPC6CGC2BF2YTTC8FCG3Q3/hi-while-the-crypto-market-dropped-bitcoin-1280x853.webp",
+        "publishedAt": "2026-11-30T09:09:56Z",
+        "content": "US-listed spot Bitcoin exchange-traded funds (ETFs) are approaching $6 billion in November net outflows, putting them on track for their worst month on record ahead of Mondays final trading session.\r… [+1132 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -355,45 +381,6 @@
         "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/strategy-logo-x-twitter-2-gID_7.png",
         "publishedAt": "2026-11-23T13:25:35Z",
         "content": "In brief\r\n<ul><li>Strategy bought 457 BTC for $29.6 million last week, its fourth straight weekly purchase, lifting its holdings to 851,305 BTC, according to an SEC filing.</li><li>Its board approved… [+3223 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Andrew Fenton",
-        "title": "Will Bitcoin’s big rebound hold? More tampered Ledgers found: Hodler’s Digest",
-        "description": "Bitcoin rebounds 11% off its new cycle low, but is there more pain to come? Ethereum’s Glamsterdam upgrade could be delayed by months, and new reports of tampered Ledgers.",
-        "url": "https://cointelegraph.com/magazine/will-bitcoins-big-rebound-hold-more-tampered-ledgers-found-hodlers-digest",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M82HY5BRFTHNBV47HXBFNCPV/nov-23.jpg",
-        "publishedAt": "2026-11-22T22:47:09Z",
-        "content": "Bitcoins 11% rebound, Kraken says everythings fine despite $17K Bitcoin price\r\nBitcoin saw a sharp recovery on the weekend to back above $61,034, marking an 11% rebound from its new cycle low around … [+8183 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Ezra Reguerra",
-        "title": "Bitcoin briefly drops to $17K on Kraken, exchange upholds trades",
-        "description": "Bitcoin briefly fell to the equivalent of $17K on Kraken’s Canadian-dollar market, but the exchange ruled out a breach and said all executed trades would stand.",
-        "url": "https://cointelegraph.com/news/bitcoin-17k-kraken-canadian-dollar-market-trades-stand",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M819JW0D1CC9W3NZY32KQ4A0/hi-kraken2-1-1280x853.webp",
-        "publishedAt": "2026-11-22T09:33:06Z",
-        "content": "Crypto exchange Kraken said it would honor trades executed during a sharp selloff across its Canadian-dollar markets that briefly pushed Bitcoin to the equivalent of about $17,000 on Saturday.\r\nIn a … [+1305 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Decrypt Staff",
-        "title": "Fraudsters Used Fake Crypto Exchanges to Steal $37 Million, SEC Alleges",
-        "description": "The agency says eight Colorado-registered entities, likely run from overseas, posed as legitimate advisers and crypto platforms—even faking SEC certificates and filings—to defraud U.S. investors of more than $37 million.",
-        "url": "https://decrypt.co/383752/fraudsters-fake-crypto-exchanges-steal-37-million-sec",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/SecuritiesExchange_logo-gID_7.png",
-        "publishedAt": "2026-11-21T17:01:02Z",
-        "content": "In brief\r\n<ul><li>The SEC charged eight Colorado-registered entities, likely operated from overseas, with running fake investment advisers and crypto trading platforms to steal more than $37 million … [+3240 chars]"
       }
     ]
   }
