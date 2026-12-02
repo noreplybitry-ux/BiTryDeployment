@@ -1,10 +1,101 @@
 {
   "version": 3,
-  "timestamp": "2026-12-01T10:30:57.935Z",
+  "timestamp": "2026-12-02T08:36:10.893Z",
   "data": {
     "status": "ok",
     "totalResults": 29,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Felix Ng",
+        "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
+        "description": "New estimates suggest crypto exchanges hold 230,000 Bitcoin worth $13.9 billion outside cold storage at the start of November, offering a snapshot of how much cryptocurrency can be exposed in attacks targeting hot wallets.",
+        "url": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M341PM2NEVWDHH81XGPNVJZ5/purse-key-keyboard-sponsor3-1-1280x853.webp",
+        "publishedAt": "2026-12-01T04:30:35Z",
+        "content": "Crypto exchanges held about 230,000 Bitcoin outside of cold storage at the start of November, according to new data from CryptoQuant, as hackers stole billions of dollars in cryptocurrency from inter… [+2610 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Tomás Rivas",
+        "title": "Bitcoin Whale Closes $121 Million in Shorts in Just Over Five Hours",
+        "description": "Key takeaways A Hyperliquid whale closed BTC shorts worth a reported $55.7 million and $65.7 million, five hours and eight minutes apart. Between the closures, the account opened and increased a new short by roughly $64.8 million in reported notional changes.…",
+        "url": "https://www.newsbtc.com/news/bitcoin/bitcoin-whale-121-million-shorts/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-whale-121-million-shorts-featured.jpg",
+        "publishedAt": "2026-12-01T03:09:40Z",
+        "content": "<ul><li>A Hyperliquid whale closed BTC shorts worth a reported $55.7 million and $65.7 million, five hours and eight minutes apart.</li><li>Between the closures, the account opened and increased a ne… [+6479 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "BNB Price Down 37% in a Year. Its Altcoin Lead Is Near a Record",
+        "description": "Key takeaways BNB fell about 37% over the 12 months to November 29, versus an average 63% decline in a sample of roughly 87 Binance-traded altcoins. The study’s BNB-to-altcoin relative-performance index remained about 1% below its November 11 record. BNB’s 90…",
+        "url": "https://www.newsbtc.com/altcoin-news/bnb-price-altcoin-outperformance/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bnb-altcoin-outperformance-featured.jpg",
+        "publishedAt": "2026-12-01T02:31:36Z",
+        "content": "<ul><li>BNB fell about 37% over the 12 months to November 29, versus an average 63% decline in a sample of roughly 87 Binance-traded altcoins.</li><li>The study’s BNB-to-altcoin relative-performance … [+7437 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Isabelle Castro",
+        "title": "Mercado Bitcoin restores more trading services after $49M hack",
+        "description": "Brazilian crypto exchange Mercado Bitcoin says 1.94% of customer assets were withdrawn during its operational recovery, as it moves to restore more than 95% of crypto trading by Dec. 4.",
+        "url": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8Q60YT8VC80NW9F7R2QT7HN/crypto-trading-crypto-exchange-conveyor-1280x853.webp",
+        "publishedAt": "2026-11-30T22:37:43Z",
+        "content": "Brazilian cryptocurrency exchange Mercado Bitcoin resumed API trading on Monday and began restoring trading for 10 additional cryptocurrencies, nearly a month after a hack forced it to suspend operat… [+1597 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitmine Buys 7,640 Ethereum, Portfolio Down $3.6 Billion in 4 Weeks",
+        "description": "Key takeaways Bitmine acquired 7,640 ETH over the past week, taking its balance to 6,093,204 ETH. Its reported combined portfolio value fell from $14.5 billion to $10.9 billion in four weeks. The existing ETH balance lost about $261.7 million in marked value …",
+        "url": "https://www.newsbtc.com/ethereum-news/bitmine-ethereum-holdings-3-6-billion-decline/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/11/bitmine-ethereum-featured.jpg",
+        "publishedAt": "2026-11-30T19:05:13Z",
+        "content": "<ul><li>Bitmine acquired 7,640 ETH over the past week, taking its balance to 6,093,204 ETH.</li><li>Its reported combined portfolio value fell from $14.5 billion to $10.9 billion in four weeks.</li><… [+6454 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by William Suberg",
+        "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+        "description": "Bitcoin fell to $58,366 despite a rebound in tech stocks, as traders awaited Nvidia CEO Jensen Huang’s congressional appearance Tuesday.",
+        "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PKP8SQPG7Q6NT6635FGQQ6/big-wave-bitcoin-ethereum-market-fall-1-960x640.webp",
+        "publishedAt": "2026-11-30T17:12:32Z",
+        "content": "Bitcoin fell 2% on Monday as cryptocurrencies failed again to capitalize on a rebound in tech stocks.\r\nKey points:\r\n<ul><li>Bitcoin (BTC) fell to an intraday low of $58,366 after US markets opened Mo… [+3271 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Decrypt Agent",
+        "title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
+        "description": "Bitcoin is hovering near $60,000 after a 23% monthly drop, as analysts see stabilization rather than a confirmed reversal.",
+        "url": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/brian-armstrong-coinbase-decrypt-style-2-gID_7.png",
+        "publishedAt": "2026-11-30T12:42:26Z",
+        "content": "In brief\r\n<ul><li>Bitcoin traded near $59,200, down 23.5% so far in November, putting it on course for its worst month since June 2022.</li><li>Coinbase CEO Brian Armstrong said Bitcoin has \"probably… [+3660 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -290,97 +381,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M86R3XR84EC6JZ8PPBN2SC3P/bitcoin1111-1280x853.webp",
         "publishedAt": "2026-11-24T13:11:44Z",
         "content": "Bitcoin appeared oversold near $62,000 on Monday, while risks tied to artificial intelligence (AI) could dominate its near-term outlook, according to Grayscale Investments.\r\nMore than $2 billion flow… [+1151 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Zoltan Vardai",
-        "title": "South Korea proposes bank-led stablecoins, 20% cap on crypto exchange stakes",
-        "description": "The draft bill would also reopen domestic initial coin offerings after a ban dating to 2017 and require issuers to disclose risks before soliciting buyers.",
-        "url": "https://cointelegraph.com/news/south-korea-draft-bill-crypto-innovation-user-protection",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5Z3BJXQ46ZDN2Q8H9RF7F7N/hi-will-crypto-be-the-only-digital-currency-left-standing-south-korea-1-1280x853.webp",
-        "publishedAt": "2026-11-24T12:04:16Z",
-        "content": "South Koreas Financial Services Commission (FSC) unveiled a draft bill Tuesday that would initially limit issuance of won-denominated stablecoins to groups majority-owned by banks and generally cap s… [+1248 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by William Suberg",
-        "title": "Bitcoin dips back under $60K as gold seals worst 60-day loss since 1980s",
-        "description": "Bitcoin price relief fails to last as BTC/USD drops 8% from intraday highs of $64,500 while analysis reveals the full impact of the AI sell-off on gold.",
-        "url": "https://cointelegraph.com/markets/bitcoin-dips-60k-gold-worst-60-day-loss-1980s",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M86BHJKQHXMF4CD02MKJ6YRP/hi-what-is-the-stock-to-flow-ratio-of-bitcoin-960x640.webp",
-        "publishedAt": "2026-11-24T09:25:45Z",
-        "content": "Bitcoin (BTC) dipped below $60,000 on Tuesday after rallying Monday on news that Nvidia reinstated Jensen Huang as CEO.\r\nKey points:\r\n<ul><li>Bitcoin fell nearly 8% from its intraday high of $64,505 … [+3243 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Solana Price Prediction 2030: Is $2,000 SOL Still on the Table After a 75% Crash?",
-        "description": "Key takeaways SOL trades near $73, roughly 75% below its January 2025 high of $294, and tracked Binance whale positioning leans bearish (about 20% longs) while around 79% of broader accounts are long. PumpGlass shows a $19.5 million short-liquidation cluster …",
-        "url": "https://www.newsbtc.com/news/solana/solana-price-prediction-2030/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/11/Neon-Solana-Paths-at-Dawn.png",
-        "publishedAt": "2026-11-24T00:08:32Z",
-        "content": "<ul><li>SOL trades near $73, roughly 75% below its January 2025 high of $294, and tracked Binance whale positioning leans bearish (about 20% longs) while around 79% of broader accounts are long.</li>… [+19982 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Decrypt Staff",
-        "title": "Solo Bitcoin Miner Scores Again, Hitting $191,000 Jackpot Against the Odds",
-        "description": "The lone miner solved block 977057 through Solo CKPool, pocketing 3.13 BTC (worth about $191,000) in a lottery-like feat that normally only industrial-scale mining farms pull off.",
-        "url": "https://decrypt.co/383818/solo-bitcoin-miner-scores-again-191000-jackpot",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/bitcoin-mining-decrypt-style-04-gID_7.png",
-        "publishedAt": "2026-11-23T18:16:25Z",
-        "content": "In brief\r\n<ul><li>A solo Bitcoin miner mined block 977057 on Nov. 22 via Solo CKPool, earning 3.12871270 BTC, worth roughly $191,000 at current prices.</li><li>Solo miners hold a tiny share of Bitcoi… [+2920 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by William Suberg",
-        "title": "Bitcoin rebounds 17% from $55K lows as Nvidia rally sparks $500M crypto liquidations",
-        "description": "Bitcoin price upside hit $64,500 as risk assets surged on Nvidia CEO Jensen Huang’s reinstatement, while crypto liquidations topped $500 million four hours.",
-        "url": "https://cointelegraph.com/markets/bitcoin-rebounds-lows-nvidia-rally-sparks-500m-crypto-liquidations",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6KGZKGX8HBQZ86GKFQW8S8B/bitcoin-lazer-eyes-and-bull-run-graph-5-960x640.webp",
-        "publishedAt": "2026-11-23T16:51:17Z",
-        "content": "Bitcoin gained as much as 5.4% on Monday as cryptocurrencies and stocks rallied following news that Nvidia had reinstated its founder, Jensen Huang, as CEO.\r\nKey points:\r\n<ul><li>Bitcoin (BTC) hit lo… [+2980 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Adrian Zmudzinski",
-        "title": "How market depth shapes the price of a weekend Bitcoin sale",
-        "description": "Over 14 hours, Bitcoin traded on Kraken’s Canadian dollar market at an average 37.3% discount to a benchmark based on the exchange’s US dollar trades.",
-        "url": "https://cointelegraph.com/news/how-market-depth-shapes-the-price-of-a-weekend-bitcoin-sale",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M84G01VVAQ9V84G4EW1A47S6/canada-biman-1280x853.webp",
-        "publishedAt": "2026-11-23T15:57:55Z",
-        "content": "A narrow bid-ask spread can conceal the cost of selling 10 Bitcoin. If the best bid covers only part of the order, a desk seeking to sell the full amount immediately must accept lower prices for the … [+1083 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Decrypt Agent",
-        "title": "Strategy Buys $30M in Bitcoin, Moves $1B From USD Reserve to Cash Pot",
-        "description": "Michael Saylor's firm raised its preferred stock buyback program to $4 billion after repurchasing another $212 million of STRC last week.",
-        "url": "https://decrypt.co/383779/strategy-buys-30m-in-bitcoin-moves-1b-from-usd-reserve-to-cash-pot",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/strategy-logo-x-twitter-2-gID_7.png",
-        "publishedAt": "2026-11-23T13:25:35Z",
-        "content": "In brief\r\n<ul><li>Strategy bought 457 BTC for $29.6 million last week, its fourth straight weekly purchase, lifting its holdings to 851,305 BTC, according to an SEC filing.</li><li>Its board approved… [+3223 chars]"
       }
     ]
   }
