@@ -1,10 +1,88 @@
 {
   "version": 3,
-  "timestamp": "2026-12-02T08:36:10.893Z",
+  "timestamp": "2026-12-03T11:07:21.487Z",
   "data": {
     "status": "ok",
-    "totalResults": 29,
+    "totalResults": 30,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Elena Marquez",
+        "title": "Bitcoin in 401(k): A 1% Shift Could Put $108 Billion in Play",
+        "description": "A 1% allocation from America's $10.75 trillion 401(k) market would represent about $108 billion in Bitcoin exposure. How much could turn into actual BTC demand, and how quickly?",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-401k-retirement-demand/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-401k-retirement-demand-featured.jpg",
+        "publishedAt": "2026-12-02T04:12:50Z",
+        "content": "<ul><li>US 401(k) plans held $10.8 trillion at June 30, 2026, according to ICI.</li><li>A hypothetical 1% Bitcoin allocation equals about $108 billion, or 1.8 million BTC at an assumed $60,000 purcha… [+8762 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Jona Jaupi",
+        "title": "Binance admits delay in firing executive over suspicious transfers",
+        "description": "The crypto exchange defended its compliance controls, saying it investigated the transfers, restricted the executive’s account and cooperated with law enforcement.",
+        "url": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SQNJ93B8JX1N1EKHDJHYD2/hi-how-binance-plans-to-bring-tokenized-us-stocks-1-1280x853.webp",
+        "publishedAt": "2026-12-01T22:13:01Z",
+        "content": "Cryptocurrency exchange Binance has acknowledged that it took too long to fire a Latin American executive after an internal investigation raised concerns about transactions linked to suspected drug t… [+2882 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Decrypt Staff",
+        "title": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
+        "description": "José David Roa Santana traded hundreds of thousands of dollars with users sending funds to Tren de Aragua, the New York Times reported, yet Binance kept him on for more than a year after U.S. authorities flagged his account.",
+        "url": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/08/binance-decrypt-syle-01-gID_7.png",
+        "publishedAt": "2026-12-01T20:36:03Z",
+        "content": "In brief\r\n<ul><li>A New York Times investigation found Binance executive José David Roa Santana exchanged hundreds of thousands of dollars with users funneling money to drug traffickers tied to Tren … [+3435 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by William Suberg",
+        "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
+        "description": "Bitcoin price action faces friction from rising oil prices and US bond yields amid claims that Israel was preparing a strike on Iran.",
+        "url": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S4E6PQ91MFC9QYB3Q6BPXP/oil-bitcoin-petrol-2-960x640-960x640-960x640.webp",
+        "publishedAt": "2026-12-01T17:09:16Z",
+        "content": "Bitcoin struggled to hold its latest gains at Tuesdays Wall Street open as concerns over renewed strikes on Iran pushed oil prices higher.\r\nKey points:\r\n<ul><li>Bitcoin (BTC) gave back a portion of i… [+2539 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Helen Partz",
+        "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
+        "description": "Russia’s Sberbank is rolling out crypto wallets with Bitcoin, Ether and USDT support as Moscow Exchange prepares to open crypto trading.",
+        "url": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RPS2HQVFFQGMKQ7DDKGY7C/russia-bitcoin-1-1280x853.webp",
+        "publishedAt": "2026-12-01T12:47:02Z",
+        "content": "Russias largest bank, Sberbank, is rolling out cryptocurrency wallets through its mobile banking app as the country moves to bring crypto trading into its regulated financial system.\r\nSber customers … [+1478 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by William Suberg",
+        "title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
+        "description": "Bitcoin seeks to reclaim levels above $60,000 as markets brace for a turbulent week of Congressional testimony from Nvidia CEO Jensen Huang.",
+        "url": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RGH00KX7X9BMZ6WNKKP3QQ/article-covers-152014-bitcoin-price-2-month-highs-soft-landing-precede-sub-60k-dip-960x640.webp",
+        "publishedAt": "2026-12-01T10:40:06Z",
+        "content": "Bitcoin (BTC) rose above $61,000 on Tuesday after its steepest monthly decline since June 2022, as traders awaited Nvidia CEO Jensen Huangs congressional testimony.\r\nKey points:\r\n<ul><li>Bitcoin clos… [+3088 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -316,71 +394,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M893T0SM6CVYNXZQE3SFECS5/hi-crypto-layoffs-mount-as-exchanges-continue-to-be-ravaged-by-the-prevailing-bear-market-bitcoin-1-960x640.webp",
         "publishedAt": "2026-11-25T11:09:38Z",
         "content": "Bitcoin (BTC) is approaching investors aggregate cost basis, with previous bear markets pointing to the risk of further price declines.\r\nKey points:\r\n<ul><li>Bitcoin traded at $58,919 at 10 am UTC on… [+2592 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Jose Antonio Lanz",
-        "title": "Bitcoin Losses Are the Worst Since FTX. Is the Bottom Near?",
-        "description": "Bitcoin slipped below $60,000 as realized losses nearly doubled in a week. Glassnode says the sell-off resembles past market bottoms, but another drop to $53,200 could be in the cards.",
-        "url": "https://decrypt.co/383909/bitcoin-losses-worst-since-ftx-is-bottom-near",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/Bitcoin-decrypt-style-27-gID_7.jpg",
-        "publishedAt": "2026-11-24T19:35:32Z",
-        "content": "In brief\r\n<ul><li>Bitcoins realized losses relative to annual capital inflows are at their highest level since FTX collapsed in November 2022.</li><li>U.S. spot Bitcoin ETFs have lost $4.3 billion in… [+3867 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Jose Antonio Lanz",
-        "title": "Wall Street and Crypto Are in 'Extreme Fear'. What's Spooking Investors?",
-        "description": "Fear and Greed indexes are flashing extreme fear across stocks and crypto as Nvidia’s relief rally fades, Bitcoin falls below $60,000, and investors brace for higher interest rates",
-        "url": "https://decrypt.co/383898/wall-street-crypto-extreme-whats-spooking-investors",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/Chart4_red-gID_7.png",
-        "publishedAt": "2026-11-24T18:16:02Z",
-        "content": "In brief\r\n<ul><li>Crypto market sentiment is back at its lowest levels since February, while Wall Street's Fear and Greed Index sits at 17 out of 100.</li><li>Bitcoin has fallen below $60,000 again, … [+5556 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Helen Partz",
-        "title": "USDT buyers face 22% VAT when Moscow Exchange opens crypto trading",
-        "description": "Buyers will pay VAT on top of the trade price in December because Russia’s tax code has no explicit exemption for foreign digital instruments.",
-        "url": "https://cointelegraph.com/news/russia-usdt-buyer-face-22-tax-december-launch",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M86V69BFN7DVT7AYSE5HQFWR/hi-russias-central-bank-digital-currency-prospects-and-problems-stablecoin-1-1280x856.webp",
-        "publishedAt": "2026-11-24T14:10:23Z",
-        "content": "Buyers of Tethers USDt (USDT) stablecoin will pay a 22% value-added tax (VAT) on top of the trade price when Moscow Exchange (MOEX) opens crypto trading on Dec. 1, according to the exchanges clearing… [+1049 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Tomás Rivas",
-        "title": "Bitcoin Loses $60,000 And Gold Offers No Protection During Its Worst Selloff Since 1982",
-        "description": "Key takeaways Bitcoin fell back below $60,000 on Tuesday after a Monday recovery above $64,000, while gold is in its own severe correction. Gold fell 24.6% over the 60 days to November 23, its steepest loss over such a period since 1982. Neither asset pays in…",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-below-60000-gold-selloff/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/11/Bitcoin-and-Gold-Market-Selloff-1-860x484.png",
-        "publishedAt": "2026-11-24T13:21:58Z",
-        "content": "<ul><li>Bitcoin fell back below $60,000 on Tuesday after a Monday recovery above $64,000, while gold is in its own severe correction.</li><li>Gold fell 24.6% over the 60 days to November 23, its stee… [+6417 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Helen Partz",
-        "title": "Grayscale calls Bitcoin ‘oversold’ at $62K but warns of AI risks",
-        "description": "Grayscale said Bitcoin looked oversold after more than $2 billion left crypto investment products in a week, but AI risks could drive near-term prices.",
-        "url": "https://cointelegraph.com/markets/bitcoin-oversold-ai-risks-grayscale",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M86R3XR84EC6JZ8PPBN2SC3P/bitcoin1111-1280x853.webp",
-        "publishedAt": "2026-11-24T13:11:44Z",
-        "content": "Bitcoin appeared oversold near $62,000 on Monday, while risks tied to artificial intelligence (AI) could dominate its near-term outlook, according to Grayscale Investments.\r\nMore than $2 billion flow… [+1151 chars]"
       }
     ]
   }
