@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-04T07:39:46.852Z",
+  "timestamp": "2026-12-04T16:45:50.843Z",
   "data": {
     "status": "ok",
     "totalResults": 31,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Coinjournal.net"
+        },
+        "author": "Hassan Maishera",
+        "title": "Ethereum price forecast: ETH approaches a historical bottom zone",
+        "description": "Key takeaways Ethereum (ETH) trades near $1,575 after declining approximately 40% from its October high. Ethereum’s MVRV ratio has fallen below 0.7, approaching levels historically associated with major market bottoms. Ethereum faces immediate resistance at $…",
+        "url": "https://coinjournal.net/news/ethereum-price-forecast-eth-approaches-a-historical-bottom-zone/",
+        "urlToImage": "https://coinjournal.net/wp-content/uploads/2026/02/ethereum-price-decline-market-volatility.png",
+        "publishedAt": "2026-12-03T09:25:48Z",
+        "content": "Key takeaways\r\n<ul><li>Ethereum (ETH) trades near $1,575 after declining approximately 40% from its October high.</li><li>Ethereum’s MVRV ratio has fallen below 0.7, approaching levels historically a… [+4397 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -394,19 +407,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/11/saylor-net-worth-cover-upload.jpg",
         "publishedAt": "2026-11-26T20:14:20Z",
         "content": "<ul><li>Michael Saylor’s estimated net worth has fallen about $6 billion, from $9.3 billion in October 2025 to roughly $3.3 billion on November 25, 2026, a 64.5% drop per Forbes.</li><li>The $6 billi… [+7244 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Adrian Zmudzinski",
-        "title": "How EU brokers could lose access to Kyrgyz crypto exchanges",
-        "description": "Adding Kyrgyzstan to an EU sanctions list could cost European brokers access to trading and settlement partners, even if Brussels never names the exchanges.",
-        "url": "https://cointelegraph.com/news/how-eu-brokers-could-lose-access-to-kyrgyz-crypto-exchanges",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8C3GD14M87H9WKHF5WVDZN0/hi-from-kyrgyzstan-how-cryptocurrencies-are-regulated-in-the-central-asia-1280x853.webp",
-        "publishedAt": "2026-11-26T15:45:07Z",
-        "content": "A European Union sanctions list published in July has an empty annex for more countries, and Kyrgyzstan could be its first entry.\r\nWhen authorities disrupted the Russian crypto exchange Garantex in M… [+1211 chars]"
       }
     ]
   }
