@@ -1,10 +1,88 @@
 {
   "version": 3,
-  "timestamp": "2026-12-03T11:07:21.488Z",
+  "timestamp": "2026-12-04T07:39:46.852Z",
   "data": {
     "status": "ok",
-    "totalResults": 30,
+    "totalResults": 31,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Nate Kostar",
+        "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
+        "description": "CoinShares expects persistent inflation, restrictive monetary policy and subdued demand from large Bitcoin holders to limit the cryptocurrency’s upside in 2027.",
+        "url": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W8JBJVTSWG3SCYNATYSQGG/hi-bitcoin-copying-2022-almost-perfectly.png",
+        "publishedAt": "2026-12-02T22:04:48Z",
+        "content": "Bitcoin could trade between $60,000 and $90,000 in 2027 until inflation clearly eases, with expectations of further interest rate hikes limiting its near-term upside, according to a new report from d… [+2721 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Gaming Giant Trades 79.5 Million Shares for Bitcoin Mining Power",
+        "description": "NIP Group paid 79.5 million shares for Bitcoin mining equipment. A closer look at its SEC filings shows how dilution and a reduced capacity target change the economics of the deal.",
+        "url": "https://www.newsbtc.com/bitcoin-mining/nip-group-bitcoin-mining-79-million-shares/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/nip-group-bitcoin-mining-featured.jpg",
+        "publishedAt": "2026-12-02T18:47:05Z",
+        "content": "<ul><li>NIP issued 79.5 million Class A ordinary shares for mining machines in a transaction that closed on November 13 and was announced December 2.</li><li>The acquisition adds 1.44 EH/s, taking re… [+6782 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Jose Antonio Lanz",
+        "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
+        "description": "The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack, but a court order cannot move the stolen coins itself.",
+        "url": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/10/binance-decrypt-style-02-gID_7.jpg",
+        "publishedAt": "2026-12-02T17:36:03Z",
+        "content": "In brief\r\n<ul><li>Binance used small Bitcoin transactions to deliver court orders to 23,444 addresses linked to its October hack.</li><li>An Abu Dhabi court authorized blockchain-based legal notices … [+3642 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by William Suberg",
+        "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
+        "description": "Bitcoin faces ongoing pressure as tech stocks slump over Nvidia CEO Jensen Huang’s comments on China chip shipments.",
+        "url": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VQ902DY3315HS8CC83CSN9/article-covers-153214-bitcoin-classic-uptober-bulls-defend-60k-btc-price-1280x853-1280x853.webp",
+        "publishedAt": "2026-12-02T17:10:07Z",
+        "content": "Bitcoin slid further below $60,000 at Wednesdays Wall Street open as Nvidia dragged US tech stocks lower.\r\nKey points:\r\n<ul><li>Bitcoin (BTC) slid to intraday lows of $59,165 on Wednesday as markets … [+2971 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitcoin’s Four-Year Cycle: Is a 53% Crash Enough to End the Bear Market?",
+        "description": "Bitcoin’s four-year cycle suggests the market could be approaching a recovery phase. Historical drawdowns and billions in ETF withdrawals tell a more complicated story.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-four-year-cycle-bear-market-2027/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-four-year-cycle-bear-market-2027.jpg",
+        "publishedAt": "2026-12-02T13:48:01Z",
+        "content": "<ul><li>Bitcoin traded near $59,713 on December 2, approximately 53% below its $126,080 record.</li><li>The timing of the downturn resembles earlier Bitcoin cycles, but its depth has been considerabl… [+7470 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Yohan Yun",
+        "title": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
+        "description": "Kaizen’s Brian Jung outlines the price he’s going long on Bitcoin again, explains his interest in Hyperliquid and predicts social trading will shape the next cycle.",
+        "url": "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PA5NQAN1A2KPNYDA486AAH/brian-jung-trade-secrets-1280x853.webp",
+        "publishedAt": "2026-12-02T13:30:00Z",
+        "content": "Bitcoin could continue falling in what has been one of its worst years in recent memory, but Kaizen founder Brian Jung is already on the hunt for levels to buy.\r\nJung is an investor and finance YouTu… [+5630 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -329,71 +407,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8C3GD14M87H9WKHF5WVDZN0/hi-from-kyrgyzstan-how-cryptocurrencies-are-regulated-in-the-central-asia-1280x853.webp",
         "publishedAt": "2026-11-26T15:45:07Z",
         "content": "A European Union sanctions list published in July has an empty annex for more countries, and Kyrgyzstan could be its first entry.\r\nWhen authorities disrupted the Russian crypto exchange Garantex in M… [+1211 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Christina Comben",
-        "title": "7 bizarre things crypto whales spent a fortune on",
-        "description": "From space tickets that failed to launch, to paying way too much for bizarre artworks and immortality, here are 7 of the strangest purchases by whales with more crypto than sense",
-        "url": "https://cointelegraph.com/magazine/7-bizarre-things-crypto-whales-spent-a-fortune-on",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8AJF5HX1DMMV7AVXD5FM0BD/transformed-surreal-scene-1280x720.webp",
-        "publishedAt": "2026-11-26T13:30:00Z",
-        "content": "They say a fool and his money are soon parted, but perhaps the idiom should be extended to crypto multi-millionaires and billionaires, who get their kicks from spending their fortunes on some truly b… [+6416 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Ezra Reguerra",
-        "title": "Bitcoin ETF November outflows top $5B, Morgan Stanley bucks trend",
-        "description": "US spot Bitcoin ETFs recorded $5.39 billion in net outflows in November through Wednesday, while Morgan Stanley’s fund drew $114.1 million, per Farside Investors.",
-        "url": "https://cointelegraph.com/markets/morgan-stanley-bitcoin-etf-trend-outflows-november",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M25BCMVHPH5H5NSCSEW4N3JQ/hi-what-is-a-bitcoin-node-a-beginners-guide-on-blockchain-nodes-etf-1-1280x853.webp",
-        "publishedAt": "2026-11-26T09:42:34Z",
-        "content": "US spot Bitcoin exchange-traded funds (ETFs) collectively recorded $5.39 billion in net outflows in November after adding $453 million to the red column on Wednesday but Morgan Stanleys fund has been… [+1343 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Felix Ng",
-        "title": "Senate Democrats urge SEC to scrap crypto, tokenized stock exemptions",
-        "description": "US Senators Elizabeth Warren and Chris Van Hollen, among others, have taken aim at two recent SEC efforts to ease regulatory requirements for the crypto industry.",
-        "url": "https://cointelegraph.com/news/senate-democrats-urge-sec-to-scrap-crypto-tokenized-stock-exemptions",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8AYBSWPYBQEZSFKNS3QMFEP/hi-fungible-tokens-turn-monopoly-money-into-cryptocurrency-sec-1280x853.webp",
-        "publishedAt": "2026-11-26T04:24:45Z",
-        "content": "US Senators Elizabeth Warren and Chris Van Hollen have urged the US Securities and Exchange Commission to drop a proposal that would allow eligible crypto projects to raise funds from US investors wi… [+4159 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Helen Partz",
-        "title": "Ukraine passes bill to legalize crypto and tax profits at 23%",
-        "description": "Ukraine passed a cryptocurrency regulation bill introducing a 23% tax on individual crypto profits and establishing regulatory oversight of stablecoins.",
-        "url": "https://cointelegraph.com/news/ukraine-passes-bill-crypto-regulation-tax",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8992X91RDVP095WKH0ZV4TH/u11111-1280x853.webp",
-        "publishedAt": "2026-11-25T13:02:09Z",
-        "content": "Ukraines parliament passed a bill Wednesday to regulate the cryptocurrency market and tax individuals profits from digital asset transactions.\r\nThe bill secured 271 votes in its final reading. Its ma… [+1096 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by William Suberg",
-        "title": "Bitcoin price may fall below $53K if bear-market history repeats",
-        "description": "Bitcoin price downside targets focused on the $53,200 realized price as research saw pointed to bear-market patterns continuing for BTC/USD.",
-        "url": "https://cointelegraph.com/markets/bitcoin-price-bear-market-history-repeats",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M893T0SM6CVYNXZQE3SFECS5/hi-crypto-layoffs-mount-as-exchanges-continue-to-be-ravaged-by-the-prevailing-bear-market-bitcoin-1-960x640.webp",
-        "publishedAt": "2026-11-25T11:09:38Z",
-        "content": "Bitcoin (BTC) is approaching investors aggregate cost basis, with previous bear markets pointing to the risk of further price declines.\r\nKey points:\r\n<ul><li>Bitcoin traded at $58,919 at 10 am UTC on… [+2592 chars]"
       }
     ]
   }
