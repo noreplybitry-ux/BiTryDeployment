@@ -1,10 +1,62 @@
 {
   "version": 3,
-  "timestamp": "2026-12-04T16:45:50.843Z",
+  "timestamp": "2026-12-04T23:43:02.767Z",
   "data": {
     "status": "ok",
-    "totalResults": 31,
+    "totalResults": 32,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Jona Jaupi",
+        "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+        "description": "Crypto stocks fell sharply while cybersecurity and quantum computing shares rallied as investors weighed the security risks posed by advances in AI.",
+        "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5ZF47DDZ978GBXA3FCAVDQG/hi-bitcoins-quantum-upgrade-path-what-bip-360-changes-and-what-it-doesnt-1-1280x853.webp",
+        "publishedAt": "2026-12-03T18:49:01Z",
+        "content": "Shares of crypto-related companies fell sharply on Thursday while cybersecurity and quantum computing stocks rallied, as investors weighed the potential risks that recent advances in artificial intel… [+4532 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Jose Antonio Lanz",
+        "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
+        "description": "Bitcoin is suffering its sharpest daily sell-off in four years, breaking a historically significant support zone even as long-term holders accumulate at levels not seen since the FTX collapse.",
+        "url": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/Bitcoin-decrypt-style-27-gID_7.jpg",
+        "publishedAt": "2026-12-03T16:58:47Z",
+        "content": "In brief\r\n<ul><li>Bitcoin fell below $53,000, erasing more than two years of price gains and nearly 60% of its value since its all-time high.</li><li>Accumulation addresses absorbed 85,000 BTC over 3… [+4152 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by William Suberg",
+        "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
+        "description": "Bitcoin sees a break from chain-reaction selling pressure at the start of the US trading session, with BTC/USD producing a relief bounce to $55,000.",
+        "url": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YB32VY25A3FTE6ASJYQGZF/hi-is-bitcoin-a-hedge-against-inflation-960x640.webp",
+        "publishedAt": "2026-12-03T16:54:43Z",
+        "content": "Bitcoin sought a rebound toward $55,000 after Thursdays Wall Street open as traders digested a trip to 28-month lows.\r\nKey points:\r\n<ul><li>Bitcoin (BTC) reached local highs of $55,000 after the star… [+3159 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitcoin Price Prediction 2027: Could BTC Fall Below $50,000?",
+        "description": "Bitcoin's latest sell-off puts $50,000 in focus. Our 2027 price prediction examines downside risks, quantum threats, institutional demand and recovery scenarios.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-prediction-2027/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-price-prediction-2027-cover.jpg",
+        "publishedAt": "2026-12-03T16:53:10Z",
+        "content": "<ul><li>Bitcoin fell close to $51,000 on December 3 before recovering toward $53,000.</li><li>Bitwises December research placed Bitcoins network realized price at $53,500 and its long-term holder rea… [+8083 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -368,45 +420,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8ESH2B3W3M02NVS1RNS6AQH/crypto-bitcoin-btc-price-960x640-960x640.webp",
         "publishedAt": "2026-11-27T16:48:51Z",
         "content": "Bitcoin touched $62,100 on Friday as risk assets and precious metals rose during a shortened US trading session following the Thanksgiving holiday.\r\nKey points:\r\n<ul><li>Bitcoin (BTC) experienced sud… [+3166 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Helen Partz",
-        "title": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
-        "description": "Binance co-CEO Yi He says the crypto exchange plans to launch a tokenized IPO program to help companies issue shares onchain once regulators approve it.",
-        "url": "https://cointelegraph.com/news/binance-ipo-program-regulatory-approval-yi-he",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8EJFC8H3G5TK8AK4NXK7WYY/he-yi-1280x853.webp",
-        "publishedAt": "2026-11-27T13:44:00Z",
-        "content": "Cryptocurrency exchange Binance plans to launch a tokenized initial public offering (IPO) program for onchain share issuance once it receives regulatory approval.\r\nThe project forms part of Binances … [+976 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Felix Ng",
-        "title": "Japan’s crypto security group taps SEAL to speed up hack response",
-        "description": "The partnership comes weeks after a third-party data breach exposed hundreds of thousands of customer email addresses belonging to two Japanese crypto exchanges.",
-        "url": "https://cointelegraph.com/news/japans-crypto-security-group-taps-seal-to-speed-up-hack-response",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8DPYBXC89VZD6RYR0TH6TY2/hi-sponsored-of-nexo-2-1280x853.webp",
-        "publishedAt": "2026-11-27T05:22:36Z",
-        "content": "Japans crypto industry cybersecurity group has signed an agreement with US nonprofit Security Alliance (SEAL) to improve the detection of cyberattacks and respond to incidents more effectively.\r\nAcco… [+1333 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Tomás Rivas",
-        "title": "Michael Saylor’s Net Worth Plunges $6 Billion: The Cost of His Bitcoin Bet",
-        "description": "Key takeaways Michael Saylor’s estimated net worth has fallen about $6 billion, from $9.3 billion in October 2025 to roughly $3.3 billion on November 25, 2026, a 64.5% drop per Forbes. The $6 billion is a drop in estimated wealth, not a confirmed cash loss or…",
-        "url": "https://www.newsbtc.com/bitcoin-news/michael-saylor-net-worth/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/11/saylor-net-worth-cover-upload.jpg",
-        "publishedAt": "2026-11-26T20:14:20Z",
-        "content": "<ul><li>Michael Saylor’s estimated net worth has fallen about $6 billion, from $9.3 billion in October 2025 to roughly $3.3 billion on November 25, 2026, a 64.5% drop per Forbes.</li><li>The $6 billi… [+7244 chars]"
       }
     ]
   }
