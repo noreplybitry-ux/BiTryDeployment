@@ -1,10 +1,49 @@
 {
   "version": 3,
-  "timestamp": "2026-12-05T16:18:44.179Z",
+  "timestamp": "2026-12-05T22:59:23.517Z",
   "data": {
     "status": "ok",
-    "totalResults": 32,
+    "totalResults": 31,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Jose Antonio Lanz",
+        "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+        "description": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
+        "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/10/panic-decrypt-style-02-gID_7.jpg",
+        "publishedAt": "2026-12-04T18:44:59Z",
+        "content": "In brief\r\n<ul><li>Bitcoin fell below $50,000 on Friday, reaching its lowest price since 2024 and extending Thursday's double-digit sell-off.</li><li>CoinMarketCap's Crypto Fear and Greed Index hit a … [+6190 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Jose Antonio Lanz",
+        "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+        "description": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years.",
+        "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png",
+        "publishedAt": "2026-12-04T18:15:47Z",
+        "content": "In brief\r\n<ul><li>Elon Musk said recent advances in artificial intelligence pose no immediate risk to cryptocurrency holdings or bank accounts.</li><li>The billionaire praised Bitcoins design and sca… [+4157 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Decrypt Staff",
+        "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
+        "description": "The billionaire investor says crypto never delivered the apps he expected, but he's keeping a smaller stake in case he's wrong.",
+        "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/05/decrypt-style-mark-cuban-gID_7.jpg",
+        "publishedAt": "2026-12-04T17:36:03Z",
+        "content": "In brief\r\n<ul><li>Mark Cuban said on X that he still holds \"millions of dollars worth\" of crypto, a fraction of his former stake, \"just in case I'm wrong.\"</li><li>He argued that Bitcoin and most of … [+3567 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -368,58 +407,6 @@
         "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/brian-armstrong-coinbase-decrypt-style-2-gID_7.png",
         "publishedAt": "2026-11-30T12:42:26Z",
         "content": "In brief\r\n<ul><li>Bitcoin traded near $59,200, down 23.5% so far in November, putting it on course for its worst month since June 2022.</li><li>Coinbase CEO Brian Armstrong said Bitcoin has \"probably… [+3660 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "56% of Bitcoin Supply Is Underwater. What Happens Near $47,500?",
-        "description": "Key takeaways Bitcoin supply in loss reached 56% on November 28, compared with approximately 55% around the 2022 FTX bottom. The $47,500 estimate is a conditional 60% supply-in-loss threshold, not a price prediction. The November 28 reference price was about …",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-supply-in-loss-47500/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/11/bitcoin-underwater-supply-featured.jpg",
-        "publishedAt": "2026-11-30T09:50:45Z",
-        "content": "<ul><li>Bitcoin supply in loss reached 56% on November 28, compared with approximately 55% around the 2022 FTX bottom.</li><li>The $47,500 estimate is a conditional 60% supply-in-loss threshold, not … [+8219 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Helen Partz",
-        "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
-        "description": "Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion.",
-        "url": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8NPC6CGC2BF2YTTC8FCG3Q3/hi-while-the-crypto-market-dropped-bitcoin-1280x853.webp",
-        "publishedAt": "2026-11-30T09:09:56Z",
-        "content": "US-listed spot Bitcoin exchange-traded funds (ETFs) are approaching $6 billion in November net outflows, putting them on track for their worst month on record ahead of Mondays final trading session.\r… [+1132 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin Price: $257 Million in Short Liquidations at Risk Above $59,900",
-        "description": "A Hyperliquid snapshot at bitcoin price of $59,900 shows $257 million in potential short liquidations and $426 million in long exposure across its displayed price ranges.",
-        "url": "https://www.newsbtc.com/news/bitcoin/bitcoin-price-short-liquidation-risk/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/11/bitcoin-short-liquidation-risk.jpg",
-        "publishedAt": "2026-11-29T15:13:17Z",
-        "content": "<ul><li>Ironflows Hyperliquid snapshot puts potential short liquidations at $256.74 million across the displayed upside range.</li><li>Potential long liquidations total $426.01 million across the dis… [+3055 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Ethereum Whale Exits 11,106 ETH Stake, But $25 Million Loss Raises Questions",
-        "description": "Key takeaways An Ethereum whale reportedly withdrew 11,106 ETH from staking after originally staking 10,117 ETH, a gain of 989 ETH (about 9.8%). Valued at the reported entry price of $4,277 and exit price of $1,645, the position fell from about $43.27 million…",
-        "url": "https://www.newsbtc.com/ethereum-news/ethereum-whale-staking-loss/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/11/eth-whale-unstake-1200.jpg",
-        "publishedAt": "2026-11-29T09:27:37Z",
-        "content": "<ul><li>An Ethereum whale reportedly withdrew 11,106 ETH from staking after originally staking 10,117 ETH, a gain of 989 ETH (about 9.8%).</li><li>Valued at the reported entry price of $4,277 and exi… [+5338 chars]"
       }
     ]
   }
