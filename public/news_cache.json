@@ -1,9 +1,9 @@
 {
   "version": 3,
-  "timestamp": "2026-12-04T23:43:02.766Z",
+  "timestamp": "2026-12-05T07:00:30.845Z",
   "data": {
     "status": "ok",
-    "totalResults": 32,
+    "totalResults": 31,
     "articles": [
       {
         "source": {
@@ -407,19 +407,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/11/easagd.jpg",
         "publishedAt": "2026-11-27T19:36:08Z",
         "content": "Bitcoin can move sharply overnight, during a weekend or while a trader is away from their screen. By the time they check the price again, a level they were watching may already have been broken.\r\nTha… [+6870 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by William Suberg",
-        "title": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
-        "description": "Bitcoin price volatility returned at the Wall Street open as BTC/USD dropped to local lows of $58,700 while stocks and gold headed higher.",
-        "url": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8ESH2B3W3M02NVS1RNS6AQH/crypto-bitcoin-btc-price-960x640-960x640.webp",
-        "publishedAt": "2026-11-27T16:48:51Z",
-        "content": "Bitcoin touched $62,100 on Friday as risk assets and precious metals rose during a shortened US trading session following the Thanksgiving holiday.\r\nKey points:\r\n<ul><li>Bitcoin (BTC) experienced sud… [+3166 chars]"
       }
     ]
   }
