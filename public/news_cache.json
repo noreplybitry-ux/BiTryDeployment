@@ -1,10 +1,62 @@
 {
   "version": 3,
-  "timestamp": "2026-12-05T07:00:30.845Z",
+  "timestamp": "2026-12-05T16:18:44.179Z",
   "data": {
     "status": "ok",
-    "totalResults": 31,
+    "totalResults": 32,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Decrypt Agent",
+        "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
+        "description": "The bank now sees Bitcoin ending 2026 at $60,000, as holders lock in what Glassnode called \"the largest capitulation day ever.\"",
+        "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/09/Bitcoin-decrypt-style-23-gID_7.jpg",
+        "publishedAt": "2026-12-04T15:45:42Z",
+        "content": "In brief\r\n<ul><li>Standard Chartered cut its Bitcoin forecasts through 2030, and now expects it to end 2026 at $60,000 and 2027 at $100,000, down from $100,000 and $200,000.</li><li>The bank said aro… [+5403 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Zoltan Vardai",
+        "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+        "description": "Gemini is assessing a switch to Amazon CloudFront after co-founder Cameron Winklevoss criticized Cloudflare CEO Matthew Prince’s warning about cryptography.",
+        "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90ABJ278Q5AK7880SJA0GJ0/winklevoss-1280x853.webp",
+        "publishedAt": "2026-12-04T12:38:40Z",
+        "content": "US crypto exchange Gemini is assessing a switch to Amazon CloudFront after co-founder Cameron Winklevoss criticized Cloudflare CEO Matthew Princes warning about widely used cryptography.\r\nWhen a vend… [+1124 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by William Suberg",
+        "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+        "description": "Bitcoin fell to $50,000 for the first time since August 2024 while onchain realized losses set all-time highs on Thursday.",
+        "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M908WEVVDNHDXC0DFNZZ2BPY/bear-bang-reg-falling-crypto-bitcoin-960x640.webp",
+        "publishedAt": "2026-12-04T10:54:21Z",
+        "content": "Bitcoin (BTC) threatened to drop below $50,000 on Friday as the crypto industry pledged to address quantum security threats.\r\nKey points:\r\n<ul><li>Bitcoin losses hit 6.6% on Friday, taking BTC/USD to… [+3642 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Coinjournal.net"
+        },
+        "author": "Hassan Maishera",
+        "title": "Bitcoin risks falling below $50,000 amid market crash",
+        "description": "Key takeaways Bitcoin (BTC) trades at $50,700 on Friday, its lowest level since August 2024. The cryptocurrency market crash triggered billions of dollars in leveraged liquidations, marking the highest liquidation levels since mid-August. BTC risks falling be…",
+        "url": "https://coinjournal.net/news/bitcoin-risks-falling-below-50000-amid-market-crash/",
+        "urlToImage": "https://coinjournal.net/wp-content/uploads/2026/10/bitcoins-slide.png",
+        "publishedAt": "2026-12-04T08:16:00Z",
+        "content": "Key takeaways\r\n<ul><li>Bitcoin (BTC) trades at $50,700 on Friday, its lowest level since August 2024.</li><li>The cryptocurrency market crash triggered billions of dollars in leveraged liquidations, … [+4156 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -368,45 +420,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/11/eth-whale-unstake-1200.jpg",
         "publishedAt": "2026-11-29T09:27:37Z",
         "content": "<ul><li>An Ethereum whale reportedly withdrew 11,106 ETH from staking after originally staking 10,117 ETH, a gain of 989 ETH (about 9.8%).</li><li>Valued at the reported entry price of $4,277 and exi… [+5338 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "BlackRock Bitcoin ETF Loses $2.8 Billion in Eight Consecutive Trading Sessions",
-        "description": "Key takeaways US spot Bitcoin ETFs recorded net outflows in eight straight sessions from November 17 to 27, totaling about $3.44 billion. BlackRock’s IBIT accounted for about $2.79 billion of that, roughly 81%. Friday’s shortened session still saw $389 millio…",
-        "url": "https://www.newsbtc.com/bitcoin-news/blackrock-bitcoin-etf-outflows-november-2026/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/11/blackrock-bitcoin-etf-outflows-featured.jpg",
-        "publishedAt": "2026-11-28T08:59:59Z",
-        "content": "<ul><li>US spot Bitcoin ETFs recorded net outflows in eight straight sessions from November 17 to 27, totaling about $3.44 billion.</li><li>BlackRock’s IBIT accounted for about $2.79 billion of that,… [+4716 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Jose Antonio Lanz",
-        "title": "4 Scary Bitcoin Charts That Suggest This Bear Market Is Different",
-        "description": "Bitcoin is trading below several of its most popular long-term price models, breaking historical support levels that previously helped investors anticipate the cryptocurrency's eventual recovery from prolonged, painful bear markets.",
-        "url": "https://decrypt.co/384177/bitcoin-4-scary-charts-crypto-winter-bear-market",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2024/04/bear-holding-bitcoin-btc-gID_7.jpeg",
-        "publishedAt": "2026-11-27T19:46:02Z",
-        "content": "In brief\r\n<ul><li>Bitcoin fell below $60,000 on Friday, trading more than 52% below its all-time high as its daily technical indicators remain bearish.</li><li>Bitcoin has slipped below Bitbo's Power… [+7206 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Tony The Bull Severino",
-        "title": "How PrimeXBT’s TradingView Integration Helps Traders Navigate Always-on Crypto Markets",
-        "description": "Bitcoin can move sharply overnight, during a weekend or while a trader is away from their screen. By the time they check the price again, a level they were watching may already have been broken. That is why alerts, technical indicators and tools for testing s…",
-        "url": "https://www.newsbtc.com/crypto-news/how-primexbts-tradingview-integration-helps-traders-navigate-always-on-crypto-markets/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/11/easagd.jpg",
-        "publishedAt": "2026-11-27T19:36:08Z",
-        "content": "Bitcoin can move sharply overnight, during a weekend or while a trader is away from their screen. By the time they check the price again, a level they were watching may already have been broken.\r\nTha… [+6870 chars]"
       }
     ]
   }
