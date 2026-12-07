@@ -1,10 +1,36 @@
 {
   "version": 3,
-  "timestamp": "2026-12-07T03:10:45.234Z",
+  "timestamp": "2026-12-07T14:56:12.456Z",
   "data": {
     "status": "ok",
-    "totalResults": 31,
+    "totalResults": 33,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitcoin Miner Wallets Holding $471 Million Wake After Nearly 17 Years",
+        "description": "Bitcoin miner wallets holding $471 million have reportedly become active after nearly 17 years. Their holdings equal roughly 24 days of new Bitcoin issuance.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-miner-wallets-10800-btc/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-dormant-miner-wallets-featured.jpg",
+        "publishedAt": "2026-12-06T09:35:09Z",
+        "content": "<ul><li>216 reactivated Bitcoin miner wallets holding 10,800 BTC were reactivated on December 6.</li><li>The holdings were valued at about $471 million in the source snapshot; a sale of that amount h… [+6085 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitcoin Realized Losses Hit $5 Billion in a Single Day: Can BTC Recover?",
+        "description": "Bitcoin recorded about $5 billion in realized losses on December 4, following a $4 billion record the previous day. What the numbers reveal about the sell-off and a potential bottom.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-realized-losses-5-billion/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-realized-losses-5-billion-featured.jpg",
+        "publishedAt": "2026-12-06T03:46:57Z",
+        "content": "<ul><li>Bitcoin holders realized approximately $5 billion in losses on December 4, following $4 billion the previous day.</li><li>The two-day total of $9 billion set a record in Glassnodes data.</li>… [+5792 chars]"
+      },
       {
         "source": {
           "id": null,
