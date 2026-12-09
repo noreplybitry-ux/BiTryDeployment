@@ -1,10 +1,49 @@
 {
   "version": 3,
-  "timestamp": "2026-12-08T16:26:54.625Z",
+  "timestamp": "2026-12-09T02:24:20.949Z",
   "data": {
     "status": "ok",
     "totalResults": 34,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Jona Jaupi",
+        "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+        "description": "Bitcoin recovers some of last week’s losses as investors reassess quantum risks and prepare for the Fed’s final interest rate decision of 2026.",
+        "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992MQ7GK67VNMY4MT68XN6Z/hi-what-determines-bitcoins-price-across-exchanges.png",
+        "publishedAt": "2026-12-07T21:21:48Z",
+        "content": "Bitcoins recovery gathered pace on Monday as investors weighed whether the worst of last weeks sell-off had passed.\r\nBitcoin (BTC) was trading at $47,660 as of 06:55 p.m. UTC on Monday, up nearly 4% … [+3609 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Jose Antonio Lanz",
+        "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
+        "description": "Binance has moved more than 340,000 BTC into fresh addresses and pledged at least $10 million to help the crypto industry prepare for future threats from AI and quantum computing.",
+        "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/08/binance-decrypt-syle-01-gID_7.png",
+        "publishedAt": "2026-12-07T20:33:41Z",
+        "content": "In brief\r\n<ul><li>Binance moved 340,525.76 BTC from nine old cold storage addresses into eight new SegWit addresses, according to Galaxy Research.</li><li>The amount of Bitcoin with exposed public ke… [+4619 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Elena Marquez",
+        "title": "Bitmine Nears 5% of Ethereum Supply, Projects $259M a Year From Staking",
+        "description": "Bitmine’s Ethereum holdings reach 6.1 million ETH, nearly 5% of supply, with $259 million in projected annual staking revenue and a new $385 million buyback plan.",
+        "url": "https://www.newsbtc.com/altcoin-news/bitmine-ethereum-holdings-staking/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitmine-ethereum-staking-featured.jpg",
+        "publishedAt": "2026-12-07T19:35:55Z",
+        "content": "<ul><li>Bitmine holds 6,101,827 ETH, about 4.99% of Ethereums estimated supply.</li><li>The company is roughly 13,173 ETH short of its 5% target, based on its rounded supply estimate.</li><li>Its sta… [+6380 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -407,45 +446,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RGH00KX7X9BMZ6WNKKP3QQ/article-covers-152014-bitcoin-price-2-month-highs-soft-landing-precede-sub-60k-dip-960x640.webp",
         "publishedAt": "2026-12-01T10:40:06Z",
         "content": "Bitcoin (BTC) rose above $61,000 on Tuesday after its steepest monthly decline since June 2022, as traders awaited Nvidia CEO Jensen Huangs congressional testimony.\r\nKey points:\r\n<ul><li>Bitcoin clos… [+3088 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Felix Ng",
-        "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
-        "description": "New estimates suggest crypto exchanges hold 230,000 Bitcoin worth $13.9 billion outside cold storage at the start of November, offering a snapshot of how much cryptocurrency can be exposed in attacks targeting hot wallets.",
-        "url": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M341PM2NEVWDHH81XGPNVJZ5/purse-key-keyboard-sponsor3-1-1280x853.webp",
-        "publishedAt": "2026-12-01T04:30:35Z",
-        "content": "Crypto exchanges held about 230,000 Bitcoin outside of cold storage at the start of November, according to new data from CryptoQuant, as hackers stole billions of dollars in cryptocurrency from inter… [+2610 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Tomás Rivas",
-        "title": "Bitcoin Whale Closes $121 Million in Shorts in Just Over Five Hours",
-        "description": "Key takeaways A Hyperliquid whale closed BTC shorts worth a reported $55.7 million and $65.7 million, five hours and eight minutes apart. Between the closures, the account opened and increased a new short by roughly $64.8 million in reported notional changes.…",
-        "url": "https://www.newsbtc.com/news/bitcoin/bitcoin-whale-121-million-shorts/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-whale-121-million-shorts-featured.jpg",
-        "publishedAt": "2026-12-01T03:09:40Z",
-        "content": "<ul><li>A Hyperliquid whale closed BTC shorts worth a reported $55.7 million and $65.7 million, five hours and eight minutes apart.</li><li>Between the closures, the account opened and increased a ne… [+6479 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "BNB Price Down 37% in a Year. Its Altcoin Lead Is Near a Record",
-        "description": "Key takeaways BNB fell about 37% over the 12 months to November 29, versus an average 63% decline in a sample of roughly 87 Binance-traded altcoins. The study’s BNB-to-altcoin relative-performance index remained about 1% below its November 11 record. BNB’s 90…",
-        "url": "https://www.newsbtc.com/altcoin-news/bnb-price-altcoin-outperformance/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bnb-altcoin-outperformance-featured.jpg",
-        "publishedAt": "2026-12-01T02:31:36Z",
-        "content": "<ul><li>BNB fell about 37% over the 12 months to November 29, versus an average 63% decline in a sample of roughly 87 Binance-traded altcoins.</li><li>The study’s BNB-to-altcoin relative-performance … [+7437 chars]"
       }
     ]
   }
