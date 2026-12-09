@@ -1,10 +1,36 @@
 {
   "version": 3,
-  "timestamp": "2026-12-09T02:24:20.949Z",
+  "timestamp": "2026-12-09T16:14:28.595Z",
   "data": {
     "status": "ok",
-    "totalResults": 34,
+    "totalResults": 30,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Binance Earn Expands US ETF List to 43, Including 3x Stock Bets",
+        "description": "Binance Earn has expanded its featured ETF selection by 87%, introducing more exposure to traditional markets, including leveraged stock funds. The move brings new opportunities and risks for crypto traders.",
+        "url": "https://www.newsbtc.com/crypto-news/binance-earn-us-etf-expansion/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/binance-earn-us-etfs-featured.jpg",
+        "publishedAt": "2026-12-08T15:30:46Z",
+        "content": "<ul><li>Binance Earn expanded its featured US ETF list from 23 to 43 funds, an increase of about 87%.</li><li>Only 10 of the 43 featured ETFs are categorized as cash management funds.</li><li>TQQQ ta… [+6326 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Coinjournal.net"
+        },
+        "author": "Hassan Maishera",
+        "title": "Dogecoin struggles near $0.049 as whales shed 130 million DOGE",
+        "description": "Key takeaways Dogecoin (DOGE) struggles to sustain its recovery above $0.049 after hitting its lowest level since February 2021. Whale wallets holding between 1 million and 100 million DOGE have collectively shed 130 million tokens since Monday. Dogecoin face…",
+        "url": "https://coinjournal.net/news/dogecoin-struggles-near-0-049-as-whales-shed-130-million-doge/",
+        "urlToImage": "https://coinjournal.net/wp-content/uploads/2026/08/ChatGPT-Image-Aug-4-2026-11_45_07-AM.png",
+        "publishedAt": "2026-12-08T09:08:46Z",
+        "content": "Key takeaways\r\n<ul><li>Dogecoin (DOGE) struggles to sustain its recovery above $0.049 after hitting its lowest level since February 2021.</li><li>Whale wallets holding between 1 million and 100 milli… [+4370 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -368,84 +394,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PA5NQAN1A2KPNYDA486AAH/brian-jung-trade-secrets-1280x853.webp",
         "publishedAt": "2026-12-02T13:30:00Z",
         "content": "Bitcoin could continue falling in what has been one of its worst years in recent memory, but Kaizen founder Brian Jung is already on the hunt for levels to buy.\r\nJung is an investor and finance YouTu… [+5630 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Elena Marquez",
-        "title": "Bitcoin in 401(k): A 1% Shift Could Put $108 Billion in Play",
-        "description": "A 1% allocation from America's $10.75 trillion 401(k) market would represent about $108 billion in Bitcoin exposure. How much could turn into actual BTC demand, and how quickly?",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-401k-retirement-demand/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-401k-retirement-demand-featured.jpg",
-        "publishedAt": "2026-12-02T04:12:50Z",
-        "content": "<ul><li>US 401(k) plans held $10.8 trillion at June 30, 2026, according to ICI.</li><li>A hypothetical 1% Bitcoin allocation equals about $108 billion, or 1.8 million BTC at an assumed $60,000 purcha… [+8762 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Jona Jaupi",
-        "title": "Binance admits delay in firing executive over suspicious transfers",
-        "description": "The crypto exchange defended its compliance controls, saying it investigated the transfers, restricted the executive’s account and cooperated with law enforcement.",
-        "url": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SQNJ93B8JX1N1EKHDJHYD2/hi-how-binance-plans-to-bring-tokenized-us-stocks-1-1280x853.webp",
-        "publishedAt": "2026-12-01T22:13:01Z",
-        "content": "Cryptocurrency exchange Binance has acknowledged that it took too long to fire a Latin American executive after an internal investigation raised concerns about transactions linked to suspected drug t… [+2882 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Decrypt Staff",
-        "title": "Binance Kept an Executive Who Moved Money Linked to Drug Traffickers for Over a Year: NYT",
-        "description": "José David Roa Santana traded hundreds of thousands of dollars with users sending funds to Tren de Aragua, the New York Times reported, yet Binance kept him on for more than a year after U.S. authorities flagged his account.",
-        "url": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/08/binance-decrypt-syle-01-gID_7.png",
-        "publishedAt": "2026-12-01T20:36:03Z",
-        "content": "In brief\r\n<ul><li>A New York Times investigation found Binance executive José David Roa Santana exchanged hundreds of thousands of dollars with users funneling money to drug traffickers tied to Tren … [+3435 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by William Suberg",
-        "title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
-        "description": "Bitcoin price action faces friction from rising oil prices and US bond yields amid claims that Israel was preparing a strike on Iran.",
-        "url": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S4E6PQ91MFC9QYB3Q6BPXP/oil-bitcoin-petrol-2-960x640-960x640-960x640.webp",
-        "publishedAt": "2026-12-01T17:09:16Z",
-        "content": "Bitcoin struggled to hold its latest gains at Tuesdays Wall Street open as concerns over renewed strikes on Iran pushed oil prices higher.\r\nKey points:\r\n<ul><li>Bitcoin (BTC) gave back a portion of i… [+2539 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Helen Partz",
-        "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
-        "description": "Russia’s Sberbank is rolling out crypto wallets with Bitcoin, Ether and USDT support as Moscow Exchange prepares to open crypto trading.",
-        "url": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RPS2HQVFFQGMKQ7DDKGY7C/russia-bitcoin-1-1280x853.webp",
-        "publishedAt": "2026-12-01T12:47:02Z",
-        "content": "Russias largest bank, Sberbank, is rolling out cryptocurrency wallets through its mobile banking app as the country moves to bring crypto trading into its regulated financial system.\r\nSber customers … [+1478 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by William Suberg",
-        "title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
-        "description": "Bitcoin seeks to reclaim levels above $60,000 as markets brace for a turbulent week of Congressional testimony from Nvidia CEO Jensen Huang.",
-        "url": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RGH00KX7X9BMZ6WNKKP3QQ/article-covers-152014-bitcoin-price-2-month-highs-soft-landing-precede-sub-60k-dip-960x640.webp",
-        "publishedAt": "2026-12-01T10:40:06Z",
-        "content": "Bitcoin (BTC) rose above $61,000 on Tuesday after its steepest monthly decline since June 2022, as traders awaited Nvidia CEO Jensen Huangs congressional testimony.\r\nKey points:\r\n<ul><li>Bitcoin clos… [+3088 chars]"
       }
     ]
   }
