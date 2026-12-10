@@ -1,10 +1,36 @@
 {
   "version": 3,
-  "timestamp": "2026-12-09T16:14:28.595Z",
+  "timestamp": "2026-12-10T06:41:11.673Z",
   "data": {
     "status": "ok",
     "totalResults": 30,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Nate Kostar",
+        "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
+        "description": "Nexo tells Cointelegraph it plans to acquire two centralized crypto exchanges by the end of 2026 as the market downturn creates opportunities for expansion.",
+        "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BJ5A0J5NS2DZB5MQMECC2D/bithumb-acquisition-deal-off-3.png",
+        "publishedAt": "2026-12-08T21:19:13Z",
+        "content": "Crypto lender Nexo is working to acquire two centralized cryptocurrency exchanges by year-end through its investment arm, Nexo Ventures, the company told Cointelegraph on Tuesday.\r\nThe company is in … [+2558 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Nate Kostar",
+        "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
+        "description": "The rule outlines how retirement plan fiduciaries should evaluate alternative investments, including digital assets, without requiring employers to offer them.",
+        "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B64XCZ0QVXB43RPCR34Q1P/hi-how-330m-was-stolen-without-hacking-the-dark-power-of-social-engineering-1280x714.webp",
+        "publishedAt": "2026-12-08T18:14:25Z",
+        "content": "The US Department of Labor issued a final rule on Tuesday that could expand access to cryptocurrency investments in 401(k) retirement plans.\r\nThe regulation sets out a process for retirement plan fid… [+3215 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -368,32 +394,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VQ902DY3315HS8CC83CSN9/article-covers-153214-bitcoin-classic-uptober-bulls-defend-60k-btc-price-1280x853-1280x853.webp",
         "publishedAt": "2026-12-02T17:10:07Z",
         "content": "Bitcoin slid further below $60,000 at Wednesdays Wall Street open as Nvidia dragged US tech stocks lower.\r\nKey points:\r\n<ul><li>Bitcoin (BTC) slid to intraday lows of $59,165 on Wednesday as markets … [+2971 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin’s Four-Year Cycle: Is a 53% Crash Enough to End the Bear Market?",
-        "description": "Bitcoin’s four-year cycle suggests the market could be approaching a recovery phase. Historical drawdowns and billions in ETF withdrawals tell a more complicated story.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-four-year-cycle-bear-market-2027/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-four-year-cycle-bear-market-2027.jpg",
-        "publishedAt": "2026-12-02T13:48:01Z",
-        "content": "<ul><li>Bitcoin traded near $59,713 on December 2, approximately 53% below its $126,080 record.</li><li>The timing of the downturn resembles earlier Bitcoin cycles, but its depth has been considerabl… [+7470 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Yohan Yun",
-        "title": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
-        "description": "Kaizen’s Brian Jung outlines the price he’s going long on Bitcoin again, explains his interest in Hyperliquid and predicts social trading will shape the next cycle.",
-        "url": "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8PA5NQAN1A2KPNYDA486AAH/brian-jung-trade-secrets-1280x853.webp",
-        "publishedAt": "2026-12-02T13:30:00Z",
-        "content": "Bitcoin could continue falling in what has been one of its worst years in recent memory, but Kaizen founder Brian Jung is already on the hunt for levels to buy.\r\nJung is an investor and finance YouTu… [+5630 chars]"
       }
     ]
   }
