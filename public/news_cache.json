@@ -1,10 +1,49 @@
 {
   "version": 3,
-  "timestamp": "2026-12-10T06:41:11.673Z",
+  "timestamp": "2026-12-10T23:54:18.028Z",
   "data": {
     "status": "ok",
-    "totalResults": 30,
+    "totalResults": 26,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Adrian Zmudzinski",
+        "title": "Wall Street already has the customers crypto wants",
+        "description": "An SEC proposal and a new Labor Department rule could give brokerages and retirement managers an edge in the race for US crypto investors.",
+        "url": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DTZ9D301REPVPWWGX5X2HC/hi-pacs-in-crypto-and-blockchain-1280x853.webp",
+        "publishedAt": "2026-12-09T17:21:03Z",
+        "content": "Two moves by US regulators on Tuesday could bring crypto to more Americans through the brokerages and retirement plans they already use.\r\nThe Labor Department on Tuesday finalized a rule giving 401(k… [+1353 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitcoin Market Cap Reclaims $1 Trillion After an $87 Billion Rebound",
+        "description": "Bitcoin has reclaimed its $1 trillion market cap after a sharp price recovery, but heavy short liquidations and a key level near $52,000 present another test for buyers.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-market-cap-1-trillion/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-market-cap-1-trillion-featured.jpg",
+        "publishedAt": "2026-12-09T16:44:07Z",
+        "content": "<ul><li>Bitcoin returned above $1 trillion in market value on December 9.</li><li>BTC regained approximately $87 billion in market cap from its 24-hour low.</li><li>With 20.12 million BTC in circulat… [+5816 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitcoin ETFs Stage a $632 Million Comeback After Six Brutal Weeks",
+        "description": "Bitcoin ETFs attracted $632 million in two days after six weeks of outflows worth $7.8 billion. Fidelity led the return of buyers, but demand remains uneven.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-632-million-inflows/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-etf-inflows-featured.jpg",
+        "publishedAt": "2026-12-09T10:13:39Z",
+        "content": "<ul><li>US spot Bitcoin ETFs recorded $632.01 million in combined net inflows on December 7 and 8.</li><li>Fidelitys FBTC attracted $638.57 million across the two sessions, more than the total for al… [+5982 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -303,97 +342,6 @@
         "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/Bitcoin-decrypt-style-27-gID_7.jpg",
         "publishedAt": "2026-12-03T16:58:47Z",
         "content": "In brief\r\n<ul><li>Bitcoin fell below $53,000, erasing more than two years of price gains and nearly 60% of its value since its all-time high.</li><li>Accumulation addresses absorbed 85,000 BTC over 3… [+4152 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by William Suberg",
-        "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
-        "description": "Bitcoin sees a break from chain-reaction selling pressure at the start of the US trading session, with BTC/USD producing a relief bounce to $55,000.",
-        "url": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YB32VY25A3FTE6ASJYQGZF/hi-is-bitcoin-a-hedge-against-inflation-960x640.webp",
-        "publishedAt": "2026-12-03T16:54:43Z",
-        "content": "Bitcoin sought a rebound toward $55,000 after Thursdays Wall Street open as traders digested a trip to 28-month lows.\r\nKey points:\r\n<ul><li>Bitcoin (BTC) reached local highs of $55,000 after the star… [+3159 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin Price Prediction 2027: Could BTC Fall Below $50,000?",
-        "description": "Bitcoin's latest sell-off puts $50,000 in focus. Our 2027 price prediction examines downside risks, quantum threats, institutional demand and recovery scenarios.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-prediction-2027/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-price-prediction-2027-cover.jpg",
-        "publishedAt": "2026-12-03T16:53:10Z",
-        "content": "<ul><li>Bitcoin fell close to $51,000 on December 3 before recovering toward $53,000.</li><li>Bitwises December research placed Bitcoins network realized price at $53,500 and its long-term holder rea… [+8083 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Coinjournal.net"
-        },
-        "author": "Hassan Maishera",
-        "title": "Ethereum price forecast: ETH approaches a historical bottom zone",
-        "description": "Key takeaways Ethereum (ETH) trades near $1,575 after declining approximately 40% from its October high. Ethereum’s MVRV ratio has fallen below 0.7, approaching levels historically associated with major market bottoms. Ethereum faces immediate resistance at $…",
-        "url": "https://coinjournal.net/news/ethereum-price-forecast-eth-approaches-a-historical-bottom-zone/",
-        "urlToImage": "https://coinjournal.net/wp-content/uploads/2026/02/ethereum-price-decline-market-volatility.png",
-        "publishedAt": "2026-12-03T09:25:48Z",
-        "content": "Key takeaways\r\n<ul><li>Ethereum (ETH) trades near $1,575 after declining approximately 40% from its October high.</li><li>Ethereum’s MVRV ratio has fallen below 0.7, approaching levels historically a… [+4397 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Nate Kostar",
-        "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
-        "description": "CoinShares expects persistent inflation, restrictive monetary policy and subdued demand from large Bitcoin holders to limit the cryptocurrency’s upside in 2027.",
-        "url": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W8JBJVTSWG3SCYNATYSQGG/hi-bitcoin-copying-2022-almost-perfectly.png",
-        "publishedAt": "2026-12-02T22:04:48Z",
-        "content": "Bitcoin could trade between $60,000 and $90,000 in 2027 until inflation clearly eases, with expectations of further interest rate hikes limiting its near-term upside, according to a new report from d… [+2721 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Gaming Giant Trades 79.5 Million Shares for Bitcoin Mining Power",
-        "description": "NIP Group paid 79.5 million shares for Bitcoin mining equipment. A closer look at its SEC filings shows how dilution and a reduced capacity target change the economics of the deal.",
-        "url": "https://www.newsbtc.com/bitcoin-mining/nip-group-bitcoin-mining-79-million-shares/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/nip-group-bitcoin-mining-featured.jpg",
-        "publishedAt": "2026-12-02T18:47:05Z",
-        "content": "<ul><li>NIP issued 79.5 million Class A ordinary shares for mining machines in a transaction that closed on November 13 and was announced December 2.</li><li>The acquisition adds 1.44 EH/s, taking re… [+6782 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Jose Antonio Lanz",
-        "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
-        "description": "The crypto exchange used tiny Bitcoin transactions to deliver legal notices to thousands of addresses linked to its October hack, but a court order cannot move the stolen coins itself.",
-        "url": "https://decrypt.co/384432/binance-sends-court-orders-hackers-using-bitcoin-dust",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/10/binance-decrypt-style-02-gID_7.jpg",
-        "publishedAt": "2026-12-02T17:36:03Z",
-        "content": "In brief\r\n<ul><li>Binance used small Bitcoin transactions to deliver court orders to 23,444 addresses linked to its October hack.</li><li>An Abu Dhabi court authorized blockchain-based legal notices … [+3642 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by William Suberg",
-        "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
-        "description": "Bitcoin faces ongoing pressure as tech stocks slump over Nvidia CEO Jensen Huang’s comments on China chip shipments.",
-        "url": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VQ902DY3315HS8CC83CSN9/article-covers-153214-bitcoin-classic-uptober-bulls-defend-60k-btc-price-1280x853-1280x853.webp",
-        "publishedAt": "2026-12-02T17:10:07Z",
-        "content": "Bitcoin slid further below $60,000 at Wednesdays Wall Street open as Nvidia dragged US tech stocks lower.\r\nKey points:\r\n<ul><li>Bitcoin (BTC) slid to intraday lows of $59,165 on Wednesday as markets … [+2971 chars]"
       }
     ]
   }
