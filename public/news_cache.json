@@ -1,10 +1,62 @@
 {
   "version": 3,
-  "timestamp": "2026-12-10T23:54:18.028Z",
+  "timestamp": "2026-12-11T14:30:18.549Z",
   "data": {
     "status": "ok",
-    "totalResults": 26,
+    "totalResults": 27,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Tomás Rivas",
+        "title": "83 Firms Unite to Protect Crypto From Quantum Computing Threats",
+        "description": "Coinbase, PayPal and Ripple are among 83 organizations pledging to publish quantum security plans. The biggest challenge may be getting exchanges, wallets and blockchains ready to work together.",
+        "url": "https://www.newsbtc.com/crypto-news/coinbase-paypal-quantum-security/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/coinbase-paypal-quantum-security-featured.jpg",
+        "publishedAt": "2026-12-10T13:13:56Z",
+        "content": "<ul><li>Coinbase, PayPal and Ripple are among 83 organizations backing a joint quantum security pledge.</li><li>The signatories intend to publish security roadmaps, but the letter sets no deadline.</… [+6222 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Coinjournal.net"
+        },
+        "author": "Hassan Maishera",
+        "title": "Dogecoin struggles below $0.05 as whale confidence weakens",
+        "description": "Key takeaways Dogecoin (DOGE) trades around $0.0480 on Thursday, remaining under pressure from a descending resistance trendline. Whale wallets holding more than 100 million DOGE now control 69.45% of the circulating supply, down from 69.83% in November. DOGE…",
+        "url": "https://coinjournal.net/news/dogecoin-struggles-below-0-05-as-whale-confidence-weakens/",
+        "urlToImage": "https://coinjournal.net/wp-content/uploads/2025/07/image-16-1.png",
+        "publishedAt": "2026-12-10T09:27:25Z",
+        "content": "Key takeaways\r\n<ul><li>Dogecoin (DOGE) trades around $0.0480 on Thursday, remaining under pressure from a descending resistance trendline.</li><li>Whale wallets holding more than 100 million DOGE now… [+4351 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitcoin Faces Fresh Selling Pressure After 37,500 BTC Hit Exchanges",
+        "description": "Bitcoin exchange net inflows reportedly reached 37,500 BTC last week, but fresh withdrawals and returning ETF demand offer a different picture of the recovery.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-inflows-37500-btc/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-exchange-inflows-cover.jpg",
+        "publishedAt": "2026-12-10T08:01:43Z",
+        "content": "<ul><li>Weekly Bitcoin exchange net inflows reportedly reached a two-year high of 37,500 BTC.</li><li>At the December 9 Binance BTC/USDT closing price, the 37,500 BTC was worth approximately $1.89 bi… [+6165 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Hong Kong Approves Crypto Tax Break in Bid to Win Over Big Money",
+        "description": "Hong Kong has approved wider tax exemptions covering digital assets to attract global funds and family offices. The decision could make crypto investments more attractive to institutional investors.",
+        "url": "https://www.newsbtc.com/crypto-news/hong-kong-crypto-tax-break/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/hong-kong-crypto-tax-break-featured.jpg",
+        "publishedAt": "2026-12-10T04:04:00Z",
+        "content": "<ul><li>Hong Kongs Legislative Council passed the wider fund tax reform on December 9, 2026.</li><li>Digital assets are among the newly eligible investments for qualifying funds and family structures… [+6522 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -303,45 +355,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M908WEVVDNHDXC0DFNZZ2BPY/bear-bang-reg-falling-crypto-bitcoin-960x640.webp",
         "publishedAt": "2026-12-04T10:54:21Z",
         "content": "Bitcoin (BTC) threatened to drop below $50,000 on Friday as the crypto industry pledged to address quantum security threats.\r\nKey points:\r\n<ul><li>Bitcoin losses hit 6.6% on Friday, taking BTC/USD to… [+3642 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Coinjournal.net"
-        },
-        "author": "Hassan Maishera",
-        "title": "Bitcoin risks falling below $50,000 amid market crash",
-        "description": "Key takeaways Bitcoin (BTC) trades at $50,700 on Friday, its lowest level since August 2024. The cryptocurrency market crash triggered billions of dollars in leveraged liquidations, marking the highest liquidation levels since mid-August. BTC risks falling be…",
-        "url": "https://coinjournal.net/news/bitcoin-risks-falling-below-50000-amid-market-crash/",
-        "urlToImage": "https://coinjournal.net/wp-content/uploads/2026/10/bitcoins-slide.png",
-        "publishedAt": "2026-12-04T08:16:00Z",
-        "content": "Key takeaways\r\n<ul><li>Bitcoin (BTC) trades at $50,700 on Friday, its lowest level since August 2024.</li><li>The cryptocurrency market crash triggered billions of dollars in leveraged liquidations, … [+4156 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Jona Jaupi",
-        "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
-        "description": "Crypto stocks fell sharply while cybersecurity and quantum computing shares rallied as investors weighed the security risks posed by advances in AI.",
-        "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5ZF47DDZ978GBXA3FCAVDQG/hi-bitcoins-quantum-upgrade-path-what-bip-360-changes-and-what-it-doesnt-1-1280x853.webp",
-        "publishedAt": "2026-12-03T18:49:01Z",
-        "content": "Shares of crypto-related companies fell sharply on Thursday while cybersecurity and quantum computing stocks rallied, as investors weighed the potential risks that recent advances in artificial intel… [+4532 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Jose Antonio Lanz",
-        "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
-        "description": "Bitcoin is suffering its sharpest daily sell-off in four years, breaking a historically significant support zone even as long-term holders accumulate at levels not seen since the FTX collapse.",
-        "url": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/Bitcoin-decrypt-style-27-gID_7.jpg",
-        "publishedAt": "2026-12-03T16:58:47Z",
-        "content": "In brief\r\n<ul><li>Bitcoin fell below $53,000, erasing more than two years of price gains and nearly 60% of its value since its all-time high.</li><li>Accumulation addresses absorbed 85,000 BTC over 3… [+4152 chars]"
       }
     ]
   }
