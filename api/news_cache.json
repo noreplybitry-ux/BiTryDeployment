@@ -1,10 +1,88 @@
 {
   "version": 3,
-  "timestamp": "2026-12-11T14:30:18.550Z",
+  "timestamp": "2026-12-12T07:32:17.294Z",
   "data": {
     "status": "ok",
-    "totalResults": 27,
+    "totalResults": 26,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Elena Marquez",
+        "title": "Coinbase Claims Major Legal Victory in 3-Year Crypto Staking Fight",
+        "description": "Coinbase has reportedly won a major legal battle over its staking service in Washington, potentially strengthening its position in three other US states where staking remains restricted.",
+        "url": "https://www.newsbtc.com/crypto-news/coinbase-staking-washington-ruling/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/coinbase-staking-washington-cover.jpg",
+        "publishedAt": "2026-12-11T03:06:31Z",
+        "content": "<ul><li>A reported Washington ruling favors Coinbases staking service; the written decision is not yet independently verified.</li><li>Washingtons original case dates to June 2023 and involved more t… [+6319 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Nate Kostar",
+        "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+        "description": "Coinbase plans to migrate customer crypto holdings to more secure wallets as major exchanges accelerate preparations for potential quantum computing threats.",
+        "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GPW490JE9G8CZKG0W3KFVE/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.png",
+        "publishedAt": "2026-12-10T21:29:16Z",
+        "content": "Coinbase plans to complete a security upgrade for all Bitcoin held in its cold storage by Jan. 19, 2027, to reduce exposure to potential quantum attacks and other cryptographic threats.\r\nIn a Thursda… [+2692 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Jose Antonio Lanz",
+        "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+        "description": "The exchange is moving customers’ funds to single-use wallets, targeting January 19 for Bitcoin and the end of February for 85% of its assets, ahead of wider blockchain security upgrades.",
+        "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg",
+        "publishedAt": "2026-12-10T19:46:03Z",
+        "content": "In brief\r\n<ul><li>Coinbase expects all Bitcoin in cold storage to be quantum-resistant by January 19, 2027.</li><li>The exchange is moving funds to addresses that keep public keys hidden, without cha… [+3913 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Decrypt Staff",
+        "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
+        "description": "The retiring \"Bitcoin Senator\" Cynthia Lummis wants to stop a single asset manager from deciding which coins ETF holders keep if a quantum-driven fork splits Bitcoin—but she's nearly out of time to pass it.",
+        "url": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/cynthia-lummis-decrypt-style-scaled-gID_7.jpg",
+        "publishedAt": "2026-12-10T18:36:04Z",
+        "content": "In brief\r\n<ul><li>Sen. Cynthia Lummis introduced the HOLD Act, which would force single-asset crypto ETFs to keep any coins created by a network fork for 180 days and get SEC sign-off before dumping … [+3281 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Elena Marquez",
+        "title": "Bitwise: Crypto Market Could Hit New All Time Highs on One Condition",
+        "description": "Bitwise CIO Matt Hougan believes quantum-resistant blockchain upgrades could bring the crypto market back to record highs. Bitcoin, Ethereum and Solana face different challenges in getting there.",
+        "url": "https://www.newsbtc.com/bitcoin-news/crypto-market-quantum-upgrades/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/crypto-market-quantum-upgrades-featured.jpg",
+        "publishedAt": "2026-12-10T18:25:54Z",
+        "content": "<ul><li>Matt Hougan believes successful quantum resistant upgrades over the next six to 12 months could lead to new crypto market highs.</li><li>Ethereum and Solana are targeting user or asset protec… [+6918 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by William Suberg",
+        "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
+        "description": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.",
+        "url": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GBSR4R4N5T6KQVRNAF4ETK/article-covers-230440-bitcoin-briefly-falls-below-2025-entry-point-960x640.webp",
+        "publishedAt": "2026-12-10T16:45:07Z",
+        "content": "Bitcoin hit intraday lows after Thursdays Wall Street open as crypto and other risk assets reacted to US inflation data.\r\nKey points:\r\n<ul><li>Bitcoin (BTC) extends intraday losses to 6.5% after US c… [+2981 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -264,97 +342,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-dormant-miner-wallets-featured.jpg",
         "publishedAt": "2026-12-06T09:35:09Z",
         "content": "<ul><li>216 reactivated Bitcoin miner wallets holding 10,800 BTC were reactivated on December 6.</li><li>The holdings were valued at about $471 million in the source snapshot; a sale of that amount h… [+6085 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin Realized Losses Hit $5 Billion in a Single Day: Can BTC Recover?",
-        "description": "Bitcoin recorded about $5 billion in realized losses on December 4, following a $4 billion record the previous day. What the numbers reveal about the sell-off and a potential bottom.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-realized-losses-5-billion/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-realized-losses-5-billion-featured.jpg",
-        "publishedAt": "2026-12-06T03:46:57Z",
-        "content": "<ul><li>Bitcoin holders realized approximately $5 billion in losses on December 4, following $4 billion the previous day.</li><li>The two-day total of $9 billion set a record in Glassnodes data.</li>… [+5792 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Jose Antonio Lanz",
-        "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
-        "description": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter.",
-        "url": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/10/panic-decrypt-style-02-gID_7.jpg",
-        "publishedAt": "2026-12-04T18:44:59Z",
-        "content": "In brief\r\n<ul><li>Bitcoin fell below $50,000 on Friday, reaching its lowest price since 2024 and extending Thursday's double-digit sell-off.</li><li>CoinMarketCap's Crypto Fear and Greed Index hit a … [+6190 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Jose Antonio Lanz",
-        "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-        "description": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years.",
-        "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Elon-Musk-decrypt-style-02-gID_7.png",
-        "publishedAt": "2026-12-04T18:15:47Z",
-        "content": "In brief\r\n<ul><li>Elon Musk said recent advances in artificial intelligence pose no immediate risk to cryptocurrency holdings or bank accounts.</li><li>The billionaire praised Bitcoins design and sca… [+4157 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Decrypt Staff",
-        "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions 'Just in Case'",
-        "description": "The billionaire investor says crypto never delivered the apps he expected, but he's keeping a smaller stake in case he's wrong.",
-        "url": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/05/decrypt-style-mark-cuban-gID_7.jpg",
-        "publishedAt": "2026-12-04T17:36:03Z",
-        "content": "In brief\r\n<ul><li>Mark Cuban said on X that he still holds \"millions of dollars worth\" of crypto, a fraction of his former stake, \"just in case I'm wrong.\"</li><li>He argued that Bitcoin and most of … [+3567 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Decrypt Agent",
-        "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-        "description": "The bank now sees Bitcoin ending 2026 at $60,000, as holders lock in what Glassnode called \"the largest capitulation day ever.\"",
-        "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/09/Bitcoin-decrypt-style-23-gID_7.jpg",
-        "publishedAt": "2026-12-04T15:45:42Z",
-        "content": "In brief\r\n<ul><li>Standard Chartered cut its Bitcoin forecasts through 2030, and now expects it to end 2026 at $60,000 and 2027 at $100,000, down from $100,000 and $200,000.</li><li>The bank said aro… [+5403 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Zoltan Vardai",
-        "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
-        "description": "Gemini is assessing a switch to Amazon CloudFront after co-founder Cameron Winklevoss criticized Cloudflare CEO Matthew Prince’s warning about cryptography.",
-        "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M90ABJ278Q5AK7880SJA0GJ0/winklevoss-1280x853.webp",
-        "publishedAt": "2026-12-04T12:38:40Z",
-        "content": "US crypto exchange Gemini is assessing a switch to Amazon CloudFront after co-founder Cameron Winklevoss criticized Cloudflare CEO Matthew Princes warning about widely used cryptography.\r\nWhen a vend… [+1124 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by William Suberg",
-        "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
-        "description": "Bitcoin fell to $50,000 for the first time since August 2024 while onchain realized losses set all-time highs on Thursday.",
-        "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M908WEVVDNHDXC0DFNZZ2BPY/bear-bang-reg-falling-crypto-bitcoin-960x640.webp",
-        "publishedAt": "2026-12-04T10:54:21Z",
-        "content": "Bitcoin (BTC) threatened to drop below $50,000 on Friday as the crypto industry pledged to address quantum security threats.\r\nKey points:\r\n<ul><li>Bitcoin losses hit 6.6% on Friday, taking BTC/USD to… [+3642 chars]"
       }
     ]
   }
