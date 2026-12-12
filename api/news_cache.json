@@ -1,10 +1,62 @@
 {
   "version": 3,
-  "timestamp": "2026-12-12T07:32:17.294Z",
+  "timestamp": "2026-12-12T23:54:13.442Z",
   "data": {
     "status": "ok",
-    "totalResults": 26,
+    "totalResults": 24,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by William Suberg",
+        "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+        "description": "Bitcoin dips below $46,000 before joining US equities in a modest relief bounce at the start of the week’s final Wall Street trading session.",
+        "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JZ3B1ZZY8ADNZEYNA5ZV3W/hi-why-oil-rich-investors-are-pushing-bitcoins-next-liquidity-wave-960x640.webp",
+        "publishedAt": "2026-12-11T17:43:44Z",
+        "content": "Bitcoin slipped toward $45,000 at Fridays Wall Street open as stocks sought to recover from the latest tech sell-off.\r\nKey points:\r\n<ul><li>Bitcoin (BTC) briefly fell to $45,620 at the start of Frida… [+2813 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Zoltan Vardai",
+        "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
+        "description": "Robinhood’s prediction markets are gaining traction as crypto trading slows, less than two years after the launch of its dedicated prediction market hub in March 2025.",
+        "url": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JK18APY356SYTBKM7A8VYG/robinhood-2-1280x854.webp",
+        "publishedAt": "2026-12-11T13:15:00Z",
+        "content": "Robinhoods users traded 6.5 billion event contracts in November, marking a 117% year-on-year increase, while cryptocurrency notional trading volume fell 48% to $14.9 billion.\r\nEvent contracts traded … [+968 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Ethereum Staking: 1.5 Million ETH Is Now Waiting to Exit",
+        "description": "About 1.5 million ETH is waiting to exit Ethereum staking, more than three times the amount waiting to enter. The gap could increase liquid ETH supply if new deposits fail to keep up.",
+        "url": "https://www.newsbtc.com/altcoin-news/ethereum-staking-exit-queue/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/ethereum-staking-exit-queue-featured-4c6cd270b1e3.jpg",
+        "publishedAt": "2026-12-11T12:37:12Z",
+        "content": "<ul><li>About 1.5 million ETH is queued to exit staking, compared with about 500,000 ETH waiting to enter.</li><li>The exit backlog grew by roughly 185% between December 2 and December 10 UTC.</li><l… [+6816 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Coinjournal.net"
+        },
+        "author": "Hassan Maishera",
+        "title": "Pi Network struggles below $0.05 as extreme fear grips crypto market",
+        "description": "Key takeaways Pi Network (PI) trades around $0.049 on Friday after recording a roughly 2% decline in the previous session. CoinMarketCap’s Crypto Fear and Greed Index stands at 4, reflecting extreme fear across the cryptocurrency market. PI must overcome imme…",
+        "url": "https://coinjournal.net/news/pi-network-struggles-below-0-05-as-extreme-fear-grips-crypto-market/",
+        "urlToImage": "https://coinjournal.net/wp-content/uploads/2026/04/pi-coin.png",
+        "publishedAt": "2026-12-11T09:12:24Z",
+        "content": "Key takeaways\r\n<ul><li>Pi Network (PI) trades around $0.049 on Friday after recording a roughly 2% decline in the previous session.</li><li>CoinMarketCap’s Crypto Fear and Greed Index stands at 4, re… [+4111 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -264,84 +316,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitmine-ethereum-staking-featured.jpg",
         "publishedAt": "2026-12-07T19:35:55Z",
         "content": "<ul><li>Bitmine holds 6,101,827 ETH, about 4.99% of Ethereums estimated supply.</li><li>The company is roughly 13,173 ETH short of its 5% target, based on its rounded supply estimate.</li><li>Its sta… [+6380 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Decrypt Agent",
-        "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
-        "description": "The London-listed firm sold 805 BTC at about a third of its average purchase price, as it seeks to remove liquidation risk.",
-        "url": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/bitcoin-decrypt-style-wallet-gID_7.jpg",
-        "publishedAt": "2026-12-07T11:28:35Z",
-        "content": "In brief\r\n<ul><li>The Smarter Web Company sold 805 BTC for about £27.5 million to repay its credit facility with Coinbase in full, leaving it with 2,100 BTC.</li><li>The firm said the facility was on… [+4127 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by William Suberg",
-        "title": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
-        "description": "Bitcoin price action recovers above $48,500 after falling to its lowest levels in nearly three years over crypto quantum security panic.",
-        "url": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M32CF788SWBBCQ9G0KVD8FQK/article-covers-253627-bitcoin-bull-trap-bear-market-phase-middle-willy-woo-analyst-960x640.webp",
-        "publishedAt": "2026-12-07T10:36:57Z",
-        "content": "Bitcoin (BTC) starts the second week of December seeking to recover from its lowest levels in nearly three years.\r\nKey points:\r\n<ul><li>Bitcoin price fell as low as $40,800 over the weekend before re… [+7151 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Ethereum Price Rebounds After 1.9 Million ETH Change Hands on Binance",
-        "description": "Ethereum rebounded roughly 21% from its December 5 low after Binance recorded its busiest ETH spot session since February. A sharp drop in trading volume the next day raises questions about how far the recovery can go.",
-        "url": "https://www.newsbtc.com/altcoin-news/ethereum-price-binance-spot-volume/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/ethereum-price-rebound-featured.jpg",
-        "publishedAt": "2026-12-07T10:04:31Z",
-        "content": "<ul><li>ETH rebounded roughly 21% from its December 5 low of $1,243 to about $1,505 on Monday.</li><li>Binance traded 1.9 million ETH on December 5, its third-busiest ETH/USDT spot session of 2026.</… [+7451 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Coinjournal.net"
-        },
-        "author": "Hassan Maishera",
-        "title": "Cardano rebounds above $0.13 as whales dump 190 million ADA",
-        "description": "Key takeaways Cardano (ADA) trades above $0.130 on Monday after falling to $0.110, its lowest level since November 2020. Large whale wallets holding between 10 million and 100 million ADA have shed 190 million tokens since December 1. ADA faces immediate resi…",
-        "url": "https://coinjournal.net/news/cardano-rebounds-above-0-13-as-whales-dump-190-million-ada/",
-        "urlToImage": "https://coinjournal.net/wp-content/uploads/2026/04/cardano-bullish.jpg",
-        "publishedAt": "2026-12-07T09:33:31Z",
-        "content": "Key takeaways\r\n<ul><li>Cardano (ADA) trades above $0.130 on Monday after falling to $0.110, its lowest level since November 2020.</li><li>Large whale wallets holding between 10 million and 100 millio… [+4248 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin Options Still Favor Downside Protection Near $47,000",
-        "description": "Bitcoin trades near $47,000, but options still price in extra downside risk. Deribit has $22.23 billion in open positions ahead of the Fed and US inflation data.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-options-downside-protection/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-options-fed-downside-protection-cover.jpg",
-        "publishedAt": "2026-12-07T04:17:32Z",
-        "content": "<ul><li>Deribit had $22.23 billion in outstanding Bitcoin options at 03:32 UTC on December 7, with calls making up about 56%.</li><li>Fridays implied volatility was 124% at the lower 10% log-strike l… [+6954 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin Miner Wallets Holding $471 Million Wake After Nearly 17 Years",
-        "description": "Bitcoin miner wallets holding $471 million have reportedly become active after nearly 17 years. Their holdings equal roughly 24 days of new Bitcoin issuance.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-miner-wallets-10800-btc/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-dormant-miner-wallets-featured.jpg",
-        "publishedAt": "2026-12-06T09:35:09Z",
-        "content": "<ul><li>216 reactivated Bitcoin miner wallets holding 10,800 BTC were reactivated on December 6.</li><li>The holdings were valued at about $471 million in the source snapshot; a sale of that amount h… [+6085 chars]"
       }
     ]
   }
