@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-12T23:54:13.442Z",
+  "timestamp": "2026-12-13T12:45:37.681Z",
   "data": {
     "status": "ok",
-    "totalResults": 24,
+    "totalResults": 25,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Michael Millard",
+        "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+        "description": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.",
+        "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9N1P9HWG79J7HM9Q5ETR8WY/hi-who-is-brian-armstrong-1280x853.webp",
+        "publishedAt": "2026-12-12T12:02:00Z",
+        "content": "Coinbase CEO Brian Armstrong predicted that crypto will eventually become the preferred currency for artificial intelligence because it provides a clearer mathematical foundation than fiat.\r\nThe valu… [+2449 chars]"
+      },
       {
         "source": {
           "id": null,
