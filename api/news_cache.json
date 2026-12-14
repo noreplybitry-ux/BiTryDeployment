@@ -1,10 +1,49 @@
 {
   "version": 3,
-  "timestamp": "2026-12-13T12:45:37.681Z",
+  "timestamp": "2026-12-14T04:17:10.531Z",
   "data": {
     "status": "ok",
-    "totalResults": 25,
+    "totalResults": 26,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitcoin Selling Pressure Eases? Short Term Holder Inflows Drop 77%",
+        "description": "Bitcoin deposits from short-term holders have fallen sharply on Binance and Coinbase. The latest price and ETF data show why easing selling pressure may not be enough for a lasting recovery.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-inflows-short-term-holders/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-exchange-inflows-binance-coinbase-8b060ea00698.jpg",
+        "publishedAt": "2026-12-13T03:53:22Z",
+        "content": "<ul><li>Combined reported short-term holder inflows to Binance and Coinbase fell 77.4%.</li><li>Binance inflows dropped from 29,400 BTC to 6,140 BTC; Coinbase fell from 68,200 BTC to 15,900 BTC.</li>… [+5744 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Elena Marquez",
+        "title": "Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again",
+        "description": "Bitcoin ETFs finished the week with fresh outflows on Friday, while CME leveraged funds increased net shorts in the latest weekly report. The two figures reveal a more complicated picture of institutional demand.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-etf-cme-short-unwind/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-etf-outflows-cme-hedge-fund-shorts-256911b40169.jpg",
+        "publishedAt": "2026-12-13T03:42:21Z",
+        "content": "<ul><li>US spot Bitcoin ETFs recorded $197.2 million in net outflows on Friday, December 11.</li><li>The five-session ETF total remained positive at $571.3 million.</li><li>Standard CME Bitcoin futur… [+7001 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Tomás Rivas",
+        "title": "Bitcoin Whales Stay Active Below $50,000, but Are They Buying?",
+        "description": "Large Bitcoin trades remain active despite the recent market crash. But spot trading data and ETF flows suggest that a lasting recovery still needs stronger demand.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-whales-below-50000/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-whales-selloff-featured-2a43551cb63a.jpg",
+        "publishedAt": "2026-12-13T02:18:55Z",
+        "content": "<ul><li>Whale sized spot trades remained visible as Bitcoin fell into the $40,000 to $50,000 range.</li><li>Average order size measures trade size, not whether large investors are buying or selling.<… [+6573 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -303,32 +342,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992MQ7GK67VNMY4MT68XN6Z/hi-what-determines-bitcoins-price-across-exchanges.png",
         "publishedAt": "2026-12-07T21:21:48Z",
         "content": "Bitcoins recovery gathered pace on Monday as investors weighed whether the worst of last weeks sell-off had passed.\r\nBitcoin (BTC) was trading at $47,660 as of 06:55 p.m. UTC on Monday, up nearly 4% … [+3609 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Jose Antonio Lanz",
-        "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-        "description": "Binance has moved more than 340,000 BTC into fresh addresses and pledged at least $10 million to help the crypto industry prepare for future threats from AI and quantum computing.",
-        "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/08/binance-decrypt-syle-01-gID_7.png",
-        "publishedAt": "2026-12-07T20:33:41Z",
-        "content": "In brief\r\n<ul><li>Binance moved 340,525.76 BTC from nine old cold storage addresses into eight new SegWit addresses, according to Galaxy Research.</li><li>The amount of Bitcoin with exposed public ke… [+4619 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Elena Marquez",
-        "title": "Bitmine Nears 5% of Ethereum Supply, Projects $259M a Year From Staking",
-        "description": "Bitmine’s Ethereum holdings reach 6.1 million ETH, nearly 5% of supply, with $259 million in projected annual staking revenue and a new $385 million buyback plan.",
-        "url": "https://www.newsbtc.com/altcoin-news/bitmine-ethereum-holdings-staking/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitmine-ethereum-staking-featured.jpg",
-        "publishedAt": "2026-12-07T19:35:55Z",
-        "content": "<ul><li>Bitmine holds 6,101,827 ETH, about 4.99% of Ethereums estimated supply.</li><li>The company is roughly 13,173 ETH short of its 5% target, based on its rounded supply estimate.</li><li>Its sta… [+6380 chars]"
       }
     ]
   }
