@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-14T04:17:10.530Z",
+  "timestamp": "2026-12-14T22:10:55.648Z",
   "data": {
     "status": "ok",
     "totalResults": 26,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitcoin Realized Price Near $50,000: ARK Sees a Bottom Signal",
+        "description": "Bitcoin is trading below a reported realized price near $50,000. ARK sees a potential bottom signal, but incomplete on-chain data and holder costs complicate the outlook.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-realized-price-ark-bottom-signal/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-realized-price-bottom-featured-03bad8e557d6.jpg",
+        "publishedAt": "2026-12-13T19:00:32Z",
+        "content": "<ul><li>NodeWitness reported a Bitcoin realized price of $50,034 on December 13, but flagged incomplete supply coverage.</li><li>BTC traded near $47,800 on Sunday, about 4.5% below that estimate.</li… [+6645 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -329,19 +342,6 @@
         "urlToImage": "https://coinjournal.net/wp-content/uploads/2026/08/ChatGPT-Image-Aug-4-2026-11_45_07-AM.png",
         "publishedAt": "2026-12-08T09:08:46Z",
         "content": "Key takeaways\r\n<ul><li>Dogecoin (DOGE) struggles to sustain its recovery above $0.049 after hitting its lowest level since February 2021.</li><li>Whale wallets holding between 1 million and 100 milli… [+4370 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Jona Jaupi",
-        "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-        "description": "Bitcoin recovers some of last week’s losses as investors reassess quantum risks and prepare for the Fed’s final interest rate decision of 2026.",
-        "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M992MQ7GK67VNMY4MT68XN6Z/hi-what-determines-bitcoins-price-across-exchanges.png",
-        "publishedAt": "2026-12-07T21:21:48Z",
-        "content": "Bitcoins recovery gathered pace on Monday as investors weighed whether the worst of last weeks sell-off had passed.\r\nBitcoin (BTC) was trading at $47,660 as of 06:55 p.m. UTC on Monday, up nearly 4% … [+3609 chars]"
       }
     ]
   }
