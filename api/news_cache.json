@@ -1,10 +1,101 @@
 {
   "version": 3,
-  "timestamp": "2026-12-14T22:10:55.649Z",
+  "timestamp": "2026-12-15T16:35:10.899Z",
   "data": {
     "status": "ok",
-    "totalResults": 26,
+    "totalResults": 30,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Decrypt Agent",
+        "title": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
+        "description": "Ethereum's co-founder said banks' power to reverse payments protects users less than people think, and crypto can offer clearer guarantees.",
+        "url": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/Vitalik-Buterin-DecryptStyle3-scaled-gID_7.jpg",
+        "publishedAt": "2026-12-14T11:08:52Z",
+        "content": "In brief\r\n<ul><li>Vitalik Buterin said people overestimate how much security traditional finance gets from being able to reverse transactions.</li><li>He said crypto can let users set their own rules… [+4944 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Crypto Fear and Greed Index Hits 6/100. Is Crypto a Good Investment?",
+        "description": "Crypto remains in extreme fear despite the return of Bitcoin ETF inflows. Is the latest sell-off a buying opportunity or a warning of further losses?",
+        "url": "https://www.newsbtc.com/bitcoin-news/is-crypto-a-good-investment/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/crypto-investment-extreme-fear-featured-11bbc9e3440f.jpg",
+        "publishedAt": "2026-12-14T08:14:01Z",
+        "content": "<ul><li>The Crypto Fear and Greed Index stood at 6 out of 100 on December 14.</li><li>Bitcoin was trading near $47,000$48,000, around 30% below its level a month earlier.</li><li>US spot Bitcoin ETFs… [+6792 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Coinjournal.net"
+        },
+        "author": "Hassan Maishera",
+        "title": "Bitcoin struggles near $47,300 despite $570 million in ETF inflows",
+        "description": "Key takeaways Bitcoin trades around $47,300 on Monday as renewed geopolitical tensions limit its recovery momentum. US spot Bitcoin ETFs recorded $570.89 million in net inflows last week, ending six consecutive weeks of withdrawals. BTC faces immediate Fibona…",
+        "url": "https://coinjournal.net/news/bitcoin-struggles-near-47300-despite-570-million-in-etf-inflows/",
+        "urlToImage": "https://coinjournal.net/wp-content/uploads/2025/12/20251202_1719_Bitcoin-Market-Stabilization_simple_compose_01kbfe7x87f5c8gq9y33v328b6.png",
+        "publishedAt": "2026-12-14T08:10:36Z",
+        "content": "Key takeaways\r\n<ul><li>Bitcoin trades around $47,300 on Monday as renewed geopolitical tensions limit its recovery momentum.</li><li>US spot Bitcoin ETFs recorded $570.89 million in net inflows last … [+5373 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitcoin Bottom in Sight? Key On Chain Indicator Signals Capitulation",
+        "description": "Bitcoin SOPR has returned to levels seen near previous market bottoms, but older coins are still moving at deep losses. The split between holder groups raises questions about the recovery.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-sopr-bear-market-losses/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-sopr-bear-market-bottom-96d5f28f3c3c.jpg",
+        "publishedAt": "2026-12-14T04:10:49Z",
+        "content": "<ul><li>The supplied Bitcoin SOPR chart displays 0.942 alongside a BTC price near $47,500.</li><li>A daily SOPR tracker rose from 0.904 on December 11 to 0.951 on December 12.</li><li>Older coins mov… [+5880 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Elena Marquez",
+        "title": "Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse",
+        "description": "Bitcoin recorded its fourth-largest weekly decline since 2020, surpassing the FTX collapse. Despite a recent rebound, BTC has recovered less than 9% of the dollar value lost during the crash week.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-ftx-collapse/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-price-crash-featured-ad5c532273ec.jpg",
+        "publishedAt": "2026-12-14T03:38:52Z",
+        "content": "<ul><li>Bitcoin fell 22.5% in the week of November 30 to December 6, compared with 21.9% during the FTX collapse.</li><li>The decline ranks fourth among Bitcoins weekly losses since 2020.</li><li>Bit… [+6309 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Felix Ng",
+        "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+        "description": "Bitcoin holders moved over $30 billion out of quantum-vulnerable addresses in a week following an NSA warning over AI-driven cryptographic breakthroughs.",
+        "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9S5AQBX4H0YE6NE558PYVGY/hi-bitcoins-big-month-bitcoins-post-quantum-migration-1280x853.webp",
+        "publishedAt": "2026-12-14T02:25:13Z",
+        "content": "Bitcoin holders moved more than $30 billion worth of BTC out of addresses with exposed public keys in just a week after an NSA warning about advances in artificial intelligence, according to Chainaly… [+2254 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitcoin Price Crash: What an 89% Drop in Trading Volume Really Means",
+        "description": "December’s Bitcoin price crash produced a much stronger reaction in spot trading than the sell-off earlier this year. Binance turnover surged before fading, raising questions about the strength of the recovery.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-spot-volume/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-price-crash-spot-volume-featured-6f105d1938b5.jpg",
+        "publishedAt": "2026-12-13T22:20:20Z",
+        "content": "<ul><li>Bitcoins JanuaryFebruary decline was about 35%, but the spot volume chart was mostly neutral.</li><li>Decembers move from around $60,000 to $43,000 showed the charts first overheating reading… [+8893 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -303,45 +394,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BJ5A0J5NS2DZB5MQMECC2D/bithumb-acquisition-deal-off-3.png",
         "publishedAt": "2026-12-08T21:19:13Z",
         "content": "Crypto lender Nexo is working to acquire two centralized cryptocurrency exchanges by year-end through its investment arm, Nexo Ventures, the company told Cointelegraph on Tuesday.\r\nThe company is in … [+2558 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Nate Kostar",
-        "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
-        "description": "The rule outlines how retirement plan fiduciaries should evaluate alternative investments, including digital assets, without requiring employers to offer them.",
-        "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B64XCZ0QVXB43RPCR34Q1P/hi-how-330m-was-stolen-without-hacking-the-dark-power-of-social-engineering-1280x714.webp",
-        "publishedAt": "2026-12-08T18:14:25Z",
-        "content": "The US Department of Labor issued a final rule on Tuesday that could expand access to cryptocurrency investments in 401(k) retirement plans.\r\nThe regulation sets out a process for retirement plan fid… [+3215 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Binance Earn Expands US ETF List to 43, Including 3x Stock Bets",
-        "description": "Binance Earn has expanded its featured ETF selection by 87%, introducing more exposure to traditional markets, including leveraged stock funds. The move brings new opportunities and risks for crypto traders.",
-        "url": "https://www.newsbtc.com/crypto-news/binance-earn-us-etf-expansion/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/binance-earn-us-etfs-featured.jpg",
-        "publishedAt": "2026-12-08T15:30:46Z",
-        "content": "<ul><li>Binance Earn expanded its featured US ETF list from 23 to 43 funds, an increase of about 87%.</li><li>Only 10 of the 43 featured ETFs are categorized as cash management funds.</li><li>TQQQ ta… [+6326 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Coinjournal.net"
-        },
-        "author": "Hassan Maishera",
-        "title": "Dogecoin struggles near $0.049 as whales shed 130 million DOGE",
-        "description": "Key takeaways Dogecoin (DOGE) struggles to sustain its recovery above $0.049 after hitting its lowest level since February 2021. Whale wallets holding between 1 million and 100 million DOGE have collectively shed 130 million tokens since Monday. Dogecoin face…",
-        "url": "https://coinjournal.net/news/dogecoin-struggles-near-0-049-as-whales-shed-130-million-doge/",
-        "urlToImage": "https://coinjournal.net/wp-content/uploads/2026/08/ChatGPT-Image-Aug-4-2026-11_45_07-AM.png",
-        "publishedAt": "2026-12-08T09:08:46Z",
-        "content": "Key takeaways\r\n<ul><li>Dogecoin (DOGE) struggles to sustain its recovery above $0.049 after hitting its lowest level since February 2021.</li><li>Whale wallets holding between 1 million and 100 milli… [+4370 chars]"
       }
     ]
   }
