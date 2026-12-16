@@ -1,9 +1,9 @@
 {
   "version": 3,
-  "timestamp": "2026-12-15T16:35:10.899Z",
+  "timestamp": "2026-12-16T07:56:48.568Z",
   "data": {
     "status": "ok",
-    "totalResults": 30,
+    "totalResults": 29,
     "articles": [
       {
         "source": {
@@ -381,19 +381,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-etf-inflows-featured.jpg",
         "publishedAt": "2026-12-09T10:13:39Z",
         "content": "<ul><li>US spot Bitcoin ETFs recorded $632.01 million in combined net inflows on December 7 and 8.</li><li>Fidelitys FBTC attracted $638.57 million across the two sessions, more than the total for al… [+5982 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Nate Kostar",
-        "title": "Nexo eyes two crypto exchange deals before year-end as funding tightens",
-        "description": "Nexo tells Cointelegraph it plans to acquire two centralized crypto exchanges by the end of 2026 as the market downturn creates opportunities for expansion.",
-        "url": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9BJ5A0J5NS2DZB5MQMECC2D/bithumb-acquisition-deal-off-3.png",
-        "publishedAt": "2026-12-08T21:19:13Z",
-        "content": "Crypto lender Nexo is working to acquire two centralized cryptocurrency exchanges by year-end through its investment arm, Nexo Ventures, the company told Cointelegraph on Tuesday.\r\nThe company is in … [+2558 chars]"
       }
     ]
   }
