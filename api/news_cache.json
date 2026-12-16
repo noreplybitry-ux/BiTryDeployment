@@ -1,10 +1,88 @@
 {
   "version": 3,
-  "timestamp": "2026-12-16T07:56:48.568Z",
+  "timestamp": "2026-12-16T18:48:24.960Z",
   "data": {
     "status": "ok",
     "totalResults": 29,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Jose Antonio Lanz",
+        "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
+        "description": "Bitcoin is approaching a historically important support zone, but stubborn inflation and a strong bearish trend could complicate any recovery.",
+        "url": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/10/bitcoin-dollar-decrypt-style-gID_7.jpg",
+        "publishedAt": "2026-12-15T17:15:36Z",
+        "content": "In brief\r\n<ul><li>Bitcoin fell below $45,000 on Tuesday, with the Crypto Fear and Greed Index dropping to 5 out of 100.</li><li>U.S. stocks attempted a recovery following Monday's sell-off, while who… [+4197 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Yohan Yun",
+        "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
+        "description": "Bybit CEO Ben Zhou says upcoming AI listings could prolong crypto’s slump, but AI agents could also create new demand for cryptocurrency payments.",
+        "url": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SZ3E7WTPKQXD7DT6A8DATR/ben-zhou-bybit-1280x853.webp",
+        "publishedAt": "2026-12-15T13:30:00Z",
+        "content": "Upcoming artificial intelligence company listings could keep investors focused on AI stocks and away from cryptocurrencies, according to Bybit CEO Ben Zhou.\r\nZhou, who co-founded Bybit in 2018, has o… [+5092 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Tether’s $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done?",
+        "description": "Tether’s Bitcoin and gold holdings were worth $27.45 billion at the end of September. Bitcoin’s recent crash puts the company's financial cushion to the test.",
+        "url": "https://www.newsbtc.com/bitcoin-news/tether-bitcoin-gold-reserves/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/tether-bitcoin-gold-featured-3471afbf5207.jpg",
+        "publishedAt": "2026-12-15T12:07:01Z",
+        "content": "<ul><li>Tether held $27.45 billion in Bitcoin and physical gold at the end of September.</li><li>Its September reserve surplus was approximately $7.95 billion.</li><li>At the December 14 Bitcoin clos… [+6418 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Decrypt Agent",
+        "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
+        "description": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.",
+        "url": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/crypto-crime-decrypt-style-1-gID_7.png",
+        "publishedAt": "2026-12-15T11:11:07Z",
+        "content": "In brief\r\n<ul><li>French prosecutors said a Cyprus-based crypto investment scam claimed 2,600 victims across Europe, with estimated losses of 48 million ($52 million).</li><li>Raids in Nicosia and Li… [+3138 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Helen Partz",
+        "title": "EU regulator urges crypto users to avoid unauthorized providers",
+        "description": "The EU’s securities watchdog is advising crypto users to verify their providers’ MiCA authorization or risk losing access to regulatory protections.",
+        "url": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3M2KBZRZGPMFNM6GR5WJ7YC/hi-what-is-mica-markets-in-crypto-assets-regulation-esma-2-1280x853.webp",
+        "publishedAt": "2026-12-15T10:57:55Z",
+        "content": "The European Unions securities watchdog has urged cryptocurrency users to verify their providers regulatory status and consider withdrawing assets from unauthorized platforms, more than five months a… [+2294 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Yohan Yun",
+        "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+        "description": "CertiK recorded $9.6 billion in crypto security losses in 2026, exceeding the previous three years combined, as wallet compromises surged.",
+        "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2-1280x853.webp",
+        "publishedAt": "2026-12-15T09:48:27Z",
+        "content": "Cryptocurrency thefts and security exploits cost the blockchain industry a record $9.6 billion in 2026, up 149% from 2025, according to blockchain security company CertiK.\r\nThe $6.4 billion hack of c… [+1059 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -303,84 +381,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/coinbase-paypal-quantum-security-featured.jpg",
         "publishedAt": "2026-12-10T13:13:56Z",
         "content": "<ul><li>Coinbase, PayPal and Ripple are among 83 organizations backing a joint quantum security pledge.</li><li>The signatories intend to publish security roadmaps, but the letter sets no deadline.</… [+6222 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Coinjournal.net"
-        },
-        "author": "Hassan Maishera",
-        "title": "Dogecoin struggles below $0.05 as whale confidence weakens",
-        "description": "Key takeaways Dogecoin (DOGE) trades around $0.0480 on Thursday, remaining under pressure from a descending resistance trendline. Whale wallets holding more than 100 million DOGE now control 69.45% of the circulating supply, down from 69.83% in November. DOGE…",
-        "url": "https://coinjournal.net/news/dogecoin-struggles-below-0-05-as-whale-confidence-weakens/",
-        "urlToImage": "https://coinjournal.net/wp-content/uploads/2025/07/image-16-1.png",
-        "publishedAt": "2026-12-10T09:27:25Z",
-        "content": "Key takeaways\r\n<ul><li>Dogecoin (DOGE) trades around $0.0480 on Thursday, remaining under pressure from a descending resistance trendline.</li><li>Whale wallets holding more than 100 million DOGE now… [+4351 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin Faces Fresh Selling Pressure After 37,500 BTC Hit Exchanges",
-        "description": "Bitcoin exchange net inflows reportedly reached 37,500 BTC last week, but fresh withdrawals and returning ETF demand offer a different picture of the recovery.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-inflows-37500-btc/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-exchange-inflows-cover.jpg",
-        "publishedAt": "2026-12-10T08:01:43Z",
-        "content": "<ul><li>Weekly Bitcoin exchange net inflows reportedly reached a two-year high of 37,500 BTC.</li><li>At the December 9 Binance BTC/USDT closing price, the 37,500 BTC was worth approximately $1.89 bi… [+6165 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Hong Kong Approves Crypto Tax Break in Bid to Win Over Big Money",
-        "description": "Hong Kong has approved wider tax exemptions covering digital assets to attract global funds and family offices. The decision could make crypto investments more attractive to institutional investors.",
-        "url": "https://www.newsbtc.com/crypto-news/hong-kong-crypto-tax-break/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/hong-kong-crypto-tax-break-featured.jpg",
-        "publishedAt": "2026-12-10T04:04:00Z",
-        "content": "<ul><li>Hong Kongs Legislative Council passed the wider fund tax reform on December 9, 2026.</li><li>Digital assets are among the newly eligible investments for qualifying funds and family structures… [+6522 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Adrian Zmudzinski",
-        "title": "Wall Street already has the customers crypto wants",
-        "description": "An SEC proposal and a new Labor Department rule could give brokerages and retirement managers an edge in the race for US crypto investors.",
-        "url": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DTZ9D301REPVPWWGX5X2HC/hi-pacs-in-crypto-and-blockchain-1280x853.webp",
-        "publishedAt": "2026-12-09T17:21:03Z",
-        "content": "Two moves by US regulators on Tuesday could bring crypto to more Americans through the brokerages and retirement plans they already use.\r\nThe Labor Department on Tuesday finalized a rule giving 401(k… [+1353 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin Market Cap Reclaims $1 Trillion After an $87 Billion Rebound",
-        "description": "Bitcoin has reclaimed its $1 trillion market cap after a sharp price recovery, but heavy short liquidations and a key level near $52,000 present another test for buyers.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-market-cap-1-trillion/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-market-cap-1-trillion-featured.jpg",
-        "publishedAt": "2026-12-09T16:44:07Z",
-        "content": "<ul><li>Bitcoin returned above $1 trillion in market value on December 9.</li><li>BTC regained approximately $87 billion in market cap from its 24-hour low.</li><li>With 20.12 million BTC in circulat… [+5816 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin ETFs Stage a $632 Million Comeback After Six Brutal Weeks",
-        "description": "Bitcoin ETFs attracted $632 million in two days after six weeks of outflows worth $7.8 billion. Fidelity led the return of buyers, but demand remains uneven.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-632-million-inflows/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-etf-inflows-featured.jpg",
-        "publishedAt": "2026-12-09T10:13:39Z",
-        "content": "<ul><li>US spot Bitcoin ETFs recorded $632.01 million in combined net inflows on December 7 and 8.</li><li>Fidelitys FBTC attracted $638.57 million across the two sessions, more than the total for al… [+5982 chars]"
       }
     ]
   }
