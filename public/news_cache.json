@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-16T18:48:24.960Z",
+  "timestamp": "2026-12-17T00:49:46.369Z",
   "data": {
     "status": "ok",
-    "totalResults": 29,
+    "totalResults": 30,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Nate Kostar",
+        "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+        "description": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.",
+        "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XBHTBG27V5J82PSB79CA0S/hi-ethereums-fusaka-upgrade-set-for-november-what-you-need-to-know-1280x853.webp",
+        "publishedAt": "2026-12-15T19:10:43Z",
+        "content": "Ethereum developers are scheduled to test the networks Glamsterdam upgrade on Tuesday, which could significantly reduce the time investors wait to withdraw their staked tokens, as approximately $2 bi… [+4578 chars]"
+      },
       {
         "source": {
           "id": null,
