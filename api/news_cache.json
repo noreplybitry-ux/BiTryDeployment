@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-17T19:38:03.225Z",
+  "timestamp": "2026-12-17T23:28:45.631Z",
   "data": {
     "status": "ok",
-    "totalResults": 31,
+    "totalResults": 32,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Jona Jaupi",
+        "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+        "description": "Charles Schwab strategist Jim Ferraioli says advances in AI chips and growing competition could draw some Bitcoin miners back toward mining in 2028.",
+        "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9A7GA5KVVYGX94B35R87SB6/hi-top-5-biggest-bitcoin-mining-farms-1280x853.webp",
+        "publishedAt": "2026-12-16T21:44:46Z",
+        "content": "Bitcoin miners that have turned to artificial intelligence (AI) for new sources of revenue could shift some of their focus back to mining in 2028, as competition and technological advances reshape th… [+3720 chars]"
+      },
       {
         "source": {
           "id": null,
