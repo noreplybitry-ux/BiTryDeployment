@@ -1,10 +1,36 @@
 {
   "version": 3,
-  "timestamp": "2026-12-17T14:12:34.117Z",
+  "timestamp": "2026-12-17T19:38:03.225Z",
   "data": {
     "status": "ok",
-    "totalResults": 30,
+    "totalResults": 31,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Nate Kostar",
+        "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+        "description": "Gemini’s amended SEC filing reveals it could sell Bitcoin and other crypto assets to meet redemptions under its proposed $50 million yield note offering.",
+        "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZZ83GMFKPSY7DRB1WFJDQW/hi-gemini-review-2025-secure-regulated-and-feature-rich.png",
+        "publishedAt": "2026-12-16T18:54:11Z",
+        "content": "Crypto exchange Gemini is seeking to raise up to $50 million through an interest-bearing debt offering amid a prolonged crypto market downturn, disclosing that it could sell Bitcoin and other digital… [+2010 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Jose Antonio Lanz",
+        "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+        "description": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
+        "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png",
+        "publishedAt": "2026-12-16T16:18:09Z",
+        "content": "In brief\r\n<ul><li>Bitcoin briefly dipped below $43,000 on Wednesday, losing more than 4% on the day as selling pressure intensified.</li><li>Spot Bitcoin ETFs recorded nearly $778 million in net outf… [+4524 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -381,19 +407,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/crypto-market-quantum-upgrades-featured.jpg",
         "publishedAt": "2026-12-10T18:25:54Z",
         "content": "<ul><li>Matt Hougan believes successful quantum resistant upgrades over the next six to 12 months could lead to new crypto market highs.</li><li>Ethereum and Solana are targeting user or asset protec… [+6918 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by William Suberg",
-        "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-        "description": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.",
-        "url": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GBSR4R4N5T6KQVRNAF4ETK/article-covers-230440-bitcoin-briefly-falls-below-2025-entry-point-960x640.webp",
-        "publishedAt": "2026-12-10T16:45:07Z",
-        "content": "Bitcoin hit intraday lows after Thursdays Wall Street open as crypto and other risk assets reacted to US inflation data.\r\nKey points:\r\n<ul><li>Bitcoin (BTC) extends intraday losses to 6.5% after US c… [+2981 chars]"
       }
     ]
   }
