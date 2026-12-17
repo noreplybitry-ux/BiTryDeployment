@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-17T00:49:46.369Z",
+  "timestamp": "2026-12-17T07:00:10.943Z",
   "data": {
     "status": "ok",
     "totalResults": 30,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Tomás Rivas",
+        "title": "Bitcoin Price Drops Below $45K: Binance Sees 14,600 BTC in Loss Linked Inflows",
+        "description": "Bitcoin fell below $45,000 before edging back around that level. Binance’s loss-linked inflow pressure has rebounded to 14,600 BTC, still roughly half its December 5 level.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-binance-loss-inflows/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-price-binance-inflows-cover-ac33e5808bad.jpg",
+        "publishedAt": "2026-12-16T05:12:27Z",
+        "content": "<ul><li>The Bitcoin price fell below $45,000, with a December 16 on chain reading near $44,300.</li><li>Binance loss-linked inflow pressure reached approximately 14,600 BTC over 24 hours.</li><li>The… [+6993 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -381,19 +394,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GBSR4R4N5T6KQVRNAF4ETK/article-covers-230440-bitcoin-briefly-falls-below-2025-entry-point-960x640.webp",
         "publishedAt": "2026-12-10T16:45:07Z",
         "content": "Bitcoin hit intraday lows after Thursdays Wall Street open as crypto and other risk assets reacted to US inflation data.\r\nKey points:\r\n<ul><li>Bitcoin (BTC) extends intraday losses to 6.5% after US c… [+2981 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Tomás Rivas",
-        "title": "83 Firms Unite to Protect Crypto From Quantum Computing Threats",
-        "description": "Coinbase, PayPal and Ripple are among 83 organizations pledging to publish quantum security plans. The biggest challenge may be getting exchanges, wallets and blockchains ready to work together.",
-        "url": "https://www.newsbtc.com/crypto-news/coinbase-paypal-quantum-security/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/coinbase-paypal-quantum-security-featured.jpg",
-        "publishedAt": "2026-12-10T13:13:56Z",
-        "content": "<ul><li>Coinbase, PayPal and Ripple are among 83 organizations backing a joint quantum security pledge.</li><li>The signatories intend to publish security roadmaps, but the letter sets no deadline.</… [+6222 chars]"
       }
     ]
   }
