@@ -1,10 +1,36 @@
 {
   "version": 3,
-  "timestamp": "2026-12-18T11:02:43.085Z",
+  "timestamp": "2026-12-18T17:34:53.360Z",
   "data": {
     "status": "ok",
-    "totalResults": 31,
+    "totalResults": 29,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Helen Partz",
+        "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+        "description": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
+        "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TB9GHZX23SVF3P7YQYGY1N/11111-1280x853.webp",
+        "publishedAt": "2026-12-17T13:13:17Z",
+        "content": "US-listed spot Bitcoin and Ether exchange-traded funds are approaching the end of 2026 with more than $9.3 billion in net outflows, but industry experts point to signs of resilience.\r\nUS Bitcoin (BTC… [+4198 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitcoin Halving Could Push Mining Costs to $124,000: Is $186,000 BTC Next?",
+        "description": "A new estimate suggests Bitcoin mining costs could double after the 2028 halving. But the $186,000 price scenario depends on more than the block subsidy alone.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-halving-mining-cost-186000/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-halving-mining-crisis-featured-f0e57b43dfeb.jpg",
+        "publishedAt": "2026-12-17T11:39:50Z",
+        "content": "<ul><li>The next Bitcoin halving, expected in April 2028, will reduce the block subsidy from 3.125 to 1.5625 BTC.</li><li>A mining cost scenario estimates that producing one BTC could cost about $124… [+7624 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -355,58 +381,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/ethereum-staking-exit-queue-featured-4c6cd270b1e3.jpg",
         "publishedAt": "2026-12-11T12:37:12Z",
         "content": "<ul><li>About 1.5 million ETH is queued to exit staking, compared with about 500,000 ETH waiting to enter.</li><li>The exit backlog grew by roughly 185% between December 2 and December 10 UTC.</li><l… [+6816 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Coinjournal.net"
-        },
-        "author": "Hassan Maishera",
-        "title": "Pi Network struggles below $0.05 as extreme fear grips crypto market",
-        "description": "Key takeaways Pi Network (PI) trades around $0.049 on Friday after recording a roughly 2% decline in the previous session. CoinMarketCap’s Crypto Fear and Greed Index stands at 4, reflecting extreme fear across the cryptocurrency market. PI must overcome imme…",
-        "url": "https://coinjournal.net/news/pi-network-struggles-below-0-05-as-extreme-fear-grips-crypto-market/",
-        "urlToImage": "https://coinjournal.net/wp-content/uploads/2026/04/pi-coin.png",
-        "publishedAt": "2026-12-11T09:12:24Z",
-        "content": "Key takeaways\r\n<ul><li>Pi Network (PI) trades around $0.049 on Friday after recording a roughly 2% decline in the previous session.</li><li>CoinMarketCap’s Crypto Fear and Greed Index stands at 4, re… [+4111 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Elena Marquez",
-        "title": "Coinbase Claims Major Legal Victory in 3-Year Crypto Staking Fight",
-        "description": "Coinbase has reportedly won a major legal battle over its staking service in Washington, potentially strengthening its position in three other US states where staking remains restricted.",
-        "url": "https://www.newsbtc.com/crypto-news/coinbase-staking-washington-ruling/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/coinbase-staking-washington-cover.jpg",
-        "publishedAt": "2026-12-11T03:06:31Z",
-        "content": "<ul><li>A reported Washington ruling favors Coinbases staking service; the written decision is not yet independently verified.</li><li>Washingtons original case dates to June 2023 and involved more t… [+6319 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Nate Kostar",
-        "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-        "description": "Coinbase plans to migrate customer crypto holdings to more secure wallets as major exchanges accelerate preparations for potential quantum computing threats.",
-        "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9GPW490JE9G8CZKG0W3KFVE/hi-top-10-most-famous-computer-programmers-of-all-time-quantum-computing-microsoft.png",
-        "publishedAt": "2026-12-10T21:29:16Z",
-        "content": "Coinbase plans to complete a security upgrade for all Bitcoin held in its cold storage by Jan. 19, 2027, to reduce exposure to potential quantum attacks and other cryptographic threats.\r\nIn a Thursda… [+2692 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Jose Antonio Lanz",
-        "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
-        "description": "The exchange is moving customers’ funds to single-use wallets, targeting January 19 for Bitcoin and the end of February for 85% of its assets, ahead of wider blockchain security upgrades.",
-        "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg",
-        "publishedAt": "2026-12-10T19:46:03Z",
-        "content": "In brief\r\n<ul><li>Coinbase expects all Bitcoin in cold storage to be quantum-resistant by January 19, 2027.</li><li>The exchange is moving funds to addresses that keep public keys hidden, without cha… [+3913 chars]"
       }
     ]
   }
