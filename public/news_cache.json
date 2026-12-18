@@ -1,10 +1,62 @@
 {
   "version": 3,
-  "timestamp": "2026-12-18T17:34:53.360Z",
+  "timestamp": "2026-12-18T21:46:19.024Z",
   "data": {
     "status": "ok",
-    "totalResults": 29,
+    "totalResults": 31,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Nate Kostar",
+        "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+        "description": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
+        "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png",
+        "publishedAt": "2026-12-17T21:44:08Z",
+        "content": "Ethereum layer-2 network Base announced Thursday the formation of a post-quantum working group with 33 founding members to coordinate the rollout of quantum-resistant accounts across its ecosystem, w… [+1882 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Jose Antonio Lanz",
+        "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+        "description": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
+        "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2023/07/brazil-technology-shutterstock_1201705168-16x9-1-gID_7.jpg",
+        "publishedAt": "2026-12-17T20:05:41Z",
+        "content": "In brief\r\n<ul><li>Mercado Bitcoin's service status page, updated December 17, lists deposits and withdrawals as unrestricted for 188 of the 220 currencies it supports.</li><li>Trading is available fo… [+3862 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Nate Kostar",
+        "title": "Russia, Brazil move to close gaps in crypto regulation",
+        "description": "Russia’s State Duma approves a tax exemption for qualifying stablecoin trades, while Brazil advances new asset segregation requirements for crypto firms.",
+        "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2JAEH0MGD2NR7DBDD5YWXC/book-regulation-lawnew.png",
+        "publishedAt": "2026-12-17T18:45:33Z",
+        "content": "Lawmakers in Russia and Brazil advanced crypto legislation this week as both countries move to address regulatory gaps affecting the operation of digital asset markets and the protection of investors… [+3234 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Jose Antonio Lanz",
+        "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+        "description": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
+        "url": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/bitcoin-decrypt-style-neon-gID_7.png",
+        "publishedAt": "2026-12-17T18:01:58Z",
+        "content": "In brief\r\n<ul><li>Bitcoin jumped 8.11% to $46,163.9, riding a 2% rally in the S&amp;P 500 led by Nvidia.</li><li>The Crypto Fear &amp; Greed Index still reads 5 out of 100.</li><li>A potential double… [+3681 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -355,32 +407,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JZ3B1ZZY8ADNZEYNA5ZV3W/hi-why-oil-rich-investors-are-pushing-bitcoins-next-liquidity-wave-960x640.webp",
         "publishedAt": "2026-12-11T17:43:44Z",
         "content": "Bitcoin slipped toward $45,000 at Fridays Wall Street open as stocks sought to recover from the latest tech sell-off.\r\nKey points:\r\n<ul><li>Bitcoin (BTC) briefly fell to $45,620 at the start of Frida… [+2813 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Zoltan Vardai",
-        "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
-        "description": "Robinhood’s prediction markets are gaining traction as crypto trading slows, less than two years after the launch of its dedicated prediction market hub in March 2025.",
-        "url": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JK18APY356SYTBKM7A8VYG/robinhood-2-1280x854.webp",
-        "publishedAt": "2026-12-11T13:15:00Z",
-        "content": "Robinhoods users traded 6.5 billion event contracts in November, marking a 117% year-on-year increase, while cryptocurrency notional trading volume fell 48% to $14.9 billion.\r\nEvent contracts traded … [+968 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Ethereum Staking: 1.5 Million ETH Is Now Waiting to Exit",
-        "description": "About 1.5 million ETH is waiting to exit Ethereum staking, more than three times the amount waiting to enter. The gap could increase liquid ETH supply if new deposits fail to keep up.",
-        "url": "https://www.newsbtc.com/altcoin-news/ethereum-staking-exit-queue/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/ethereum-staking-exit-queue-featured-4c6cd270b1e3.jpg",
-        "publishedAt": "2026-12-11T12:37:12Z",
-        "content": "<ul><li>About 1.5 million ETH is queued to exit staking, compared with about 500,000 ETH waiting to enter.</li><li>The exit backlog grew by roughly 185% between December 2 and December 10 UTC.</li><l… [+6816 chars]"
       }
     ]
   }
