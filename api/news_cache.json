@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-17T23:28:45.631Z",
+  "timestamp": "2026-12-18T04:48:30.321Z",
   "data": {
     "status": "ok",
     "totalResults": 32,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Felix Ng",
+        "title": "Robinhood joins crypto firms seeking US national bank charters",
+        "description": "Robinhood has applied for a US national trust bank charter, joining a wave of crypto firms seeking a deeper foothold in the US banking system.",
+        "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3-1280x854.webp",
+        "publishedAt": "2026-12-16T23:54:23Z",
+        "content": "Trading platform Robinhood has applied for a US national trust bank charter, joining a growing number of crypto firms seeking to operate under a federal banking regulator.\r\nIn an application received… [+791 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -407,19 +420,6 @@
         "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/cynthia-lummis-decrypt-style-scaled-gID_7.jpg",
         "publishedAt": "2026-12-10T18:36:04Z",
         "content": "In brief\r\n<ul><li>Sen. Cynthia Lummis introduced the HOLD Act, which would force single-asset crypto ETFs to keep any coins created by a network fork for 180 days and get SEC sign-off before dumping … [+3281 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Elena Marquez",
-        "title": "Bitwise: Crypto Market Could Hit New All Time Highs on One Condition",
-        "description": "Bitwise CIO Matt Hougan believes quantum-resistant blockchain upgrades could bring the crypto market back to record highs. Bitcoin, Ethereum and Solana face different challenges in getting there.",
-        "url": "https://www.newsbtc.com/bitcoin-news/crypto-market-quantum-upgrades/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/crypto-market-quantum-upgrades-featured.jpg",
-        "publishedAt": "2026-12-10T18:25:54Z",
-        "content": "<ul><li>Matt Hougan believes successful quantum resistant upgrades over the next six to 12 months could lead to new crypto market highs.</li><li>Ethereum and Solana are targeting user or asset protec… [+6918 chars]"
       }
     ]
   }
