@@ -1,9 +1,9 @@
 {
   "version": 3,
-  "timestamp": "2026-12-18T04:48:30.321Z",
+  "timestamp": "2026-12-18T11:02:43.085Z",
   "data": {
     "status": "ok",
-    "totalResults": 32,
+    "totalResults": 31,
     "articles": [
       {
         "source": {
@@ -407,19 +407,6 @@
         "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg",
         "publishedAt": "2026-12-10T19:46:03Z",
         "content": "In brief\r\n<ul><li>Coinbase expects all Bitcoin in cold storage to be quantum-resistant by January 19, 2027.</li><li>The exchange is moving funds to addresses that keep public keys hidden, without cha… [+3913 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Decrypt Staff",
-        "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
-        "description": "The retiring \"Bitcoin Senator\" Cynthia Lummis wants to stop a single asset manager from deciding which coins ETF holders keep if a quantum-driven fork splits Bitcoin—but she's nearly out of time to pass it.",
-        "url": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/cynthia-lummis-decrypt-style-scaled-gID_7.jpg",
-        "publishedAt": "2026-12-10T18:36:04Z",
-        "content": "In brief\r\n<ul><li>Sen. Cynthia Lummis introduced the HOLD Act, which would force single-asset crypto ETFs to keep any coins created by a network fork for 180 days and get SEC sign-off before dumping … [+3281 chars]"
       }
     ]
   }
