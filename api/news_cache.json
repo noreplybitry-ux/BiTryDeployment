@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-19T18:13:56.194Z",
+  "timestamp": "2026-12-19T21:58:07.551Z",
   "data": {
     "status": "ok",
-    "totalResults": 30,
+    "totalResults": 29,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Jona Jaupi",
+        "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+        "description": "Texas approved new electricity transmission rules that could make it harder for Bitcoin miners to lower their power bills by temporarily shutting down operations.",
+        "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7JEWHRV64CGR31PRV4XXWS7/hi-the-power-in-energy-and-how-new-technologies-can-shift-bitcoin-ai-1280x853.webp",
+        "publishedAt": "2026-12-18T21:09:22Z",
+        "content": "Texas regulators have approved new rules that could raise electricity costs for Bitcoin miners and data centers, despite objections from companies such as American Bitcoin, a mining company backed by… [+3624 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -368,32 +381,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-price-crash-featured-ad5c532273ec.jpg",
         "publishedAt": "2026-12-14T03:38:52Z",
         "content": "<ul><li>Bitcoin fell 22.5% in the week of November 30 to December 6, compared with 21.9% during the FTX collapse.</li><li>The decline ranks fourth among Bitcoins weekly losses since 2020.</li><li>Bit… [+6309 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Felix Ng",
-        "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
-        "description": "Bitcoin holders moved over $30 billion out of quantum-vulnerable addresses in a week following an NSA warning over AI-driven cryptographic breakthroughs.",
-        "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9S5AQBX4H0YE6NE558PYVGY/hi-bitcoins-big-month-bitcoins-post-quantum-migration-1280x853.webp",
-        "publishedAt": "2026-12-14T02:25:13Z",
-        "content": "Bitcoin holders moved more than $30 billion worth of BTC out of addresses with exposed public keys in just a week after an NSA warning about advances in artificial intelligence, according to Chainaly… [+2254 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin Price Crash: What an 89% Drop in Trading Volume Really Means",
-        "description": "December’s Bitcoin price crash produced a much stronger reaction in spot trading than the sell-off earlier this year. Binance turnover surged before fading, raising questions about the strength of the recovery.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-spot-volume/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-price-crash-spot-volume-featured-6f105d1938b5.jpg",
-        "publishedAt": "2026-12-13T22:20:20Z",
-        "content": "<ul><li>Bitcoins JanuaryFebruary decline was about 35%, but the spot volume chart was mostly neutral.</li><li>Decembers move from around $60,000 to $43,000 showed the charts first overheating reading… [+8893 chars]"
       }
     ]
   }
