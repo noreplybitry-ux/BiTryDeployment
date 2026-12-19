@@ -1,10 +1,36 @@
 {
   "version": 3,
-  "timestamp": "2026-12-19T13:58:12.322Z",
+  "timestamp": "2026-12-19T18:13:56.194Z",
   "data": {
     "status": "ok",
-    "totalResults": 29,
+    "totalResults": 30,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Jose Antonio Lanz",
+        "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+        "description": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.",
+        "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg",
+        "publishedAt": "2026-12-18T17:52:03Z",
+        "content": "In brief\r\n<ul><li>Coinbase has notified customers affected by a security breach at identity verification provider AU10TIX.</li><li>The exchange says no customer funds, login credentials, Social Secur… [+3236 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Zoltan Vardai",
+        "title": "Bitget secures Dubai license for spot and margin crypto trading",
+        "description": "Bitget secured a Dubai crypto exchange license and plans to offer spot and margin trading with up to 5x leverage pending operational approval.",
+        "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1-1280x853.webp",
+        "publishedAt": "2026-12-18T14:35:31Z",
+        "content": "Cryptocurrency exchange Bitget has secured a license in Dubai to offer spot and margin trading services as it expands its presence in the United Arab Emirates.\r\nDubais Virtual Assets Regulatory Autho… [+1049 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -368,19 +394,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-price-crash-spot-volume-featured-6f105d1938b5.jpg",
         "publishedAt": "2026-12-13T22:20:20Z",
         "content": "<ul><li>Bitcoins JanuaryFebruary decline was about 35%, but the spot volume chart was mostly neutral.</li><li>Decembers move from around $60,000 to $43,000 showed the charts first overheating reading… [+8893 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin Realized Price Near $50,000: ARK Sees a Bottom Signal",
-        "description": "Bitcoin is trading below a reported realized price near $50,000. ARK sees a potential bottom signal, but incomplete on-chain data and holder costs complicate the outlook.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-realized-price-ark-bottom-signal/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-realized-price-bottom-featured-03bad8e557d6.jpg",
-        "publishedAt": "2026-12-13T19:00:32Z",
-        "content": "<ul><li>NodeWitness reported a Bitcoin realized price of $50,034 on December 13, but flagged incomplete supply coverage.</li><li>BTC traded near $47,800 on Sunday, about 4.5% below that estimate.</li… [+6645 chars]"
       }
     ]
   }
