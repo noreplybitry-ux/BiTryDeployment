@@ -1,9 +1,9 @@
 {
   "version": 3,
-  "timestamp": "2026-12-19T01:06:13.636Z",
+  "timestamp": "2026-12-19T07:39:14.142Z",
   "data": {
     "status": "ok",
-    "totalResults": 32,
+    "totalResults": 31,
     "articles": [
       {
         "source": {
@@ -407,19 +407,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9N1P9HWG79J7HM9Q5ETR8WY/hi-who-is-brian-armstrong-1280x853.webp",
         "publishedAt": "2026-12-12T12:02:00Z",
         "content": "Coinbase CEO Brian Armstrong predicted that crypto will eventually become the preferred currency for artificial intelligence because it provides a clearer mathematical foundation than fiat.\r\nThe valu… [+2449 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by William Suberg",
-        "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-        "description": "Bitcoin dips below $46,000 before joining US equities in a modest relief bounce at the start of the week’s final Wall Street trading session.",
-        "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JZ3B1ZZY8ADNZEYNA5ZV3W/hi-why-oil-rich-investors-are-pushing-bitcoins-next-liquidity-wave-960x640.webp",
-        "publishedAt": "2026-12-11T17:43:44Z",
-        "content": "Bitcoin slipped toward $45,000 at Fridays Wall Street open as stocks sought to recover from the latest tech sell-off.\r\nKey points:\r\n<ul><li>Bitcoin (BTC) briefly fell to $45,620 at the start of Frida… [+2813 chars]"
       }
     ]
   }
