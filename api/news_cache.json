@@ -1,10 +1,36 @@
 {
   "version": 3,
-  "timestamp": "2026-12-19T07:39:14.142Z",
+  "timestamp": "2026-12-19T13:58:12.323Z",
   "data": {
     "status": "ok",
-    "totalResults": 31,
+    "totalResults": 29,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Citi’s $72,600 Bitcoin Price Target Has One Catch: Zero Net ETF Inflows",
+        "description": "Citi sees Bitcoin reaching $72,600 within 12 months but expects zero net crypto ETF inflows in 2027. Fresh US fund data puts that forecast to the test.",
+        "url": "https://www.newsbtc.com/bitcoin-news/citi-bitcoin-price-target-2027-etf-outlook/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/citi-bitcoin-price-target-etf-outlook-featured-f3747ea75f78.jpg",
+        "publishedAt": "2026-12-18T13:45:50Z",
+        "content": "<ul><li>Citi’s 12 month Bitcoin price target is $72,597, with Ethereum projected at $2,453.</li><li>The bank’s 2027 outlook assumes zero net crypto ETF inflows.</li><li>US spot Bitcoin ETFs recorded … [+6644 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitcoin Hashrate Near 1,000 EH/s Is Hiding a Mining Revenue Squeeze",
+        "description": "Bitcoin's computing power is still near 1,000 EH/s, but average hashprice has fallen 27% so far in December compared with November. Two miners' recent reports reveal why a strong network can coexist with selling pressure.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-hashrate-mining-revenue-pressure/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-hashrate-mining-pressure-featured-a136b3fc7a5c.jpg",
+        "publishedAt": "2026-12-18T08:25:23Z",
+        "content": "<ul><li>Bitcoin’s estimated hashrate remained near 1,000 EH/s on December 17; a later seven day estimate was around 954 EH/s.</li><li>Bitcoin mining difficulty fell 7.18% on December 12 to 134.68 tri… [+7516 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -355,58 +381,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-realized-price-bottom-featured-03bad8e557d6.jpg",
         "publishedAt": "2026-12-13T19:00:32Z",
         "content": "<ul><li>NodeWitness reported a Bitcoin realized price of $50,034 on December 13, but flagged incomplete supply coverage.</li><li>BTC traded near $47,800 on Sunday, about 4.5% below that estimate.</li… [+6645 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin Selling Pressure Eases? Short Term Holder Inflows Drop 77%",
-        "description": "Bitcoin deposits from short-term holders have fallen sharply on Binance and Coinbase. The latest price and ETF data show why easing selling pressure may not be enough for a lasting recovery.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-exchange-inflows-short-term-holders/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-exchange-inflows-binance-coinbase-8b060ea00698.jpg",
-        "publishedAt": "2026-12-13T03:53:22Z",
-        "content": "<ul><li>Combined reported short-term holder inflows to Binance and Coinbase fell 77.4%.</li><li>Binance inflows dropped from 29,400 BTC to 6,140 BTC; Coinbase fell from 68,200 BTC to 15,900 BTC.</li>… [+5744 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Elena Marquez",
-        "title": "Bitcoin ETFs Shed $197 Million, Hedge Funds Add Shorts Again",
-        "description": "Bitcoin ETFs finished the week with fresh outflows on Friday, while CME leveraged funds increased net shorts in the latest weekly report. The two figures reveal a more complicated picture of institutional demand.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-etf-cme-short-unwind/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-etf-outflows-cme-hedge-fund-shorts-256911b40169.jpg",
-        "publishedAt": "2026-12-13T03:42:21Z",
-        "content": "<ul><li>US spot Bitcoin ETFs recorded $197.2 million in net outflows on Friday, December 11.</li><li>The five-session ETF total remained positive at $571.3 million.</li><li>Standard CME Bitcoin futur… [+7001 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Tomás Rivas",
-        "title": "Bitcoin Whales Stay Active Below $50,000, but Are They Buying?",
-        "description": "Large Bitcoin trades remain active despite the recent market crash. But spot trading data and ETF flows suggest that a lasting recovery still needs stronger demand.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-whales-below-50000/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-whales-selloff-featured-2a43551cb63a.jpg",
-        "publishedAt": "2026-12-13T02:18:55Z",
-        "content": "<ul><li>Whale sized spot trades remained visible as Bitcoin fell into the $40,000 to $50,000 range.</li><li>Average order size measures trade size, not whether large investors are buying or selling.<… [+6573 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Michael Millard",
-        "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-        "description": "Crypto comes with mathematical proofs and guarantees that fiat currencies can’t provide, he said.",
-        "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9N1P9HWG79J7HM9Q5ETR8WY/hi-who-is-brian-armstrong-1280x853.webp",
-        "publishedAt": "2026-12-12T12:02:00Z",
-        "content": "Coinbase CEO Brian Armstrong predicted that crypto will eventually become the preferred currency for artificial intelligence because it provides a clearer mathematical foundation than fiat.\r\nThe valu… [+2449 chars]"
       }
     ]
   }
