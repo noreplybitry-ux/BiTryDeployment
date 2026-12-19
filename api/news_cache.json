@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-18T21:46:19.024Z",
+  "timestamp": "2026-12-19T01:06:13.636Z",
   "data": {
     "status": "ok",
-    "totalResults": 31,
+    "totalResults": 32,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Andrew Fenton",
+        "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Hodler’s Digest",
+        "description": "North Korean hackers accounted for 86% of the crypto stolen in 2026. Bybit CEO says OpenAI, DeepSeek and Moonshot AI stock market listings could drain funds from crypto in 2027.",
+        "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia-1280x720.webp",
+        "publishedAt": "2026-12-17T22:02:28Z",
+        "content": "Crypto theft doubles to $10B as North Korean hackers get really, really good at it\r\nCrypto theft more than doubled to a record $10 billion in 2026, driven largely by North Korean hackers, as advances… [+5417 chars]"
+      },
       {
         "source": {
           "id": null,
