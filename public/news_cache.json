@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-19T21:58:07.551Z",
+  "timestamp": "2026-12-20T00:43:36.424Z",
   "data": {
     "status": "ok",
     "totalResults": 29,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Nate Kostar",
+        "title": "Binance restricts KuCoin transactions following EU sanctions",
+        "description": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
+        "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png",
+        "publishedAt": "2026-12-18T22:05:48Z",
+        "content": "Binance said Friday it would no longer process transactions involving cryptocurrency exchange KuCoin Global and several other platforms targeted by the European Unions latest package of sanctions aga… [+1469 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -368,19 +381,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-sopr-bear-market-bottom-96d5f28f3c3c.jpg",
         "publishedAt": "2026-12-14T04:10:49Z",
         "content": "<ul><li>The supplied Bitcoin SOPR chart displays 0.942 alongside a BTC price near $47,500.</li><li>A daily SOPR tracker rose from 0.904 on December 11 to 0.951 on December 12.</li><li>Older coins mov… [+5880 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Elena Marquez",
-        "title": "Bitcoin’s 22.5% Weekly Drop Was Worse Than the FTX Collapse",
-        "description": "Bitcoin recorded its fourth-largest weekly decline since 2020, surpassing the FTX collapse. Despite a recent rebound, BTC has recovered less than 9% of the dollar value lost during the crash week.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-crash-ftx-collapse/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-price-crash-featured-ad5c532273ec.jpg",
-        "publishedAt": "2026-12-14T03:38:52Z",
-        "content": "<ul><li>Bitcoin fell 22.5% in the week of November 30 to December 6, compared with 21.9% during the FTX collapse.</li><li>The decline ranks fourth among Bitcoins weekly losses since 2020.</li><li>Bit… [+6309 chars]"
       }
     ]
   }
