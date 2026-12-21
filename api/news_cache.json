@@ -1,10 +1,36 @@
 {
   "version": 3,
-  "timestamp": "2026-12-21T08:38:55.706Z",
+  "timestamp": "2026-12-21T18:46:06.984Z",
   "data": {
     "status": "ok",
-    "totalResults": 29,
+    "totalResults": 30,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Decrypt Staff",
+        "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+        "description": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.",
+        "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/02/dprk-north-korea-hacker-decrypt-style-gID_7.jpg",
+        "publishedAt": "2026-12-20T15:01:04Z",
+        "content": "In brief\r\n<ul><li>Chainalysis says North Korea's laundering has accelerated sharply, with stolen stablecoins now moved from a linked wallet in about 29 minutes, down from more than a day.</li><li>The… [+2806 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Elena Marquez",
+        "title": "Bitcoin Long Term Holders Move 1.84 Million BTC, the Most Since 2020",
+        "description": "Bitcoin long term holders moved over 1.84 million BTC in 30 days, the most since 2020. See how wallet migrations complicate the picture of selling pressure.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-long-term-holders-1-84-million-btc/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-long-term-holder-transfers-featured-27476194f870.jpg",
+        "publishedAt": "2026-12-20T09:17:55Z",
+        "content": "<ul><li>Analyst Darkfost reported more than 1.84 million BTC spent from outputs older than six months over 30 days.</li><li>The reported volume is equivalent to about 9.1% of circulating BTC, not con… [+6692 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -368,19 +394,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/crypto-investment-extreme-fear-featured-11bbc9e3440f.jpg",
         "publishedAt": "2026-12-14T08:14:01Z",
         "content": "<ul><li>The Crypto Fear and Greed Index stood at 6 out of 100 on December 14.</li><li>Bitcoin was trading near $47,000$48,000, around 30% below its level a month earlier.</li><li>US spot Bitcoin ETFs… [+6792 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Coinjournal.net"
-        },
-        "author": "Hassan Maishera",
-        "title": "Bitcoin struggles near $47,300 despite $570 million in ETF inflows",
-        "description": "Key takeaways Bitcoin trades around $47,300 on Monday as renewed geopolitical tensions limit its recovery momentum. US spot Bitcoin ETFs recorded $570.89 million in net inflows last week, ending six consecutive weeks of withdrawals. BTC faces immediate Fibona…",
-        "url": "https://coinjournal.net/news/bitcoin-struggles-near-47300-despite-570-million-in-etf-inflows/",
-        "urlToImage": "https://coinjournal.net/wp-content/uploads/2025/12/20251202_1719_Bitcoin-Market-Stabilization_simple_compose_01kbfe7x87f5c8gq9y33v328b6.png",
-        "publishedAt": "2026-12-14T08:10:36Z",
-        "content": "Key takeaways\r\n<ul><li>Bitcoin trades around $47,300 on Monday as renewed geopolitical tensions limit its recovery momentum.</li><li>US spot Bitcoin ETFs recorded $570.89 million in net inflows last … [+5373 chars]"
       }
     ]
   }
