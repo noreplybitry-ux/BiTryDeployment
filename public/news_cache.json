@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-21T01:02:20.292Z",
+  "timestamp": "2026-12-21T08:38:55.705Z",
   "data": {
     "status": "ok",
     "totalResults": 29,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Michael Millard",
+        "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+        "description": "Korean crypto investors feel quantum anxiety amid market plunge as retirement nears",
+        "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant-1280x853.webp",
+        "publishedAt": "2026-12-20T07:43:00Z",
+        "content": "Korean investors are feeling financial pain and quantum anxiety amid the crypto market plunge.\r\nInvestors 40 and above make up about 80 percent of crypto holdings in Korea, where concerns are growing… [+1288 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -368,19 +381,6 @@
         "urlToImage": "https://coinjournal.net/wp-content/uploads/2025/12/20251202_1719_Bitcoin-Market-Stabilization_simple_compose_01kbfe7x87f5c8gq9y33v328b6.png",
         "publishedAt": "2026-12-14T08:10:36Z",
         "content": "Key takeaways\r\n<ul><li>Bitcoin trades around $47,300 on Monday as renewed geopolitical tensions limit its recovery momentum.</li><li>US spot Bitcoin ETFs recorded $570.89 million in net inflows last … [+5373 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin Bottom in Sight? Key On Chain Indicator Signals Capitulation",
-        "description": "Bitcoin SOPR has returned to levels seen near previous market bottoms, but older coins are still moving at deep losses. The split between holder groups raises questions about the recovery.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-sopr-bear-market-losses/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-sopr-bear-market-bottom-96d5f28f3c3c.jpg",
-        "publishedAt": "2026-12-14T04:10:49Z",
-        "content": "<ul><li>The supplied Bitcoin SOPR chart displays 0.942 alongside a BTC price near $47,500.</li><li>A daily SOPR tracker rose from 0.904 on December 11 to 0.951 on December 12.</li><li>Older coins mov… [+5880 chars]"
       }
     ]
   }
