@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-22T16:34:25.204Z",
+  "timestamp": "2026-12-22T21:50:54.702Z",
   "data": {
     "status": "ok",
-    "totalResults": 30,
+    "totalResults": 31,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Dani P",
+        "title": "Chainlink Price Fails to Hold $8 Twice. Is $9 Still in Reach?",
+        "description": "Chainlink traded above $8 twice over the weekend and closed below it both days. LINK’s lead over Bitcoin offers a clue to its chances of reaching $9.",
+        "url": "https://www.newsbtc.com/altcoin-news/chainlink-price-8-9-year-end/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/chainlink-price-f5fb46b38da7.jpg",
+        "publishedAt": "2026-12-21T20:17:07Z",
+        "content": "<ul><li>LINK traded above $8 on December 19 and 20 but closed below it both days.</li><li>Weekend volume on Binance rose about 21% from the prior weekend.</li><li>LINK gained nearly 13% from December… [+5723 chars]"
+      },
       {
         "source": {
           "id": null,
