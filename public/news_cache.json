@@ -1,10 +1,36 @@
 {
   "version": 3,
-  "timestamp": "2026-12-22T08:39:42.571Z",
+  "timestamp": "2026-12-22T16:34:25.204Z",
   "data": {
     "status": "ok",
     "totalResults": 30,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Zoltan Vardai",
+        "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+        "description": "Hong Kong’s SFC warned virtual asset brokers to cease withdrawal services unless they can show proper safeguards to prevent unauthorized transfers.",
+        "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC72TXPR5FP43J8N3T016QN/hi-hong-kong-continues-taking-regulatory-action-hopes-to-become-international-blockchain-hub2-1280x853.webp",
+        "publishedAt": "2026-12-21T12:53:55Z",
+        "content": "Hong Kongs securities regulator told cryptocurrency brokers on Monday to cease digital asset withdrawal services unless they can show they have proper safeguards in place to prevent unauthorized tran… [+2241 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Coinjournal.net"
+        },
+        "author": "Hassan Maishera",
+        "title": "Bitcoin falls below $46k as selling pressure returns; bears target $40k",
+        "description": "Key takeaways Bitcoin (BTC) trades at $45,560 on Monday as selling pressure returns following a week of consolidation. BTC remains significantly below its 50-day and 200-day EMAs at $57,018 and $69,371, respectively. Failure to establish a sustainable recover…",
+        "url": "https://coinjournal.net/news/bitcoin-falls-below-46k-as-selling-pressure-returns-bears-target-40k/",
+        "urlToImage": "https://coinjournal.net/wp-content/uploads/2025/11/cardano-price-bearish-outlook.png",
+        "publishedAt": "2026-12-21T08:51:40Z",
+        "content": "Key takeaways\r\n<ul><li>Bitcoin (BTC) trades at $45,560 on Monday as selling pressure returns following a week of consolidation.</li><li>BTC remains significantly below its 50-day and 200-day EMAs at … [+4116 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -368,32 +394,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2-1280x853.webp",
         "publishedAt": "2026-12-15T09:48:27Z",
         "content": "Cryptocurrency thefts and security exploits cost the blockchain industry a record $9.6 billion in 2026, up 149% from 2025, according to blockchain security company CertiK.\r\nThe $6.4 billion hack of c… [+1059 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Decrypt Agent",
-        "title": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
-        "description": "Ethereum's co-founder said banks' power to reverse payments protects users less than people think, and crypto can offer clearer guarantees.",
-        "url": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/Vitalik-Buterin-DecryptStyle3-scaled-gID_7.jpg",
-        "publishedAt": "2026-12-14T11:08:52Z",
-        "content": "In brief\r\n<ul><li>Vitalik Buterin said people overestimate how much security traditional finance gets from being able to reverse transactions.</li><li>He said crypto can let users set their own rules… [+4944 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Crypto Fear and Greed Index Hits 6/100. Is Crypto a Good Investment?",
-        "description": "Crypto remains in extreme fear despite the return of Bitcoin ETF inflows. Is the latest sell-off a buying opportunity or a warning of further losses?",
-        "url": "https://www.newsbtc.com/bitcoin-news/is-crypto-a-good-investment/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/crypto-investment-extreme-fear-featured-11bbc9e3440f.jpg",
-        "publishedAt": "2026-12-14T08:14:01Z",
-        "content": "<ul><li>The Crypto Fear and Greed Index stood at 6 out of 100 on December 14.</li><li>Bitcoin was trading near $47,000$48,000, around 30% below its level a month earlier.</li><li>US spot Bitcoin ETFs… [+6792 chars]"
       }
     ]
   }
