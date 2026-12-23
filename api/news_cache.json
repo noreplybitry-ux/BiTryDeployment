@@ -1,10 +1,49 @@
 {
   "version": 3,
-  "timestamp": "2026-12-23T09:44:00.637Z",
+  "timestamp": "2026-12-23T17:07:41.970Z",
   "data": {
     "status": "ok",
     "totalResults": 30,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Decrypt Agent",
+        "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+        "description": "The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal.",
+        "url": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Judge-decrypt-style-2-gID_7.png",
+        "publishedAt": "2026-12-22T12:56:57Z",
+        "content": "In brief\r\n<ul><li>A Delaware judge ordered crypto investment firm Galaxy Digital to pay custodian BitGo $100 million, plus interest, for wrongfully terminating their $1.2 billion merger in 2022.</li>… [+3028 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitcoin Demand Turns Green. Did Buyers Really Pick Up 600,000 BTC?",
+        "description": "The annual Bitcoin demand deficit shrank 60%. A look at who moved old coins helps explain why a green demand chart can appear even when buying is weak.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-demand-600000-btc/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-demand-60c1a80c1029.jpg",
+        "publishedAt": "2026-12-22T12:08:55Z",
+        "content": "<ul><li>30 day Bitcoin apparent demand reached roughly 600,000 BTC.</li><li>The annual deficit shrank from 1.5 million BTC to about 600,000 BTC.</li><li>About 86% of Bitcoin older than five years tha… [+6155 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Helen Partz",
+        "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+        "description": "Bitmax shares jumped nearly 30% on Tuesday following announcements of a planned $26 million Bitcoin sale and a $34 million share placement.",
+        "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SNB5B19MZXHBMWJSW6SVAN/hi-coinbase-seeks-ipo-1.png",
+        "publishedAt": "2026-12-22T11:40:44Z",
+        "content": "Bitmax, South Koreas largest publicly traded Bitcoin treasury holder, plans to sell all its Bitcoin amid a prolonged cryptocurrency market downturn.\r\nThe Kosdaq-listed software company plans to conve… [+1310 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -355,45 +394,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SZ3E7WTPKQXD7DT6A8DATR/ben-zhou-bybit-1280x853.webp",
         "publishedAt": "2026-12-15T13:30:00Z",
         "content": "Upcoming artificial intelligence company listings could keep investors focused on AI stocks and away from cryptocurrencies, according to Bybit CEO Ben Zhou.\r\nZhou, who co-founded Bybit in 2018, has o… [+5092 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Tether’s $27 Billion Bet: How Much Damage Has the Bitcoin Crash Done?",
-        "description": "Tether’s Bitcoin and gold holdings were worth $27.45 billion at the end of September. Bitcoin’s recent crash puts the company's financial cushion to the test.",
-        "url": "https://www.newsbtc.com/bitcoin-news/tether-bitcoin-gold-reserves/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/tether-bitcoin-gold-featured-3471afbf5207.jpg",
-        "publishedAt": "2026-12-15T12:07:01Z",
-        "content": "<ul><li>Tether held $27.45 billion in Bitcoin and physical gold at the end of September.</li><li>Its September reserve surplus was approximately $7.95 billion.</li><li>At the December 14 Bitcoin clos… [+6418 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Decrypt Agent",
-        "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-        "description": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.",
-        "url": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/crypto-crime-decrypt-style-1-gID_7.png",
-        "publishedAt": "2026-12-15T11:11:07Z",
-        "content": "In brief\r\n<ul><li>French prosecutors said a Cyprus-based crypto investment scam claimed 2,600 victims across Europe, with estimated losses of 48 million ($52 million).</li><li>Raids in Nicosia and Li… [+3138 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Helen Partz",
-        "title": "EU regulator urges crypto users to avoid unauthorized providers",
-        "description": "The EU’s securities watchdog is advising crypto users to verify their providers’ MiCA authorization or risk losing access to regulatory protections.",
-        "url": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3M2KBZRZGPMFNM6GR5WJ7YC/hi-what-is-mica-markets-in-crypto-assets-regulation-esma-2-1280x853.webp",
-        "publishedAt": "2026-12-15T10:57:55Z",
-        "content": "The European Unions securities watchdog has urged cryptocurrency users to verify their providers regulatory status and consider withdrawing assets from unauthorized platforms, more than five months a… [+2294 chars]"
       }
     ]
   }
