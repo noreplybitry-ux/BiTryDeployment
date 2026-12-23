@@ -1,10 +1,75 @@
 {
   "version": 3,
-  "timestamp": "2026-12-23T17:07:41.970Z",
+  "timestamp": "2026-12-23T22:43:52.865Z",
   "data": {
     "status": "ok",
-    "totalResults": 30,
+    "totalResults": 31,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Nate Kostar",
+        "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+        "description": "Laser Digital’s Dubai employees reportedly turn to padel during business hours as Nomura restricts trading and weighs a potential sale of its crypto unit.",
+        "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFBMWZVCCDM2Q76MAPH7M5C/hi-blockchain-in-sport-is-seeing-use-cases-now-not-just-talk-about-the-tech.png",
+        "publishedAt": "2026-12-22T19:45:13Z",
+        "content": "Employees at Japanese financial services giant Nomura Holdings cryptocurrency subsidiary Laser Digital in Dubai are reportedly playing padel during working hours as most of the units trading activity… [+1461 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Jose Antonio Lanz",
+        "title": "Five of the Best-Performing Crypto Stocks of 2026",
+        "description": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.",
+        "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/02/stocks-gID_7.jpg",
+        "publishedAt": "2026-12-22T19:01:02Z",
+        "content": "In brief\r\n<ul><li>Hyperliquid Strategies more than doubled as its bet on HYPE paid off.</li><li>Riot Platforms and Hut 8 benefited from multibillion-dollar agreements to develop AI infrastructure.</l… [+6157 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Dani P",
+        "title": "Bitcoin Price Could Drop Below $40,000. Sunday May Decide It",
+        "description": "Bitcoin gave back nearly half its rally in two days. Sunday’s close will show whether the $45,000 warning holds, with last week’s low at $42,450 the next test.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-weekly-close-45000/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-weekly-close-a9e38ea1a8c4.jpg",
+        "publishedAt": "2026-12-22T18:34:04Z",
+        "content": "<ul><li>Bitcoin ended Monday $4.01 below $45,000 on Coinbase.</li><li>The last weekly close was $46,402.85.</li><li>Bitcoin gave back 49% of its Wednesday to Saturday rally by Mondays close.</li><li>… [+5736 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Jona Jaupi",
+        "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+        "description": "Bitcoin trades near $45,000 as chip stocks tumble, December ETF withdrawals approach $2 billion and investors await fresh inflation data.",
+        "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2-1280x853.webp",
+        "publishedAt": "2026-12-22T17:15:35Z",
+        "content": "Bitcoin held near $45,000 on Tuesday as semiconductor stocks fell, outflows from spot Bitcoin exchange-traded funds (ETFs) continued and investors awaited fresh US inflation data.\r\nBitcoin (BTC) was … [+3455 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Jona Jaupi",
+        "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+        "description": "Bitcoin trades near $45,000 as chip stocks tumble, December ETF withdrawals approach $2 billion and investors await fresh inflation data.",
+        "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2-1280x853.webp",
+        "publishedAt": "2026-12-22T17:15:35Z",
+        "content": "Bitcoin held near $45,000 on Tuesday as semiconductor stocks fell, outflows from spot Bitcoin exchange-traded funds (ETFs) continued and investors awaited fresh US inflation data.\r\nBitcoin (BTC) was … [+3455 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -342,58 +407,6 @@
         "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png",
         "publishedAt": "2026-12-16T16:18:09Z",
         "content": "In brief\r\n<ul><li>Bitcoin briefly dipped below $43,000 on Wednesday, losing more than 4% on the day as selling pressure intensified.</li><li>Spot Bitcoin ETFs recorded nearly $778 million in net outf… [+4524 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Tomás Rivas",
-        "title": "Bitcoin Price Drops Below $45K: Binance Sees 14,600 BTC in Loss Linked Inflows",
-        "description": "Bitcoin fell below $45,000 before edging back around that level. Binance’s loss-linked inflow pressure has rebounded to 14,600 BTC, still roughly half its December 5 level.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-binance-loss-inflows/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-price-binance-inflows-cover-ac33e5808bad.jpg",
-        "publishedAt": "2026-12-16T05:12:27Z",
-        "content": "<ul><li>The Bitcoin price fell below $45,000, with a December 16 on chain reading near $44,300.</li><li>Binance loss-linked inflow pressure reached approximately 14,600 BTC over 24 hours.</li><li>The… [+6993 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Nate Kostar",
-        "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-        "description": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.",
-        "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9XBHTBG27V5J82PSB79CA0S/hi-ethereums-fusaka-upgrade-set-for-november-what-you-need-to-know-1280x853.webp",
-        "publishedAt": "2026-12-15T19:10:43Z",
-        "content": "Ethereum developers are scheduled to test the networks Glamsterdam upgrade on Tuesday, which could significantly reduce the time investors wait to withdraw their staked tokens, as approximately $2 bi… [+4578 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Jose Antonio Lanz",
-        "title": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
-        "description": "Bitcoin is approaching a historically important support zone, but stubborn inflation and a strong bearish trend could complicate any recovery.",
-        "url": "https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/10/bitcoin-dollar-decrypt-style-gID_7.jpg",
-        "publishedAt": "2026-12-15T17:15:36Z",
-        "content": "In brief\r\n<ul><li>Bitcoin fell below $45,000 on Tuesday, with the Crypto Fear and Greed Index dropping to 5 out of 100.</li><li>U.S. stocks attempted a recovery following Monday's sell-off, while who… [+4197 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Yohan Yun",
-        "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
-        "description": "Bybit CEO Ben Zhou says upcoming AI listings could prolong crypto’s slump, but AI agents could also create new demand for cryptocurrency payments.",
-        "url": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9SZ3E7WTPKQXD7DT6A8DATR/ben-zhou-bybit-1280x853.webp",
-        "publishedAt": "2026-12-15T13:30:00Z",
-        "content": "Upcoming artificial intelligence company listings could keep investors focused on AI stocks and away from cryptocurrencies, according to Bybit CEO Ben Zhou.\r\nZhou, who co-founded Bybit in 2018, has o… [+5092 chars]"
       }
     ]
   }
