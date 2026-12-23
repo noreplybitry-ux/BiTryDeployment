@@ -1,9 +1,9 @@
 {
   "version": 3,
-  "timestamp": "2026-12-23T02:01:33.258Z",
+  "timestamp": "2026-12-23T09:44:00.637Z",
   "data": {
     "status": "ok",
-    "totalResults": 31,
+    "totalResults": 30,
     "articles": [
       {
         "source": {
@@ -394,19 +394,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3M2KBZRZGPMFNM6GR5WJ7YC/hi-what-is-mica-markets-in-crypto-assets-regulation-esma-2-1280x853.webp",
         "publishedAt": "2026-12-15T10:57:55Z",
         "content": "The European Unions securities watchdog has urged cryptocurrency users to verify their providers regulatory status and consider withdrawing assets from unauthorized platforms, more than five months a… [+2294 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Yohan Yun",
-        "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
-        "description": "CertiK recorded $9.6 billion in crypto security losses in 2026, exceeding the previous three years combined, as wallet compromises surged.",
-        "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2-1280x853.webp",
-        "publishedAt": "2026-12-15T09:48:27Z",
-        "content": "Cryptocurrency thefts and security exploits cost the blockchain industry a record $9.6 billion in 2026, up 149% from 2025, according to blockchain security company CertiK.\r\nThe $6.4 billion hack of c… [+1059 chars]"
       }
     ]
   }
