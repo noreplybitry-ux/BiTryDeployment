@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-24T18:31:51.758Z",
+  "timestamp": "2026-12-24T23:23:19.499Z",
   "data": {
     "status": "ok",
     "totalResults": 32,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Elena Marquez",
+        "title": "EU Crypto Sanctions Will Hit Exchanges Brussels Never Named",
+        "description": "EU crypto sanctions will cover unnamed exchanges in Kyrgyzstan from January 7. Find out who qualifies for an exception and which firms already face a ban.",
+        "url": "https://www.newsbtc.com/crypto-news/eu-crypto-sanctions-kyrgyzstan/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/eu-crypto-sanctions-6df7dd55881f.jpg",
+        "publishedAt": "2026-12-23T21:09:50Z",
+        "content": "<ul><li>EU crypto sanctions will cover unnamed exchanges in Kyrgyzstan from January 7, 2027.</li><li>TokenSpot, Tsunami Payments and Bit Uni Broker already face restrictions.</li><li>Some customers c… [+6422 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -407,19 +420,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-halving-mining-crisis-featured-f0e57b43dfeb.jpg",
         "publishedAt": "2026-12-17T11:39:50Z",
         "content": "<ul><li>The next Bitcoin halving, expected in April 2028, will reduce the block subsidy from 3.125 to 1.5625 BTC.</li><li>A mining cost scenario estimates that producing one BTC could cost about $124… [+7624 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Felix Ng",
-        "title": "Robinhood joins crypto firms seeking US national bank charters",
-        "description": "Robinhood has applied for a US national trust bank charter, joining a wave of crypto firms seeking a deeper foothold in the US banking system.",
-        "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3-1280x854.webp",
-        "publishedAt": "2026-12-16T23:54:23Z",
-        "content": "Trading platform Robinhood has applied for a US national trust bank charter, joining a growing number of crypto firms seeking to operate under a federal banking regulator.\r\nIn an application received… [+791 chars]"
       }
     ]
   }
