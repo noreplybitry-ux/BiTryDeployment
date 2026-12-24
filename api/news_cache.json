@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-24T03:04:27.972Z",
+  "timestamp": "2026-12-24T11:16:26.469Z",
   "data": {
     "status": "ok",
     "totalResults": 32,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Helen Partz",
+        "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+        "description": "China’s proposed definition of crypto mining includes equipment manufacturing, repairs and mining pool operations, with public feedback open until Jan. 21.",
+        "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAGZK0BCC3GCVVZ2WZE50ZB1/hi-china-mining-ban-1-1280x853.webp",
+        "publishedAt": "2026-12-23T09:00:17Z",
+        "content": "China has proposed broadening the scope of its cryptocurrency mining ban to explicitly cover the production of mining equipment.\r\nThe proposed definition also covers the import, transfer, sale, use, … [+1119 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -65,7 +78,7 @@
         "author": "Cointelegraph by Jona Jaupi",
         "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
         "description": "Bitcoin trades near $45,000 as chip stocks tumble, December ETF withdrawals approach $2 billion and investors await fresh inflation data.",
-        "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+        "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2-1280x853.webp",
         "publishedAt": "2026-12-22T17:15:35Z",
         "content": "Bitcoin held near $45,000 on Tuesday as semiconductor stocks fell, outflows from spot Bitcoin exchange-traded funds (ETFs) continued and investors awaited fresh US inflation data.\r\nBitcoin (BTC) was … [+3455 chars]"
@@ -78,7 +91,7 @@
         "author": "Cointelegraph by Jona Jaupi",
         "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
         "description": "Bitcoin trades near $45,000 as chip stocks tumble, December ETF withdrawals approach $2 billion and investors await fresh inflation data.",
-        "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+        "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2-1280x853.webp",
         "publishedAt": "2026-12-22T17:15:35Z",
         "content": "Bitcoin held near $45,000 on Tuesday as semiconductor stocks fell, outflows from spot Bitcoin exchange-traded funds (ETFs) continued and investors awaited fresh US inflation data.\r\nBitcoin (BTC) was … [+3455 chars]"
@@ -407,19 +420,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZZ83GMFKPSY7DRB1WFJDQW/hi-gemini-review-2025-secure-regulated-and-feature-rich.png",
         "publishedAt": "2026-12-16T18:54:11Z",
         "content": "Crypto exchange Gemini is seeking to raise up to $50 million through an interest-bearing debt offering amid a prolonged crypto market downturn, disclosing that it could sell Bitcoin and other digital… [+2010 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Jose Antonio Lanz",
-        "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-        "description": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
-        "url": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/crypto-trading-decrypt-style-01-gID_7.png",
-        "publishedAt": "2026-12-16T16:18:09Z",
-        "content": "In brief\r\n<ul><li>Bitcoin briefly dipped below $43,000 on Wednesday, losing more than 4% on the day as selling pressure intensified.</li><li>Spot Bitcoin ETFs recorded nearly $778 million in net outf… [+4524 chars]"
       }
     ]
   }
