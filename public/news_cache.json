@@ -1,10 +1,36 @@
 {
   "version": 3,
-  "timestamp": "2026-12-24T11:16:26.469Z",
+  "timestamp": "2026-12-24T18:31:51.758Z",
   "data": {
     "status": "ok",
     "totalResults": 32,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Nate Kostar",
+        "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+        "description": "Ukraine’s new crypto law takes effect in July 2027, introducing a 23% tax on individual crypto gains and regulatory rules modeled on the EU’s MiCA framework.",
+        "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHXMHPPJE8GRHGXE5GPC3MS/hi-why-the-ukraine-is-one-of-the-most-crypto-friendly-countries-in-the-world.png",
+        "publishedAt": "2026-12-23T18:08:28Z",
+        "content": "Ukrainian President Volodymyr Zelenskyy has signed a law establishing a regulatory framework for the countrys cryptocurrency market and introducing new rules for taxing digital asset transactions.\r\nU… [+1844 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Dani P",
+        "title": "Ethereum Price Hits a Wall Just $10 Short of $1,600. What’s Holding ETH Back?",
+        "description": "Three Ethereum rallies in four days ended inside the same six-dollar range. Saturday’s high was 1,589.97 USDT. Sunday’s was 1,584.89. After a retreat on Monday, Tuesday’s rally stopped at 1,584.57.",
+        "url": "https://www.newsbtc.com/news/ethereum/ethereum-price-1585-resistance/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/eth-cover-663687396bc5.jpg",
+        "publishedAt": "2026-12-23T13:56:00Z",
+        "content": "<ul><li>ETH peaked between 1,584 and 1,590 USDT on three days.</li><li>Tuesdays spot volume ran 28% above its prior weekly average.</li><li>The 20-day average stood at 1,461 USDT.</li><li>Binance ope… [+6288 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -78,7 +104,7 @@
         "author": "Cointelegraph by Jona Jaupi",
         "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
         "description": "Bitcoin trades near $45,000 as chip stocks tumble, December ETF withdrawals approach $2 billion and investors await fresh inflation data.",
-        "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+        "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2-1280x853.webp",
         "publishedAt": "2026-12-22T17:15:35Z",
         "content": "Bitcoin held near $45,000 on Tuesday as semiconductor stocks fell, outflows from spot Bitcoin exchange-traded funds (ETFs) continued and investors awaited fresh US inflation data.\r\nBitcoin (BTC) was … [+3455 chars]"
@@ -91,7 +117,7 @@
         "author": "Cointelegraph by Jona Jaupi",
         "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
         "description": "Bitcoin trades near $45,000 as chip stocks tumble, December ETF withdrawals approach $2 billion and investors await fresh inflation data.",
-        "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+        "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2-1280x853.webp",
         "publishedAt": "2026-12-22T17:15:35Z",
         "content": "Bitcoin held near $45,000 on Tuesday as semiconductor stocks fell, outflows from spot Bitcoin exchange-traded funds (ETFs) continued and investors awaited fresh US inflation data.\r\nBitcoin (BTC) was … [+3455 chars]"
@@ -394,32 +420,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3-1280x854.webp",
         "publishedAt": "2026-12-16T23:54:23Z",
         "content": "Trading platform Robinhood has applied for a US national trust bank charter, joining a growing number of crypto firms seeking to operate under a federal banking regulator.\r\nIn an application received… [+791 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Jona Jaupi",
-        "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-        "description": "Charles Schwab strategist Jim Ferraioli says advances in AI chips and growing competition could draw some Bitcoin miners back toward mining in 2028.",
-        "url": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9A7GA5KVVYGX94B35R87SB6/hi-top-5-biggest-bitcoin-mining-farms-1280x853.webp",
-        "publishedAt": "2026-12-16T21:44:46Z",
-        "content": "Bitcoin miners that have turned to artificial intelligence (AI) for new sources of revenue could shift some of their focus back to mining in 2028, as competition and technological advances reshape th… [+3720 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Nate Kostar",
-        "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-        "description": "Gemini’s amended SEC filing reveals it could sell Bitcoin and other crypto assets to meet redemptions under its proposed $50 million yield note offering.",
-        "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZZ83GMFKPSY7DRB1WFJDQW/hi-gemini-review-2025-secure-regulated-and-feature-rich.png",
-        "publishedAt": "2026-12-16T18:54:11Z",
-        "content": "Crypto exchange Gemini is seeking to raise up to $50 million through an interest-bearing debt offering amid a prolonged crypto market downturn, disclosing that it could sell Bitcoin and other digital… [+2010 chars]"
       }
     ]
   }
