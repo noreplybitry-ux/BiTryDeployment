@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-25T05:24:56.467Z",
+  "timestamp": "2026-12-25T13:24:43.754Z",
   "data": {
     "status": "ok",
     "totalResults": 32,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Helen Partz",
+        "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+        "description": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
+        "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4AKW3XPT7HT038RPJCR9B5F/digital-bank-russia-1280x853.webp",
+        "publishedAt": "2026-12-24T12:24:16Z",
+        "content": "Russias largest bank, Sberbank, has introduced cryptocurrency trading directly in its banking app.\r\nSberbank customers can now trade Bitcoin (BTC) and Ether (ETH) with Russian rubles through the Andr… [+2460 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -117,7 +130,7 @@
         "author": "Cointelegraph by Jona Jaupi",
         "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
         "description": "Bitcoin trades near $45,000 as chip stocks tumble, December ETF withdrawals approach $2 billion and investors await fresh inflation data.",
-        "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+        "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2-1280x853.webp",
         "publishedAt": "2026-12-22T17:15:35Z",
         "content": "Bitcoin held near $45,000 on Tuesday as semiconductor stocks fell, outflows from spot Bitcoin exchange-traded funds (ETFs) continued and investors awaited fresh US inflation data.\r\nBitcoin (BTC) was … [+3455 chars]"
@@ -130,7 +143,7 @@
         "author": "Cointelegraph by Jona Jaupi",
         "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
         "description": "Bitcoin trades near $45,000 as chip stocks tumble, December ETF withdrawals approach $2 billion and investors await fresh inflation data.",
-        "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+        "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2-1280x853.webp",
         "publishedAt": "2026-12-22T17:15:35Z",
         "content": "Bitcoin held near $45,000 on Tuesday as semiconductor stocks fell, outflows from spot Bitcoin exchange-traded funds (ETFs) continued and investors awaited fresh US inflation data.\r\nBitcoin (BTC) was … [+3455 chars]"
@@ -407,19 +420,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TB9GHZX23SVF3P7YQYGY1N/11111-1280x853.webp",
         "publishedAt": "2026-12-17T13:13:17Z",
         "content": "US-listed spot Bitcoin and Ether exchange-traded funds are approaching the end of 2026 with more than $9.3 billion in net outflows, but industry experts point to signs of resilience.\r\nUS Bitcoin (BTC… [+4198 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin Halving Could Push Mining Costs to $124,000: Is $186,000 BTC Next?",
-        "description": "A new estimate suggests Bitcoin mining costs could double after the 2028 halving. But the $186,000 price scenario depends on more than the block subsidy alone.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-halving-mining-cost-186000/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-halving-mining-crisis-featured-f0e57b43dfeb.jpg",
-        "publishedAt": "2026-12-17T11:39:50Z",
-        "content": "<ul><li>The next Bitcoin halving, expected in April 2028, will reduce the block subsidy from 3.125 to 1.5625 BTC.</li><li>A mining cost scenario estimates that producing one BTC could cost about $124… [+7624 chars]"
       }
     ]
   }
