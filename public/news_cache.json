@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-26T12:43:30.919Z",
+  "timestamp": "2026-12-26T17:57:47.094Z",
   "data": {
     "status": "ok",
-    "totalResults": 31,
+    "totalResults": 32,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Helen Partz",
+        "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+        "description": "Coinbase said it fixed a deposit processing bug that led to the theft of corporate funds, as while an onchain analyst flagged $80 million in withdrawals from the exchange.",
+        "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294-1280x853.webp",
+        "publishedAt": "2026-12-25T13:31:41Z",
+        "content": "Coinbase confirmed on Christmas Day that attackers exploited a deposit processing bug to steal corporate funds, but said the incident did not affect customer assets or the exchanges operations.\r\nThe … [+1162 chars]"
+      },
       {
         "source": {
           "id": null,
