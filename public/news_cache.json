@@ -1,10 +1,36 @@
 {
   "version": 3,
-  "timestamp": "2026-12-26T05:20:58.474Z",
+  "timestamp": "2026-12-26T12:43:30.919Z",
   "data": {
     "status": "ok",
-    "totalResults": 32,
+    "totalResults": 31,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by William Suberg",
+        "title": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
+        "description": "Bitcoin gave traders a Christmas Day gift, hitting $50,000 for the first time in two weeks despite concerns about a potential death cross in January.",
+        "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAP893M880AZ419NCAGB8D6T/article-covers-124380-bitcoin-hits-50k-first-time-since-dec-2021-960x640-960x640.webp",
+        "publishedAt": "2026-12-25T09:42:25Z",
+        "content": "Bitcoin (BTC) returned to $50,000 on Christmas Day as buyers extended gains in thin holiday trading.\r\nBTC/USD reached $50,200 on Bitstamp, its highest level since Dec. 10, TradingView data showed.\r\nB… [+2207 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitcoin Price Breaks $50,000. Why $48,440 Is the Bigger Test",
+        "description": "Bitcoin gained $4,150 in four days. A moving line on the chart explains why buyers have less room for a pullback than it seems.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-50000-min-band/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-price-waterline-28319eb4cba3.jpg",
+        "publishedAt": "2026-12-25T09:24:36Z",
+        "content": "<ul><li>Bitcoin traded at $50,184.51 on Coinbase and ended the hour at $49,805.55.</li><li>BTC moved above the $48,440 Min Band for the first time since December 3.</li><li>Bitcoin gained $4,150 whil… [+6446 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -169,7 +195,7 @@
         "author": "Cointelegraph by Jona Jaupi",
         "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
         "description": "Bitcoin trades near $45,000 as chip stocks tumble, December ETF withdrawals approach $2 billion and investors await fresh inflation data.",
-        "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+        "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2-1280x853.webp",
         "publishedAt": "2026-12-22T17:15:35Z",
         "content": "Bitcoin held near $45,000 on Tuesday as semiconductor stocks fell, outflows from spot Bitcoin exchange-traded funds (ETFs) continued and investors awaited fresh US inflation data.\r\nBitcoin (BTC) was … [+3455 chars]"
@@ -182,7 +208,7 @@
         "author": "Cointelegraph by Jona Jaupi",
         "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
         "description": "Bitcoin trades near $45,000 as chip stocks tumble, December ETF withdrawals approach $2 billion and investors await fresh inflation data.",
-        "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+        "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2-1280x853.webp",
         "publishedAt": "2026-12-22T17:15:35Z",
         "content": "Bitcoin held near $45,000 on Tuesday as semiconductor stocks fell, outflows from spot Bitcoin exchange-traded funds (ETFs) continued and investors awaited fresh US inflation data.\r\nBitcoin (BTC) was … [+3455 chars]"
@@ -381,45 +407,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-hashrate-mining-pressure-featured-a136b3fc7a5c.jpg",
         "publishedAt": "2026-12-18T08:25:23Z",
         "content": "<ul><li>Bitcoin’s estimated hashrate remained near 1,000 EH/s on December 17; a later seven day estimate was around 954 EH/s.</li><li>Bitcoin mining difficulty fell 7.18% on December 12 to 134.68 tri… [+7516 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Andrew Fenton",
-        "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Hodler’s Digest",
-        "description": "North Korean hackers accounted for 86% of the crypto stolen in 2026. Bybit CEO says OpenAI, DeepSeek and Moonshot AI stock market listings could drain funds from crypto in 2027.",
-        "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia-1280x720.webp",
-        "publishedAt": "2026-12-17T22:02:28Z",
-        "content": "Crypto theft doubles to $10B as North Korean hackers get really, really good at it\r\nCrypto theft more than doubled to a record $10 billion in 2026, driven largely by North Korean hackers, as advances… [+5417 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Nate Kostar",
-        "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-        "description": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
-        "url": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2WXMWKQ8JSDD9BZ4HZP3YB/hi-a-simple-breakdown-bitcoins-post-quantum-migration.png",
-        "publishedAt": "2026-12-17T21:44:08Z",
-        "content": "Ethereum layer-2 network Base announced Thursday the formation of a post-quantum working group with 33 founding members to coordinate the rollout of quantum-resistant accounts across its ecosystem, w… [+1882 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Jose Antonio Lanz",
-        "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-        "description": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
-        "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2023/07/brazil-technology-shutterstock_1201705168-16x9-1-gID_7.jpg",
-        "publishedAt": "2026-12-17T20:05:41Z",
-        "content": "In brief\r\n<ul><li>Mercado Bitcoin's service status page, updated December 17, lists deposits and withdrawals as unrestricted for 188 of the 220 currencies it supports.</li><li>Trading is available fo… [+3862 chars]"
       }
     ]
   }
