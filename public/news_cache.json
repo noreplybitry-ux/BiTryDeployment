@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-27T15:58:03.703Z",
+  "timestamp": "2026-12-27T20:32:13.684Z",
   "data": {
     "status": "ok",
     "totalResults": 32,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Jona Jaupi",
+        "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+        "description": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+        "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress-1280x853.webp",
+        "publishedAt": "2026-12-26T18:00:00Z",
+        "content": "The US took several steps toward integrating cryptocurrencies into the traditional financial sphere in 2026, despite a difficult year for crypto investors and businesses as prices declined amid weake… [+6250 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -407,19 +420,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/citi-bitcoin-price-target-etf-outlook-featured-f3747ea75f78.jpg",
         "publishedAt": "2026-12-18T13:45:50Z",
         "content": "<ul><li>Citi’s 12 month Bitcoin price target is $72,597, with Ethereum projected at $2,453.</li><li>The bank’s 2027 outlook assumes zero net crypto ETF inflows.</li><li>US spot Bitcoin ETFs recorded … [+6644 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin Hashrate Near 1,000 EH/s Is Hiding a Mining Revenue Squeeze",
-        "description": "Bitcoin's computing power is still near 1,000 EH/s, but average hashprice has fallen 27% so far in December compared with November. Two miners' recent reports reveal why a strong network can coexist with selling pressure.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-hashrate-mining-revenue-pressure/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-hashrate-mining-pressure-featured-a136b3fc7a5c.jpg",
-        "publishedAt": "2026-12-18T08:25:23Z",
-        "content": "<ul><li>Bitcoin’s estimated hashrate remained near 1,000 EH/s on December 17; a later seven day estimate was around 954 EH/s.</li><li>Bitcoin mining difficulty fell 7.18% on December 12 to 134.68 tri… [+7516 chars]"
       }
     ]
   }
