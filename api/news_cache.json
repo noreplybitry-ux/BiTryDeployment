@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-28T07:53:39.646Z",
+  "timestamp": "2026-12-28T18:48:09.447Z",
   "data": {
     "status": "ok",
-    "totalResults": 33,
+    "totalResults": 32,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitcoin Made $482 on $10,000 in a Week. Ethereum Made Just $99",
+        "description": "Both coins finished the week higher. A buyer who chose ether still has ground to make up, even if ETH returns to its Christmas high.",
+        "url": "https://www.newsbtc.com/news/ethereum/ethereum-price-bitcoin-eth-supply/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/eth-bitcoin-gap-cover-10fafe4aae2d.jpg",
+        "publishedAt": "2026-12-27T14:57:38Z",
+        "content": "<ul><li>A $10,000 investment in ETH gained $99 in the week to December 26, before costs.</li><li>One ETH bought 0.03201 BTC, down from 0.03322 a week earlier.</li><li>The same amount in bitcoin gaine… [+4911 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -234,7 +247,7 @@
         "author": "Cointelegraph by Jona Jaupi",
         "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
         "description": "Bitcoin trades near $45,000 as chip stocks tumble, December ETF withdrawals approach $2 billion and investors await fresh inflation data.",
-        "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+        "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2-1280x853.webp",
         "publishedAt": "2026-12-22T17:15:35Z",
         "content": "Bitcoin held near $45,000 on Tuesday as semiconductor stocks fell, outflows from spot Bitcoin exchange-traded funds (ETFs) continued and investors awaited fresh US inflation data.\r\nBitcoin (BTC) was … [+3455 chars]"
@@ -247,7 +260,7 @@
         "author": "Cointelegraph by Jona Jaupi",
         "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
         "description": "Bitcoin trades near $45,000 as chip stocks tumble, December ETF withdrawals approach $2 billion and investors await fresh inflation data.",
-        "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+        "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2-1280x853.webp",
         "publishedAt": "2026-12-22T17:15:35Z",
         "content": "Bitcoin held near $45,000 on Tuesday as semiconductor stocks fell, outflows from spot Bitcoin exchange-traded funds (ETFs) continued and investors awaited fresh US inflation data.\r\nBitcoin (BTC) was … [+3455 chars]"
@@ -407,32 +420,6 @@
         "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg",
         "publishedAt": "2026-12-18T17:52:03Z",
         "content": "In brief\r\n<ul><li>Coinbase has notified customers affected by a security breach at identity verification provider AU10TIX.</li><li>The exchange says no customer funds, login credentials, Social Secur… [+3236 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Zoltan Vardai",
-        "title": "Bitget secures Dubai license for spot and margin crypto trading",
-        "description": "Bitget secured a Dubai crypto exchange license and plans to offer spot and margin trading with up to 5x leverage pending operational approval.",
-        "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4PBPWY38NRNSY4VR13P0KA/hi-follow-up-license-blockchain-bitget-1-1280x853.webp",
-        "publishedAt": "2026-12-18T14:35:31Z",
-        "content": "Cryptocurrency exchange Bitget has secured a license in Dubai to offer spot and margin trading services as it expands its presence in the United Arab Emirates.\r\nDubais Virtual Assets Regulatory Autho… [+1049 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Citi’s $72,600 Bitcoin Price Target Has One Catch: Zero Net ETF Inflows",
-        "description": "Citi sees Bitcoin reaching $72,600 within 12 months but expects zero net crypto ETF inflows in 2027. Fresh US fund data puts that forecast to the test.",
-        "url": "https://www.newsbtc.com/bitcoin-news/citi-bitcoin-price-target-2027-etf-outlook/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/citi-bitcoin-price-target-etf-outlook-featured-f3747ea75f78.jpg",
-        "publishedAt": "2026-12-18T13:45:50Z",
-        "content": "<ul><li>Citi’s 12 month Bitcoin price target is $72,597, with Ethereum projected at $2,453.</li><li>The bank’s 2027 outlook assumes zero net crypto ETF inflows.</li><li>US spot Bitcoin ETFs recorded … [+6644 chars]"
       }
     ]
   }
