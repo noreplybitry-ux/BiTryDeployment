@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-28T00:48:27.704Z",
+  "timestamp": "2026-12-28T07:53:39.646Z",
   "data": {
     "status": "ok",
-    "totalResults": 32,
+    "totalResults": 33,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Dani P",
+        "title": "Bitcoin Mining Difficulty Falls 5.94%. Who Can Afford to Switch Back On?",
+        "description": "Bitcoin mining difficulty fell 5.94% on Sunday, handing miners their second straight cut.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-mining-difficulty-power-cost/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/btc-mining-costs-cover-bd45d685df20.jpg",
+        "publishedAt": "2026-12-27T06:58:19Z",
+        "content": "<ul><li>Difficulty fell to 126.67 trillion at block 981,792.</li><li>Two cuts have erased 12.7% of the late November reading.</li><li>A fixed amount of computing power now earns about 6.3% more BTC b… [+5537 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -221,7 +234,7 @@
         "author": "Cointelegraph by Jona Jaupi",
         "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
         "description": "Bitcoin trades near $45,000 as chip stocks tumble, December ETF withdrawals approach $2 billion and investors await fresh inflation data.",
-        "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+        "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2-1280x853.webp",
         "publishedAt": "2026-12-22T17:15:35Z",
         "content": "Bitcoin held near $45,000 on Tuesday as semiconductor stocks fell, outflows from spot Bitcoin exchange-traded funds (ETFs) continued and investors awaited fresh US inflation data.\r\nBitcoin (BTC) was … [+3455 chars]"
@@ -234,7 +247,7 @@
         "author": "Cointelegraph by Jona Jaupi",
         "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
         "description": "Bitcoin trades near $45,000 as chip stocks tumble, December ETF withdrawals approach $2 billion and investors await fresh inflation data.",
-        "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+        "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2-1280x853.webp",
         "publishedAt": "2026-12-22T17:15:35Z",
         "content": "Bitcoin held near $45,000 on Tuesday as semiconductor stocks fell, outflows from spot Bitcoin exchange-traded funds (ETFs) continued and investors awaited fresh US inflation data.\r\nBitcoin (BTC) was … [+3455 chars]"
