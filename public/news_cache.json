@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-28T18:48:09.447Z",
+  "timestamp": "2026-12-29T02:15:46.419Z",
   "data": {
     "status": "ok",
     "totalResults": 32,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Felix Ng",
+        "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+        "description": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
+        "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAX2K7SXP3VWRKSEQSS3E19W/hodlers-digest-cover-2025-style-1280x720.webp",
+        "publishedAt": "2026-12-28T01:41:23Z",
+        "content": "Crypto hackers strike over Christmas\r\nCoinbase confirmed on Christmas Day that attackers had exploited a deposit processing bug to steal corporate funds. Luckily, customer funds were unaffected, acco… [+7082 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -407,19 +420,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7JEWHRV64CGR31PRV4XXWS7/hi-the-power-in-energy-and-how-new-technologies-can-shift-bitcoin-ai-1280x853.webp",
         "publishedAt": "2026-12-18T21:09:22Z",
         "content": "Texas regulators have approved new rules that could raise electricity costs for Bitcoin miners and data centers, despite objections from companies such as American Bitcoin, a mining company backed by… [+3624 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Jose Antonio Lanz",
-        "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-        "description": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.",
-        "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Coinbase_logo-nft-nyc-decrypt-style-scaled-gID_7.jpg",
-        "publishedAt": "2026-12-18T17:52:03Z",
-        "content": "In brief\r\n<ul><li>Coinbase has notified customers affected by a security breach at identity verification provider AU10TIX.</li><li>The exchange says no customer funds, login credentials, Social Secur… [+3236 chars]"
       }
     ]
   }
