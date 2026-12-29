@@ -1,10 +1,101 @@
 {
   "version": 3,
-  "timestamp": "2026-12-29T10:39:34.702Z",
+  "timestamp": "2026-12-29T18:39:46.225Z",
   "data": {
     "status": "ok",
-    "totalResults": 33,
+    "totalResults": 36,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by William Suberg",
+        "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+        "description": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.",
+        "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYP02YYJ879HB1XBBEJZSK5/article-covers-101739-bitcoin-price-pares-weekend-gains-as-another-cme-gap-lurks-below-20k-960x640.webp",
+        "publishedAt": "2026-12-28T16:43:29Z",
+        "content": "Bitcoin traded near $48,500 after Mondays Wall Street open as stocks fell following US military strikes on Cuba.\r\nBitcoin price steadies after dip below $48,000\r\nData from TradingView showed Bitcoin … [+2551 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Jose Antonio Lanz",
+        "title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
+        "description": "In 2026, quantum computers got more reliable and estimates for cracking modern cryptography fell sharply, pushing crypto to prepare.",
+        "url": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/04/quantum-decrypt-style-gID_7.jpg",
+        "publishedAt": "2026-12-28T15:01:03Z",
+        "content": "In brief\r\n<ul><li>Researchers at Google, Caltech, and other institutions significantly reduced estimates of the computational resources needed to break modern cryptography.</li><li>IBM, Google, and Q… [+13340 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Tomás Rivas",
+        "title": "Ethereum Price Came Within 27 Cents of Erasing a $104 Rally",
+        "description": "Only two of eight four-hour candles above $1,600 held through the close. The next test for ETH is whether buyers return near $1,572.",
+        "url": "https://www.newsbtc.com/news/ethereum/ethereum-price-1600/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/eth-cover-8242f4c0ae5f.jpg",
+        "publishedAt": "2026-12-28T14:13:15Z",
+        "content": "<ul><li>Ether came within $0.27 of its December 24 low.</li><li>Eight four-hour candles traded above $1,600 in four days.</li><li>Only two closed there, and neither held for a second candle.</li><li>… [+6558 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Bitcoin’s ‘Low Risk’ Signal Is Back. Last Time, BTC Hit $87K Then Crashed to $41K",
+        "description": "The last time Bitcoin flashed “low risk,” a $10,000 investment at $60,000 could have climbed to $14,566 and then fallen to $6,805. The signal is back below $50,000.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-low-risk-signal/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-selling-pressure-a9f05515281c.jpg",
+        "publishedAt": "2026-12-28T13:49:34Z",
+        "content": "<ul><li>Bitcoin fell from $87,395.67 to $40,832.87 in 75 days on Binance.</li><li>The Sharpe ratio has entered its low risk zone twice in 2026.</li><li>Sellers initiated about 50.3% of Binance BTC/US… [+6385 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Helen Partz",
+        "title": "Vietnam grants first crypto exchange license to SCEX",
+        "description": "Domestic investors could face penalties for trading through unlicensed platforms six months after Vietnam issued its first crypto exchange license.",
+        "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYAYQFSH80C5XR59W3SZC4Y/hi-why-vietnam-is-one-of-the-most-crypto-friendly-countries-in-the-world-1280x853.webp",
+        "publishedAt": "2026-12-28T13:48:41Z",
+        "content": "Vietnam has granted its first cryptocurrency exchange license, giving domestic investors six months before they could face penalties for trading through unlicensed platforms.\r\nThe Ministry of Finance… [+1153 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Zoltan Vardai",
+        "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
+        "description": "South Korea’s financial regulator plans to add AI and quantum security checks to crypto exchange listing criteria in the second half of 2027.",
+        "url": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY9ZCQBN5Y4T029XFD7B30A/south-korea-crypto-2-1280x853.webp",
+        "publishedAt": "2026-12-28T13:02:24Z",
+        "content": "South Korea plans to make security risks posed by quantum computing and artificial intelligence part of cryptocurrency exchanges listing criteria in the second half of 2027.\r\nSouth Koreas Financial S… [+2065 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Zoltan Vardai",
+        "title": "Nomura agrees to sell crypto subsidiary Laser Digital to Marex",
+        "description": "Nomura has agreed to sell its crypto subsidiary, Laser Digital, to UK-based broker Marex in a deal expected to close in the first half of 2027.",
+        "url": "https://cointelegraph.com/news/nomura-sell-crypto-subsidiary-laser-digital-2027",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAY3H29SXQV3PW4KZ1QZ4EGP/japan-stablecoin-sakura-spring-business-1280x853.webp",
+        "publishedAt": "2026-12-28T11:39:47Z",
+        "content": "Japanese financial services group Nomura Holdings has agreed to sell its Switzerland-based cryptocurrency subsidiary, Laser Digital, to UK broker Marex.\r\nNomura said in a Monday announcement that the… [+2151 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -381,58 +472,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SNB5B19MZXHBMWJSW6SVAN/hi-coinbase-seeks-ipo-1.png",
         "publishedAt": "2026-12-22T11:40:44Z",
         "content": "Bitmax, South Koreas largest publicly traded Bitcoin treasury holder, plans to sell all its Bitcoin amid a prolonged cryptocurrency market downturn.\r\nThe Kosdaq-listed software company plans to conve… [+1310 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Dani P",
-        "title": "Chainlink Price Fails to Hold $8 Twice. Is $9 Still in Reach?",
-        "description": "Chainlink traded above $8 twice over the weekend and closed below it both days. LINK’s lead over Bitcoin offers a clue to its chances of reaching $9.",
-        "url": "https://www.newsbtc.com/altcoin-news/chainlink-price-8-9-year-end/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/chainlink-price-f5fb46b38da7.jpg",
-        "publishedAt": "2026-12-21T20:17:07Z",
-        "content": "<ul><li>LINK traded above $8 on December 19 and 20 but closed below it both days.</li><li>Weekend volume on Binance rose about 21% from the prior weekend.</li><li>LINK gained nearly 13% from December… [+5723 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Zoltan Vardai",
-        "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
-        "description": "Hong Kong’s SFC warned virtual asset brokers to cease withdrawal services unless they can show proper safeguards to prevent unauthorized transfers.",
-        "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC72TXPR5FP43J8N3T016QN/hi-hong-kong-continues-taking-regulatory-action-hopes-to-become-international-blockchain-hub2-1280x853.webp",
-        "publishedAt": "2026-12-21T12:53:55Z",
-        "content": "Hong Kongs securities regulator told cryptocurrency brokers on Monday to cease digital asset withdrawal services unless they can show they have proper safeguards in place to prevent unauthorized tran… [+2241 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Coinjournal.net"
-        },
-        "author": "Hassan Maishera",
-        "title": "Bitcoin falls below $46k as selling pressure returns; bears target $40k",
-        "description": "Key takeaways Bitcoin (BTC) trades at $45,560 on Monday as selling pressure returns following a week of consolidation. BTC remains significantly below its 50-day and 200-day EMAs at $57,018 and $69,371, respectively. Failure to establish a sustainable recover…",
-        "url": "https://coinjournal.net/news/bitcoin-falls-below-46k-as-selling-pressure-returns-bears-target-40k/",
-        "urlToImage": "https://coinjournal.net/wp-content/uploads/2025/11/cardano-price-bearish-outlook.png",
-        "publishedAt": "2026-12-21T08:51:40Z",
-        "content": "Key takeaways\r\n<ul><li>Bitcoin (BTC) trades at $45,560 on Monday as selling pressure returns following a week of consolidation.</li><li>BTC remains significantly below its 50-day and 200-day EMAs at … [+4116 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Decrypt Staff",
-        "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-        "description": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.",
-        "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/02/dprk-north-korea-hacker-decrypt-style-gID_7.jpg",
-        "publishedAt": "2026-12-20T15:01:04Z",
-        "content": "In brief\r\n<ul><li>Chainalysis says North Korea's laundering has accelerated sharply, with stolen stablecoins now moved from a linked wallet in about 29 minutes, down from more than a day.</li><li>The… [+2806 chars]"
       }
     ]
   }
