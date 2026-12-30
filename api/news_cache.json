@@ -1,10 +1,88 @@
 {
   "version": 3,
-  "timestamp": "2026-12-30T07:45:25.079Z",
+  "timestamp": "2026-12-30T15:54:59.803Z",
   "data": {
     "status": "ok",
-    "totalResults": 38,
+    "totalResults": 37,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Kazakhstan’s Crypto Reserve Gets Bitcoin. The Power Bill Comes First",
+        "description": "Kazakhstan’s first strategic mining project is sending Bitcoin to the state. Its power bill helps decide how many coins the reserve gets each month.",
+        "url": "https://www.newsbtc.com/bitcoin-news/kazakhstan-crypto-reserve-bitcoin-mining/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/kazakhstan-bitcoin-reserve-dc142372fd40.jpg",
+        "publishedAt": "2026-12-29T15:27:47Z",
+        "content": "<ul><li>Kazakhstans first strategic mining project sends part of its Bitcoin to the national crypto reserve.</li><li>The 90 MW project began on September 12. Its capacity equals 30% of the programs p… [+5927 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Dani P",
+        "title": "Ethereum Could Pull Off a New Year’s Eve Breakout at Just $1,600",
+        "description": "Three November closes above $2,000 are about to drop out of the 50-day average, lowering the bar for ETH.",
+        "url": "https://www.newsbtc.com/news/ethereum/ethereum-price-50-day-average/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/eth-cover-dec29-4ebf42579daf.jpg",
+        "publishedAt": "2026-12-29T15:20:32Z",
+        "content": "<ul><li>ETH closed at $1,548.71 on the four-hour chart at noon UTC.</li><li>The 50-day average fell $67.71 between December 23 and 28.</li><li>Three November closes above $2,000 drop out of the avera… [+6026 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Zoltan Vardai",
+        "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+        "description": "Metaplanet and Nudge plan to launch a Bitcoin rewards card as part of Metaplanet’s Project Nova strategy to build a Bitcoin-based financial ecosystem.",
+        "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22VM784R14VGQAGK2E33BPY/hi-metaplanet-vs-strategy-key-differences-in-their-approach-to-bitcoin-holdings-2-1280x853.webp",
+        "publishedAt": "2026-12-29T13:46:45Z",
+        "content": "Metaplanet signed agreements to acquire an equity stake in Japanese fintech Nudge and revealed plans to launch a credit card that pays Bitcoin rewards on everyday purchases.\r\nThe Japanese Bitcoin tre… [+1069 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Helen Partz",
+        "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+        "description": "Putin signed legislation requiring Russian crypto exchanges and brokers to withhold income tax from 2028 and exempting qualifying USDT trades from VAT.",
+        "url": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0GWVB92B03YMAK699BZYW6/putin2-1-1280x853.webp",
+        "publishedAt": "2026-12-29T10:35:56Z",
+        "content": "Russian President Vladimir Putin has signed a law requiring cryptocurrency exchanges and brokers to withhold personal income tax on investors trading profits starting in 2028.\r\nThe requirement also a… [+2646 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Helen Partz",
+        "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+        "description": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
+        "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0AQE1Q3M3CHEP2VRQQW2RC/canada-skating-hokey-ice-winter-playing-bitcoin-1280x853.webp",
+        "publishedAt": "2026-12-29T08:29:09Z",
+        "content": "US spot Bitcoin exchange-traded funds attracted nearly $450 million over three consecutive trading sessions but remain on course for their first calendar year of net outflows.\r\nBitcoin (BTC) ETFs on … [+2640 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Andrei Belov",
+        "title": "Ethereum Price Is Back Within $50 of Where a $327 Crash Began",
+        "description": "Buyers defended almost the same price four days apart. ETH has yet to close above $1,600 since December 3.",
+        "url": "https://www.newsbtc.com/news/ethereum/ethereum-price-burn-1600/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/eth-outlook-66a3153f61d5.jpg",
+        "publishedAt": "2026-12-29T07:52:23Z",
+        "content": "<ul><li>The value of ETH burned rose from $19,011 to $64,473.</li><li>The seven-day total fell 11.3%.</li><li>Mondays low was 27 cents above the December 24 low.</li><li>ETH finished Monday at $1,574… [+6114 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -407,97 +485,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFBMWZVCCDM2Q76MAPH7M5C/hi-blockchain-in-sport-is-seeing-use-cases-now-not-just-talk-about-the-tech.png",
         "publishedAt": "2026-12-22T19:45:13Z",
         "content": "Employees at Japanese financial services giant Nomura Holdings cryptocurrency subsidiary Laser Digital in Dubai are reportedly playing padel during working hours as most of the units trading activity… [+1461 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Jose Antonio Lanz",
-        "title": "Five of the Best-Performing Crypto Stocks of 2026",
-        "description": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.",
-        "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/02/stocks-gID_7.jpg",
-        "publishedAt": "2026-12-22T19:01:02Z",
-        "content": "In brief\r\n<ul><li>Hyperliquid Strategies more than doubled as its bet on HYPE paid off.</li><li>Riot Platforms and Hut 8 benefited from multibillion-dollar agreements to develop AI infrastructure.</l… [+6157 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Dani P",
-        "title": "Bitcoin Price Could Drop Below $40,000. Sunday May Decide It",
-        "description": "Bitcoin gave back nearly half its rally in two days. Sunday’s close will show whether the $45,000 warning holds, with last week’s low at $42,450 the next test.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-weekly-close-45000/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-weekly-close-a9e38ea1a8c4.jpg",
-        "publishedAt": "2026-12-22T18:34:04Z",
-        "content": "<ul><li>Bitcoin ended Monday $4.01 below $45,000 on Coinbase.</li><li>The last weekly close was $46,402.85.</li><li>Bitcoin gave back 49% of its Wednesday to Saturday rally by Mondays close.</li><li>… [+5736 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Jona Jaupi",
-        "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-        "description": "Bitcoin trades near $45,000 as chip stocks tumble, December ETF withdrawals approach $2 billion and investors await fresh inflation data.",
-        "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2-1280x853.webp",
-        "publishedAt": "2026-12-22T17:15:35Z",
-        "content": "Bitcoin held near $45,000 on Tuesday as semiconductor stocks fell, outflows from spot Bitcoin exchange-traded funds (ETFs) continued and investors awaited fresh US inflation data.\r\nBitcoin (BTC) was … [+3455 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Jona Jaupi",
-        "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-        "description": "Bitcoin trades near $45,000 as chip stocks tumble, December ETF withdrawals approach $2 billion and investors await fresh inflation data.",
-        "url": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF9461BR7RFR54V2WEQ58VS/hi-true-or-false-about-bitcoin-and-crypto-are-totally-wrong-2-1280x853.webp",
-        "publishedAt": "2026-12-22T17:15:35Z",
-        "content": "Bitcoin held near $45,000 on Tuesday as semiconductor stocks fell, outflows from spot Bitcoin exchange-traded funds (ETFs) continued and investors awaited fresh US inflation data.\r\nBitcoin (BTC) was … [+3455 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Decrypt Agent",
-        "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
-        "description": "The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal.",
-        "url": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Judge-decrypt-style-2-gID_7.png",
-        "publishedAt": "2026-12-22T12:56:57Z",
-        "content": "In brief\r\n<ul><li>A Delaware judge ordered crypto investment firm Galaxy Digital to pay custodian BitGo $100 million, plus interest, for wrongfully terminating their $1.2 billion merger in 2022.</li>… [+3028 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin Demand Turns Green. Did Buyers Really Pick Up 600,000 BTC?",
-        "description": "The annual Bitcoin demand deficit shrank 60%. A look at who moved old coins helps explain why a green demand chart can appear even when buying is weak.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-demand-600000-btc/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-demand-60c1a80c1029.jpg",
-        "publishedAt": "2026-12-22T12:08:55Z",
-        "content": "<ul><li>30 day Bitcoin apparent demand reached roughly 600,000 BTC.</li><li>The annual deficit shrank from 1.5 million BTC to about 600,000 BTC.</li><li>About 86% of Bitcoin older than five years tha… [+6155 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Helen Partz",
-        "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
-        "description": "Bitmax shares jumped nearly 30% on Tuesday following announcements of a planned $26 million Bitcoin sale and a $34 million share placement.",
-        "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SNB5B19MZXHBMWJSW6SVAN/hi-coinbase-seeks-ipo-1.png",
-        "publishedAt": "2026-12-22T11:40:44Z",
-        "content": "Bitmax, South Koreas largest publicly traded Bitcoin treasury holder, plans to sell all its Bitcoin amid a prolonged cryptocurrency market downturn.\r\nThe Kosdaq-listed software company plans to conve… [+1310 chars]"
       }
     ]
   }
