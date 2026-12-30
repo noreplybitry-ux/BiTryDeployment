@@ -1,10 +1,36 @@
 {
   "version": 3,
-  "timestamp": "2026-12-30T15:54:59.803Z",
+  "timestamp": "2026-12-30T21:56:05.500Z",
   "data": {
     "status": "ok",
     "totalResults": 37,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Nate Kostar",
+        "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+        "description": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
+        "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1918QN9JCZBJSME8TZ13T1/hi-ransomware-money-being-cashed-out-through-centralized-exchanges-how-to-stop-this-2.png",
+        "publishedAt": "2026-12-29T17:41:49Z",
+        "content": "Brazilian cryptocurrency exchange Brasil Bitcoin has suspended access to its platform following a security incident involving its crypto wallets, with an estimated $6.7 million in digital assets tran… [+2693 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by William Suberg",
+        "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+        "description": "Bitcoin price analysis anticipates a drop to $45,000 as an economist sees multiple reasons for a snap spike across global long-end bond yields.",
+        "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB17CER5E9MQT8AA7WP5M3B6/hi-what-are-bonds-and-how-do-they-work-for-crypto-red-960x640.webp",
+        "publishedAt": "2026-12-29T16:52:31Z",
+        "content": "Bitcoin traded near $48,000 at Tuesdays Wall Street open as selling pressure kept the cryptocurrency below the $50,000 mark.\r\nBitcoin drifts lower as global bond yields jump\r\nData from TradingView sh… [+2409 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -459,32 +485,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAGZK0BCC3GCVVZ2WZE50ZB1/hi-china-mining-ban-1-1280x853.webp",
         "publishedAt": "2026-12-23T09:00:17Z",
         "content": "China has proposed broadening the scope of its cryptocurrency mining ban to explicitly cover the production of mining equipment.\r\nThe proposed definition also covers the import, transfer, sale, use, … [+1119 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Felix Ng",
-        "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
-        "description": "Turkish crypto exchange Paribu has suspended deposits and withdrawals after a “small-scale” security incident affected its hot wallets, according to its CEO.",
-        "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFZH49G6TVM8CHHMGH454MT/crypto-turkey-statue-1280x853.webp",
-        "publishedAt": "2026-12-22T23:02:28Z",
-        "content": "Turkish crypto exchange Paribu temporarily suspended deposits and withdrawals on Tuesday after detecting a security incident affecting its hot wallets.\r\nParibus status page confirms the suspension, s… [+1003 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Nate Kostar",
-        "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-        "description": "Laser Digital’s Dubai employees reportedly turn to padel during business hours as Nomura restricts trading and weighs a potential sale of its crypto unit.",
-        "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFBMWZVCCDM2Q76MAPH7M5C/hi-blockchain-in-sport-is-seeing-use-cases-now-not-just-talk-about-the-tech.png",
-        "publishedAt": "2026-12-22T19:45:13Z",
-        "content": "Employees at Japanese financial services giant Nomura Holdings cryptocurrency subsidiary Laser Digital in Dubai are reportedly playing padel during working hours as most of the units trading activity… [+1461 chars]"
       }
     ]
   }
