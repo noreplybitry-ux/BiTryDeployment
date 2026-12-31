@@ -1,10 +1,36 @@
 {
   "version": 3,
-  "timestamp": "2026-12-31T02:21:46.338Z",
+  "timestamp": "2026-12-31T10:27:18.168Z",
   "data": {
     "status": "ok",
-    "totalResults": 37,
+    "totalResults": 36,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Dani P",
+        "title": "Fake Solana Deposits Cost Coinbase $87.5M, More Than Its Q3 Operating Profit",
+        "description": "Coinbase says it lost $87.5 million of its own money on Christmas Day. That’s about 1% of its September cash balance and 142% of its third-quarter operating profit.",
+        "url": "https://www.newsbtc.com/news/fake-solana-deposits-coinbase-loss/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/coinbase-solana-deposit-bug-8f46db4df4bc.jpg",
+        "publishedAt": "2026-12-30T07:16:01Z",
+        "content": "<ul><li>Coinbase estimates it lost $87.5 million of its own money on Christmas Day.</li><li>Customers faced Solana transfer delays. Coinbase says their funds stayed fully backed.</li><li>The loss was… [+5706 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Felix Ng",
+        "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+        "description": "Coinbase has confirmed an estimated $87.5 million loss from its Christmas Day exploit, revealing it also thwarted millions of dollars in fraudulent deposits.",
+        "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2MT4V83BPCA5X7B3XFWNYE8/hi-crypto-derivatives-are-now-available-how-much-interest-is-there-for-us-coinbase-1280x853.webp",
+        "publishedAt": "2026-12-30T03:58:16Z",
+        "content": "Crypto exchange Coinbase has confirmed it lost an estimated $87.5 million in its Christmas Day exploit, in line with earlier estimates from blockchain investigators.\r\nIn a post-mortem on Tuesday, Coi… [+1313 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -446,45 +472,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4AKW3XPT7HT038RPJCR9B5F/digital-bank-russia-1280x853.webp",
         "publishedAt": "2026-12-24T12:24:16Z",
         "content": "Russias largest bank, Sberbank, has introduced cryptocurrency trading directly in its banking app.\r\nSberbank customers can now trade Bitcoin (BTC) and Ether (ETH) with Russian rubles through the Andr… [+2460 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Elena Marquez",
-        "title": "EU Crypto Sanctions Will Hit Exchanges Brussels Never Named",
-        "description": "EU crypto sanctions will cover unnamed exchanges in Kyrgyzstan from January 7. Find out who qualifies for an exception and which firms already face a ban.",
-        "url": "https://www.newsbtc.com/crypto-news/eu-crypto-sanctions-kyrgyzstan/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/eu-crypto-sanctions-6df7dd55881f.jpg",
-        "publishedAt": "2026-12-23T21:09:50Z",
-        "content": "<ul><li>EU crypto sanctions will cover unnamed exchanges in Kyrgyzstan from January 7, 2027.</li><li>TokenSpot, Tsunami Payments and Bit Uni Broker already face restrictions.</li><li>Some customers c… [+6422 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Nate Kostar",
-        "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-        "description": "Ukraine’s new crypto law takes effect in July 2027, introducing a 23% tax on individual crypto gains and regulatory rules modeled on the EU’s MiCA framework.",
-        "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHXMHPPJE8GRHGXE5GPC3MS/hi-why-the-ukraine-is-one-of-the-most-crypto-friendly-countries-in-the-world.png",
-        "publishedAt": "2026-12-23T18:08:28Z",
-        "content": "Ukrainian President Volodymyr Zelenskyy has signed a law establishing a regulatory framework for the countrys cryptocurrency market and introducing new rules for taxing digital asset transactions.\r\nU… [+1844 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Dani P",
-        "title": "Ethereum Price Hits a Wall Just $10 Short of $1,600. What’s Holding ETH Back?",
-        "description": "Three Ethereum rallies in four days ended inside the same six-dollar range. Saturday’s high was 1,589.97 USDT. Sunday’s was 1,584.89. After a retreat on Monday, Tuesday’s rally stopped at 1,584.57.",
-        "url": "https://www.newsbtc.com/news/ethereum/ethereum-price-1585-resistance/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/eth-cover-663687396bc5.jpg",
-        "publishedAt": "2026-12-23T13:56:00Z",
-        "content": "<ul><li>ETH peaked between 1,584 and 1,590 USDT on three days.</li><li>Tuesdays spot volume ran 28% above its prior weekly average.</li><li>The 20-day average stood at 1,461 USDT.</li><li>Binance ope… [+6288 chars]"
       }
     ]
   }
