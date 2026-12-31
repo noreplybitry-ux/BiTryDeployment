@@ -1,10 +1,75 @@
 {
   "version": 3,
-  "timestamp": "2026-12-31T10:27:18.168Z",
+  "timestamp": "2026-12-31T18:32:29.174Z",
   "data": {
     "status": "ok",
-    "totalResults": 36,
+    "totalResults": 37,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Decrypt Staff",
+        "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+        "description": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.",
+        "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/dogecoin-decrypt-style-02-gID_7.png",
+        "publishedAt": "2026-12-30T17:01:02Z",
+        "content": "In brief\r\n<ul><li>21Shares is closing three U.S. crypto ETFsDogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL)calling it a \"routine review\" of its product suite.</li><li>The funds tra… [+2384 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Jose Antonio Lanz",
+        "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+        "description": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says.",
+        "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Coinbase-phone-decrypt-style-01-gID_7.png",
+        "publishedAt": "2026-12-30T16:36:58Z",
+        "content": "In brief\r\n<ul><li>Coinbase estimates it lost $87.5 million in corporate funds, closely matching blockchain analytics firm BitOKs earlier estimate.</li><li>The attacker attempted 298 fraudulent deposi… [+3507 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "newsBTC"
+        },
+        "author": "Dani P",
+        "title": "Bitcoin’s Road Back to $64,000 in 2027 Starts With a $54,500 Test",
+        "description": "Bitcoin lost 45% through December 29. A recovery to $64,000 in 2027 would still leave a 27% loss for buyers at the end of 2025.",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-2026-loss-2027-recovery/",
+        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/btc-outlook-2027-204e5455d4fa.jpg",
+        "publishedAt": "2026-12-30T12:33:42Z",
+        "content": "<ul><li>BTC gained 42.6% in Q3 and lost 42.5% in the next 90 days.</li><li>The December low was $40,833.</li><li>The 50-day moving average stood at $54,549.</li><li>Open contracts grew 12.9% in BTC t… [+6994 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Decrypt"
+        },
+        "author": "Decrypt Staff",
+        "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+        "description": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows.",
+        "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/09/bitcoin-etf-decrypt-style-01-gID_7.jpg",
+        "publishedAt": "2026-12-30T11:01:03Z",
+        "content": "In brief\r\n<ul><li>Morgan Stanley became the first major U.S. bank to launch its own spot Bitcoin ETF, and staking came to Ethereum and altcoin funds.</li><li>Spot Bitcoin ETFs set monthly outflow rec… [+7493 chars]"
+      },
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Zoltan Vardai",
+        "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+        "description": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027.",
+        "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4H0XP6WNKC7QCQ47ZA6YT3/hi-3-trends-that-will-make-crypto-mainstream-1280x853.webp",
+        "publishedAt": "2026-12-30T11:00:00Z",
+        "content": "Bitcoin spent most of 2026 in a bear market, despite some of the biggest names in finance continuing to expand their digital asset businesses.\r\nJPMorgan tested tokenized government bonds, Morgan Stan… [+5689 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -420,58 +485,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-price-waterline-28319eb4cba3.jpg",
         "publishedAt": "2026-12-25T09:24:36Z",
         "content": "<ul><li>Bitcoin traded at $50,184.51 on Coinbase and ended the hour at $49,805.55.</li><li>BTC moved above the $48,440 Min Band for the first time since December 3.</li><li>Bitcoin gained $4,150 whil… [+6446 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Dani P",
-        "title": "Bitcoin Whales on Gate.io? A $641 Million Surge Raises Questions",
-        "description": "Bitcoin open interest on Gate.io rose 16.4% in two hours. BTC gained just $49, then climbed another $2,261 while open interest fell. Who drove the rally?",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-open-interest-gate-rally/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-gate-whale-43e52340c9e1.jpg",
-        "publishedAt": "2026-12-24T16:38:28Z",
-        "content": "<ul><li>Gate.io added $641 million in Bitcoin open interest over 24 hours, more than Binance, Bybit and OKX combined.</li><li>In two hours, open interest on Gate rose 16.4% while Bitcoin gained $48.7… [+6393 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Jona Jaupi",
-        "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-        "description": "Bitcoin climbed ahead of a $9.5 billion Christmas Day options expiry, while US spot Bitcoin ETFs headed toward their first year of net outflows.",
-        "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAMDNQYCWT459JS6SWVFKV2A/hi-can-bitcoins-hard-cap-of-21-million-be-changed-1-1280x853.webp",
-        "publishedAt": "2026-12-24T16:26:00Z",
-        "content": "Bitcoin (BTC) climbed toward $50,000 on Thursday as tensions with Iran eased and the US and China extended their trade truce, but lower holiday trading activity and a more than $9 billion options exp… [+3265 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Decrypt"
-        },
-        "author": "Jose Antonio Lanz",
-        "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
-        "description": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
-        "url": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
-        "urlToImage": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/12/Decrypt-WTF-2026-gID_7.png",
-        "publishedAt": "2026-12-24T16:01:02Z",
-        "content": "In brief\r\n<ul><li>Nvidia CEO Jensen Huang's extramarital affair scandal became a matter of national security, prompting congressional hearings and a dramatic leadership reversal.</li><li>AI agents fo… [+12650 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Helen Partz",
-        "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-        "description": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
-        "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4AKW3XPT7HT038RPJCR9B5F/digital-bank-russia-1280x853.webp",
-        "publishedAt": "2026-12-24T12:24:16Z",
-        "content": "Russias largest bank, Sberbank, has introduced cryptocurrency trading directly in its banking app.\r\nSberbank customers can now trade Bitcoin (BTC) and Ether (ETH) with Russian rubles through the Andr… [+2460 chars]"
       }
     ]
   }
