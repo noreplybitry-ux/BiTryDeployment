@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2026-12-30T21:56:05.500Z",
+  "timestamp": "2026-12-31T02:21:46.338Z",
   "data": {
     "status": "ok",
     "totalResults": 37,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Felix Ng",
+        "title": "21Shares to shutter 9 US crypto ETFs in January",
+        "description": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
+        "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1ZSYTCRRXENE1JPJ1HF48W/japan-crypto-etf-stablecoin-sakura-spring-business-1-1280x853.webp",
+        "publishedAt": "2026-12-29T23:02:40Z",
+        "content": "Crypto asset manager 21Shares is set to close three more US-listed crypto exchange-traded funds in January, bringing the total number of funds that will cease trading next month to nine.\r\nIn an annou… [+2266 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -472,19 +485,6 @@
         "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/eth-cover-663687396bc5.jpg",
         "publishedAt": "2026-12-23T13:56:00Z",
         "content": "<ul><li>ETH peaked between 1,584 and 1,590 USDT on three days.</li><li>Tuesdays spot volume ran 28% above its prior weekly average.</li><li>The 20-day average stood at 1,461 USDT.</li><li>Binance ope… [+6288 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by Helen Partz",
-        "title": "China takes another swing at Bitcoin mining, this time targets rig production",
-        "description": "China’s proposed definition of crypto mining includes equipment manufacturing, repairs and mining pool operations, with public feedback open until Jan. 21.",
-        "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAGZK0BCC3GCVVZ2WZE50ZB1/hi-china-mining-ban-1-1280x853.webp",
-        "publishedAt": "2026-12-23T09:00:17Z",
-        "content": "China has proposed broadening the scope of its cryptocurrency mining ban to explicitly cover the production of mining equipment.\r\nThe proposed definition also covers the import, transfer, sale, use, … [+1119 chars]"
       }
     ]
   }
