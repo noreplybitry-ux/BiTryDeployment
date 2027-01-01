@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2027-01-01T07:58:42.097Z",
+  "timestamp": "2027-01-01T16:33:28.142Z",
   "data": {
     "status": "ok",
-    "totalResults": 38,
+    "totalResults": 37,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Helen Partz",
+        "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
+        "description": "Three presidential vetoes have left Poland unable to issue MiCA licenses, but firms licensed elsewhere in the EU can still serve Polish customers.",
+        "url": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3HKT9R7TBFZATB2WWRT2AW/license-approved-1280x853.webp",
+        "publishedAt": "2026-12-31T12:30:00Z",
+        "content": "Latvia is emerging as a destination for Polish businesses seeking European Union crypto licenses they cant get at home due to a political deadlock.\r\nPolish payments company Autopay secured a license … [+4912 chars]"
+      },
       {
         "source": {
           "id": null,
@@ -472,32 +485,6 @@
         "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294-1280x853.webp",
         "publishedAt": "2026-12-25T13:31:41Z",
         "content": "Coinbase confirmed on Christmas Day that attackers exploited a deposit processing bug to steal corporate funds, but said the incident did not affect customer assets or the exchanges operations.\r\nThe … [+1162 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "Cointelegraph"
-        },
-        "author": "Cointelegraph by William Suberg",
-        "title": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
-        "description": "Bitcoin gave traders a Christmas Day gift, hitting $50,000 for the first time in two weeks despite concerns about a potential death cross in January.",
-        "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds",
-        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAP893M880AZ419NCAGB8D6T/article-covers-124380-bitcoin-hits-50k-first-time-since-dec-2021-960x640-960x640.webp",
-        "publishedAt": "2026-12-25T09:42:25Z",
-        "content": "Bitcoin (BTC) returned to $50,000 on Christmas Day as buyers extended gains in thin holiday trading.\r\nBTC/USD reached $50,200 on Bitstamp, its highest level since Dec. 10, TradingView data showed.\r\nB… [+2207 chars]"
-      },
-      {
-        "source": {
-          "id": null,
-          "name": "newsBTC"
-        },
-        "author": "Andrei Belov",
-        "title": "Bitcoin Price Breaks $50,000. Why $48,440 Is the Bigger Test",
-        "description": "Bitcoin gained $4,150 in four days. A moving line on the chart explains why buyers have less room for a pullback than it seems.",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-50000-min-band/",
-        "urlToImage": "https://www.newsbtc.com/wp-content/uploads/2026/12/bitcoin-price-waterline-28319eb4cba3.jpg",
-        "publishedAt": "2026-12-25T09:24:36Z",
-        "content": "<ul><li>Bitcoin traded at $50,184.51 on Coinbase and ended the hour at $49,805.55.</li><li>BTC moved above the $48,440 Min Band for the first time since December 3.</li><li>Bitcoin gained $4,150 whil… [+6446 chars]"
       }
     ]
   }
