@@ -1,10 +1,23 @@
 {
   "version": 3,
-  "timestamp": "2027-01-01T00:10:03.467Z",
+  "timestamp": "2027-01-01T07:58:42.097Z",
   "data": {
     "status": "ok",
-    "totalResults": 37,
+    "totalResults": 38,
     "articles": [
+      {
+        "source": {
+          "id": null,
+          "name": "Cointelegraph"
+        },
+        "author": "Cointelegraph by Felix Ng",
+        "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+        "description": "Bitcoin briefly topped $51,000 on Thursday after nearly $350 million in shorts were liquidated over 24 hours amid quantum-security developments and hawkish Fed minutes.",
+        "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated",
+        "urlToImage": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4XK0NCP28NNC39S4AD31HX/greenish-green-bitcoin-grow-up-3-1280x853.webp",
+        "publishedAt": "2026-12-31T02:14:05Z",
+        "content": "Bitcoin rallied more than 7% on Thursday, briefly topping $51,500 before paring its gains, as nearly $350 million in Bitcoin short positions were liquidated.\r\nAt the time of publication, Bitcoin (BTC… [+1194 chars]"
+      },
       {
         "source": {
           "id": null,
